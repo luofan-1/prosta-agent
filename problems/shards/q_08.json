@@ -1,0 +1,4109 @@
+{
+  "version": 2,
+  "shard": 8,
+  "questions": [
+    {
+      "id": "ch01-q0005",
+      "knowledge_points": [
+        "1.2",
+        "1.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设某人向靶子射击3次，用}A_{i}\\text{表示“第}i\\text{次射击击中靶子”}(i=1,2,3)\\text{，则下列说法不正确的是()。}$",
+      "answer": "A",
+      "analysis": "$(A_{1}A_{2}\\overline{A_{3}})\\cup(\\overline{A_{1}}A_{2}A_{3})\\cup(A_{1}A_{2}A_{3}) \\text{表示连续两次击中靶子}.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch132.json",
+      "source": "Mufumoca/math",
+      "topic": "1.1.1 随机事件的概念",
+      "options": {
+        "A": "$(A_{1}A_{2}\\,\\overline{A_{3}})\\cup(\\overline{A_{1}}A_{2}A_{3}) \\text{表示连续两次击中靶子}$",
+        "B": "$\\overline{A_{1}} \\cup \\overline{A_{2}} \\cup \\overline{A_{3}} \\text{表示} 3 \\text{次射击至少有一次没击中靶子}$",
+        "C": "$\\overline{A_{1} \\cup A_{2}} \\text{表示前两次都没有击中靶子}$",
+        "D": "$(A_{1}A_{2}\\,\\overline{A_{3}})\\cup(\\overline{A_{1}}A_{2}A_{3}) \\text{表示恰好连续两次击中靶子}$"
+      }
+    },
+    {
+      "id": "ch01-q0007",
+      "knowledge_points": [
+        "1.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{下列关于随机试验的特点，不正确的是( )}.$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{随机试验有以下三个特点：} \\\\& (1) \\text{可重复性：可以在相同的条件下重复进行；} \\\\& (2) \\text{可观察性：每次试验的可能结果不止一个，并且能事先明确试验的所有可能结果；} \\\\& (3) \\text{不确定性：进行一次试验之前不能确定哪一个结果，但肯定会出现上述所有可能结果中的一个。} \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch132.json",
+      "source": "Mufumoca/math",
+      "topic": "1.1.1 随机事件的概念",
+      "options": {
+        "A": "$\\text{每次试验的可能结果不止一个，并且不能事先明确试验的所有可能结果}$",
+        "B": "$\\text{可以在相同的条件下重复进行}$",
+        "C": "$\\text{每次试验的可能结果不止一个，并且能事先明确试验的所有可能结果}$",
+        "D": "$\\text{进行一次试验之前不能确定哪一个结果}$"
+      }
+    },
+    {
+      "id": "ch01-q0011",
+      "knowledge_points": [
+        "1.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{随机试验}E \\text{是对同一目标连续独立射击} 5 \\text{次，击中} 2 \\text{次，则} E \\text{的样本空间} U = ( ) .$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{对于}5\\text{次独立地射击目标，每次都可能中靶或不中靶，所以其样本点为}0,1,2,3,4,5\\text{，故}E\\text{的样本空间} \\\\ U=\\{0,1,2,3,4,5\\}\\,.\\,\\text{其中击中次只说明是样本点}\\,\\{2\\}\\,\\text{发生，它只是样本空间的一个元素}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch132.json",
+      "source": "Mufumoca/math",
+      "topic": "1.1.1 随机事件的概念",
+      "options": {
+        "A": "$\\{ 0 , 1 , 2 , 3 , 4 , 5 \\}$",
+        "B": "$\\{2 \\}$",
+        "C": "$\\{ 0 , 2 \\}$",
+        "D": "$\\{ 1 , 2 , 3 , 4 , 5 \\}$"
+      }
+    },
+    {
+      "id": "ch01-q0013",
+      "knowledge_points": [
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设}A \\text{表示事件}“\\text{防空兵击中飞机}”，B \\text{表示事件}“\\text{防空兵击落飞机}”，\\text{则} A \\text{与} B \\text{的关系是}( ).$",
+      "answer": "A",
+      "analysis": "$\\text{防空兵击落飞机必然击中飞机，但击中飞机不一定就必然击落飞机，所以事件}B\\text{发生必然导致事件}A\\text{发生，反之不然，则}A \\supset B.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch001.json",
+      "source": "Mufumoca/math",
+      "topic": "1.1.2 随机事件的关系",
+      "options": {
+        "A": "$\\mathcal{A} \\supset \\mathcal{B}$",
+        "B": "$A \\subset B$",
+        "C": "$\\mathcal{A} \\cap \\mathcal{B} = \\varnothing$",
+        "D": "$\\text{ }A \\text{与} B \\text{独立}$"
+      }
+    },
+    {
+      "id": "ch01-q0039",
+      "knowledge_points": [
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设 } A, B \\text{ 是两个随机事件，则 } P \\Bigl( ( \\overline{A} + B)(A + B)(\\overline{A} + \\overline{B})(A + \\overline{B}) \\Bigr) = ( \\ ) \\, .$",
+      "answer": "A",
+      "analysis": "$\\text{由于} \\, (\\overline{A}+B)(A+B)(\\overline{A}+\\overline{B})(A+\\overline{B})=[(\\overline{A}+B)(A+B)][\\overline{(A+B)(A+B)}]=\\varnothing\\,,\\,\\text{所以答案是}0\\,.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch002.json",
+      "source": "Mufumoca/math",
+      "topic": "1.1.3 随机事件的运算",
+      "options": {
+        "A": "$0$",
+        "B": "$0.5$",
+        "C": "$1$",
+        "D": "$0.25$"
+      }
+    },
+    {
+      "id": "ch01-q0085",
+      "knowledge_points": [
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {已知} P(A) = P(B) = \\frac{1}{4}\\,,\\,\\,\\,P(C) = \\frac{1}{2}\\,,\\,\\,P(AC) = P(BC) = \\frac{1}{8}\\,,\\,\\,P(AB) = 0\\,,\\,\\, \\text{,则} \\, A,B,C\\text{三者都不发生的概率}\\\\ P(\\overline{A}\\overline{B}\\overline{C}) = (\\,\\,)\\,. \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{由于}\\overline{A\\overline{B}\\overline{C}}&=\\overline{A\\cup B\\cup C}\\;,\\;\\text{所以}\\\\ P(\\overline{A\\overline{B}\\overline{C}})&=1-P(A\\cup B\\cup C)\\\\ &=1-[P(A)+P(B)+P(C)-P(AB)-P(AC)-P(BC)+P(ABC)]\\\\ &=1-(\\frac{1}{4}+\\frac{1}{4}+\\frac{1}{2}-0-\\frac{1}{8}-\\frac{1}{8}+0)=\\frac{1}{4}\\;.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch007.json",
+      "source": "Mufumoca/math",
+      "topic": "1.2.2.2 多个事件的概率计算",
+      "options": {
+        "A": "$\\frac { 1 } { 4 }$",
+        "B": "$\\frac { 1 } { 2 }$",
+        "C": "$\\frac { 1 } { 3 }$",
+        "D": "$\\frac { 1 } { 5 }$"
+      }
+    },
+    {
+      "id": "ch01-q0098",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{编号为} 1, 2, 3, 4, 5 \\text{ 的} 5 \\text{个小球任意的放到编号为} A, B, C, D, E, F \\text{的六个小箱子中，每一个箱子可放} 0 \\text{至} 5 \\text{个球，则不同的放法有} () \\text{种}.$",
+      "answer": "A",
+      "analysis": "$\\text{由于每个箱子里面可以放}\\text{0}\\text{至}\\text{5}\\text{个球，所以每个球的的放法都是}\\text{6}\\text{种，故不同的放法有} 6^{5} \\text{种}\\text{.}$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch008.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.1 排列组合计算",
+      "options": {
+        "A": "$6 ^ { s }$",
+        "B": "$5 ^ { 6 }$",
+        "C": "$5 !$",
+        "D": "$6!$"
+      }
+    },
+    {
+      "id": "ch01-q0102",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{在}52\\text{张扑克牌中，随机抽取}2\\text{张，则恰取到}2\\text{张不同花且最大点数为}7\\text{的概率}p=()\\text {.}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{从}\\text{52}\\text{张扑克牌中随机抽取}\\text{2}\\text{张的取法共有} C_{52}^{2} \\text{种，恰取到}\\text{2}\\text{张不同花且最大点数为}\\text{7}\\text{的取法分两种情况：}\\\\&\\quad(1)\\text{抽取到的两张不同花的}7，\\text{则有}C_{4}^{2};\\\\&\\quad(2)\\text{抽取到一张}7，\\text{另外一张是从另}3\\text{种花的}18\\text{张小于}7\\text{的牌取得}，\\text{有}C_{4}^{1}C_{18}^{1}\\text{种}.\\\\&\\text{所以}p=\\frac{C_{4}^{2}+C_{4}^{1}C_{18}^{1}}{C_{52}^{2}}=\\frac{1}{17}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch009.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.1 古典概型之数字排列、骰子与扑克",
+      "options": {
+        "A": "$\\frac { 1 } { 17 }$",
+        "B": "$\\frac { 1 } { 18 }$",
+        "C": "$\\frac { 1 } { 15 }$",
+        "D": "$\\frac { 2 } { 51 }$"
+      }
+    },
+    {
+      "id": "ch01-q0109",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{从}1,2,3,4,5\\text{五个数码中，任取}2\\text{个不同数码排成一个两位数，则所得位数为偶数的概率为}(\\text{.})$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{考虑该数是偶数，相当于末位是偶数，故末位数字应该从}\\text{2,4}\\text{中选择一个，十位数字从其他四个数码中任选，这样的两位数有} 2\\times 4 \\text{个，而任取两个不同数码排成一个两位数的种类有} P_{2}^{2} \\text{个，所以所得两位数为偶数的概率为}  \\frac{2\\times 4}{P_{2}^{2}}=0.4. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch009.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.1 古典概型之数字排列、骰子与扑克",
+      "options": {
+        "A": "$0.4$",
+        "B": "$0.3$",
+        "C": "$0.6$",
+        "D": "$0.5$"
+      }
+    },
+    {
+      "id": "ch01-q0116",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{从}1,2,\\cdots,10\\text{共十个数字中任取一个，然后放回，先后取出}5\\text{个数字，则所得}5\\text{个数字全是奇数的事件的概率等于}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l} \\text {从} 1, 2, \\cdots, 10 \\text {共十个数字中任取一个有放回地取} 5 \\text {次共有} 10^{5} \\text {种取法，所取} 5 \\text {个数字全是奇数就说明要从} \\\\ 1, 3, 5, 7, 9 \\text {这五个数字中取，共有取法} 5^{5} \\text {种，所以事件} A: \\text {“所取} 5 \\text {个数字全是奇数”的概率} \\\\ P(A) = \\frac{5^{5}}{10^{5}} = (\\frac{1}{2})^{5}. \\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch009.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.1 古典概型之数字排列、骰子与扑克",
+      "options": {
+        "A": "$\\frac { 5 ^ { s } } { 10 ^ { 5 } }$",
+        "B": "$\\frac { 5 } { 10 }$",
+        "C": "$\\frac { 5 ! } { 10 ! }$",
+        "D": "$\\frac { 5 ! } { 10 ^ { 5 } }$"
+      }
+    },
+    {
+      "id": "ch01-q0135",
+      "knowledge_points": [
+        "1.3",
+        "2.1",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设袋中有} 6 \\text{个球，其中有} 2 \\text{个红球，} 4 \\text{个白球，随机地等可能地作无放回抽样，连续抽两次，则使} P(A) = \\frac{1}{3} \\text{成立的事件} A \\text{是}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l} \\text {分别计算四个选项中事件的概率：} \\\\ P\\{\\text {两次都取到红球}\\} = \\frac{2}{6} \\times \\frac{1}{5} = \\frac{1}{15}, P\\{\\text {第二次取得红球}\\} = \\frac{2}{6} \\times \\frac{1}{5} + \\frac{4}{6} \\times \\frac{2}{5} = \\frac{1}{3}, \\\\ P\\{\\text {两次抽样中至少有一次抽到红球}\\} = 1 - \\frac{4}{6} \\times \\frac{3}{5} = \\frac{3}{5}, P\\{\\text {第一次抽得白球，第二次抽得红球}\\} = \\frac{4}{6} \\times \\frac{2}{5} = \\frac{4}{15}, \\\\ \\text {可得正确选项是第二次取得红球.} \\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch010.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.2 古典概型之球的分配",
+      "options": {
+        "A": "$\\text{第二次取得红球}$",
+        "B": "$\\text{两次都取得红球}$",
+        "C": "$\\text{两次抽样中至少有一次抽到红球}$",
+        "D": "$\\text{第一次抽得白球，第二次抽得红球}$"
+      }
+    },
+    {
+      "id": "ch01-q0142",
+      "knowledge_points": [
+        "1.3",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\boxed { 3 } \\text {个红球的概率为} ( ) .$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{考虑事件}A:“\\text{取出的}3\\text{个球中至多有}2\\text{个红球}”\\text{的逆事件} \\overline{A}:“\\text{取出}3\\text{个球中有多于}2\\text{个红球即取出的球全是红球}”，\\text{由于从口袋中随机地一次取}3\\text{个球}，\\text{共有}C_{3}^{3}\\text{种取法}，\\text{取出的三个球全是红球的取法有}1\\text{种}，\\text{所以}\\\\ P(\\overline{A})=\\frac{1}{C_{3}^{3}}=\\frac{1}{10}\\text{，从而得到}P(A)=1-P(\\overline{A})=\\frac{9}{10}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch010.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.2 古典概型之球的分配",
+      "options": {
+        "A": "$\\frac { 9 } { 10 }$",
+        "B": "$\\frac { 7 } { 10 }$",
+        "C": "$\\frac { 2 } { 5 }$",
+        "D": "$\\frac { 3 } { 5 }$"
+      }
+    },
+    {
+      "id": "ch01-q0149",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\frac{1}{5} \\times \\frac{3}{4} = \\frac{3}{20}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l} \\text{由于每个盒子能容纳的球数不限，所以把}\\text{3}\\text{个球随机的放入}\\text{5}\\text{个盒子中的放法共有} 5^{3}  \\text{种，恰好三个盒子无球说明三个球放入了两个盒子中，一个盒子是一个球另一个盒子是两个球，所以放法共有} C_{5}^{2} C_{3}^{1} P_{2}^{2}  \\text{种，所以事件}\\text{A:}\\\\ \\text {“恰好3个盒子无球”的概率为}P(A)=\\frac{C_{5}^{2} C_{3}^{1} P_{2}^{2}}{5^{3}}=\\frac{12}{25}. \\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch010.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.2 古典概型之球的分配",
+      "options": {
+        "A": "$\\frac { 12 } { 25 }$",
+        "B": "$\\frac { 12 } { 125 }$",
+        "C": "$\\frac { 6 } { 25 }$",
+        "D": "$\\frac { 6 } { 125 }$"
+      }
+    },
+    {
+      "id": "ch01-q0154",
+      "knowledge_points": [
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{一批产品共有}10\\text{个正品和}2\\text{个次品}，\\text{任意抽取两次}，\\text{每次抽一个抽出后不放回}，\\text{则第二次抽出的是次品的概率为}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设事件}A=\\{\\text{第二次抽出的是次品}\\}, \\text{基本事件总数为}C_{13}^1C_{11}^1=12\\times 11,\\text{有利于}A\\text{的基本事件个数为} \\\\C_{10}^1C_2^1+C_2^1C_1^1=22,\\text{故}P(A)=\\frac{22}{12\\times 11}=\\frac{1}{6}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch011.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.3 古典概型之人员分配、产品抽样及其它模型",
+      "options": {
+        "A": "$\\frac { 1 } { 6 }$",
+        "B": "$\\frac { 2 } { 11 }$",
+        "C": "$\\frac { 1 } { 66 }$",
+        "D": "$\\frac { 5 } { 66 }$"
+      }
+    },
+    {
+      "id": "ch01-q0180",
+      "knowledge_points": [
+        "1.3",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{在} 1500 \\text{个产品中有} 400 \\text{个次品、} 1100 \\text{个正品，任取} 200 \\text{个。则恰有} 90 \\text{个次品的概率为}()；\\text{至少有}2\\text{个次品的概率为}()。 \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}(1)P\\{\\text{恰有}90\\text{个次品}\\}&=\\frac{C_{400}^{90}C_{1100}^{110}}{C_{1500}^{200}}.2)P\\{\\text{至少有}2\\text{个次品}\\}&=1-P\\{\\text{无次品}\\}-P\\{\\text{恰有}1\\text{个次品}\\}\\\\&=1-\\frac{C_{1100}^{200}}{C_{1500}^{200}}-\\frac{C_{400}^{1}C_{1100}^{499}}{C_{1500}^{200}}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch011.json",
+      "source": "Mufumoca/math",
+      "topic": "1.3.2.3 古典概型之人员分配、产品抽样及其它模型",
+      "options": {
+        "A": "$\\begin{aligned}\\frac{C_{400}^{90}C_{1100}^{110}}{C_{1500}^{200}}:1-\\frac{C_{1100}^{200}}{C_{1500}^{200}}-\\frac{C_{400}^{1}C_{1100}^{199}}{C_{1500}^{200}}\\end{aligned}$",
+        "B": "$\\frac{C_{400}^{90}C_{1100}^{110}}{C_{1500}^{200}}: 1 - \\frac{C_{1100}^{200}}{C_{1500}^{200}}$",
+        "C": "$\\frac{C_{400}^{90}C_{1100}^{110}}{C_{1500}^{200}}:1-\\frac{C_{400}^{1}C_{1100}^{199}}{C_{1500}^{200}}$",
+        "D": "$\\begin{aligned}\\frac{C_{400}^{90}C_{1100}^{90}}{C_{1100}^{200}}:1-\\frac{C_{1100}^{200}}{C_{1500}^{200}}-\\frac{C_{400}^{1}C_{1100}^{199}}{C_{1500}^{200}}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch01-q0210",
+      "knowledge_points": [
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "设 \\(A,B,C\\) 是任意事件，在下列各式中，不成立的是（ ）",
+      "answer": "B",
+      "analysis": "\\((A\\cup B)-A=B-A\\)，一般不等于 \\(B\\)，故 B 不成立；其余各式均为事件运算的恒等变形。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "事件的关系与运算",
+      "options": {
+        "A": "\\((A-B)\\cup B=A\\cup B\\)",
+        "B": "\\((A\\cup B)-A=B\\)",
+        "C": "\\((A\\cup B)-AB=A\\overline B\\cup\\overline A B\\)",
+        "D": "\\((A\\cup B)\\overline C=(A-C)\\cup(B-C)\\)"
+      }
+    },
+    {
+      "id": "ch02-q0003",
+      "knowledge_points": [
+        "2.1",
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知} \\, P(B)P(A_{1})P(A_{2})>0,\\, P((A_{1}\\cup A_{2})|B)=P(A_{1}|B)+P(A_{2}|B), \\text{则}(\\,\\,).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{根据条件概率公式} & & \\text{及条件} \\ P((A_{1}\\cup A_{2})|B)=P(A_{1}|B)+P(A_{2}|B), \\text{有}\\\\&\\frac{P((A_{1}\\cup A_{2})B)}{P(B)}=\\frac{P(A_{1}B)}{P(B)}+\\frac{P(A_{2}B)}{P(B)},\\\\&\\text{又由事件运算的分配律可知} \\ (A_{1}\\cup A_{2})B=A_{1}B\\cup A_{2}B,\\\\&\\text{所以} \\ P(A_{1}B\\cup A_{2}B)=P(A_{1}B)+P(A_{2}B).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch013.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.1 条件概率的定义与性质",
+      "options": {
+        "A": "$\\begin{aligned}P(A_{1}B\\cup A_{2}B)=P(A_{1}B)+P(A_{2}B)\\end{aligned}$",
+        "B": "$\\begin{array}{l} { r } { A _ { 1 } A _ { 2 } = \\varnothing } \\end{array}$",
+        "C": "$\\begin{aligned}P(A_1 \\cup A_2) = P(A_1) + P(A_2)\\end{aligned}$",
+        "D": "$\\begin{aligned}P(B|(A_1\\cup A_2)) = P(B|A_1) + P(B|A_2)\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch02-q0015",
+      "knowledge_points": [
+        "2.1",
+        "2.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text{设事件}A,B \\text{满足}0<P(A)<1,\\,P(B)>0,\\,P(B|A)=P(B|\\overline{A}),\\text{则下列各式中必成立的是( ).} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于}0<P(A)<1,\\,P(B)>0,\\\\&\\text{所以对}P(B|A)=P(B,\\overline{A})\\text{应用条件概率公式得}\\,\\frac{P(AB)}{P(A)}=\\frac{P(\\overline{AB})}{P(\\overline{A})},\\\\&\\text{即}\\,\\frac{P(AB)}{P(A)}=\\frac{P(B)-P(AB)}{1-P(A)},\\\\&\\text{去分母}P(B)(1-P(A))=P(A)(P(B)-P(AB)),\\\\&\\text{整理得}P(AB)=P(A)P(B).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch013.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.1 条件概率的定义与性质",
+      "options": {
+        "A": "$P(AB) = P(A)P(B)$",
+        "B": "$\\begin{array}{l} { r } { P ( A | B ) = P ( \\overline { { A } } | B ) } \\end{array}$",
+        "C": "$\\begin{array}{l} { r } { P ( A | B ) \\neq P ( { \\overline { { A } } } | B ) } \\end{array}$",
+        "D": "$P(A B) \\neq P(A) P(B)$"
+      }
+    },
+    {
+      "id": "ch02-q0034",
+      "knowledge_points": [
+        "2.1",
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知} \\, P(A) = \\frac{1}{4}, \\, P(B|A) = \\frac{1}{2}, \\, P(A|B) = \\frac{1}{3}, \\text{则} \\, P(A \\cup B) = ( \\ \\ ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由乘法公式得} \\; P(AB) = P(A)P(B|A) = \\frac{1}{4} \\cdot \\frac{1}{2} = \\frac{1}{8}, \\\\&\\text{再由乘法公式的变形得} \\; P(B) = \\frac{P(AB)}{P(A|B)} = \\frac{\\frac{1}{8}}{\\frac{1}{3}} = \\frac{3}{8}, \\\\&\\text{所以} \\; P(A \\cup B) = P(A) + P(B) - P(AB) = \\frac{1}{4} + \\frac{3}{8} - \\frac{1}{8} = \\frac{1}{2}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch014.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.2.1 条件概率的定义计算",
+      "options": {
+        "A": "$\\frac { 1 } { 2 }$",
+        "B": "$\\frac { 3 } { 4 }$",
+        "C": "$\\frac { 1 } { 3 }$",
+        "D": "$\\frac { 3 } { 5 }$"
+      }
+    },
+    {
+      "id": "ch02-q0036",
+      "knowledge_points": [
+        "2.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知已知} \\ P(A) = \\frac{1}{2} \\ , \\ \\ P(B) = \\frac{5}{8} \\ , \\ \\ P(B|A) = \\frac{3}{4} \\ . \\ \\text{则} \\ P(A|B) = \\ ( \\ ) \\ .$",
+      "answer": "A",
+      "analysis": "$\\text{根据乘法公式,} P(AB) = P(A)P(B|A) = \\frac{1}{2} \\times \\frac{3}{4} = \\frac{3}{8}, \\text{所以} P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{\\frac{3}{8}}{\\frac{5}{8}} = \\frac{3}{5}.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch014.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.2.1 条件概率的定义计算",
+      "options": {
+        "A": "$\\frac { 3 } { 5 }$",
+        "B": "$\\frac { 3 } { 8 }$",
+        "C": "$\\frac { 5 } { 8 }$",
+        "D": "$\\frac {2}{5}$"
+      }
+    },
+    {
+      "id": "ch02-q0041",
+      "knowledge_points": [
+        "2.1",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{掷}2\\text{颗骰子，已知}2\\text{颗骰子的点数之和为}7，\\text{则其中有一颗}1\\text{点的概率为}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}2 \\text{颗骰子点数之和为}7 \\text{的所有情况为} (1,6),\\,(2,5),\\,(3,4),\\,(4,3),\\,(5,2),\\,(6,1)\\,.\\,\\,\\text{而一个点数为}1\\text{的可能情况是} (1,6),\\,(6,1)\\, ,\\,\\text{所以其中有一颗}1 \\text{点的概率为} p=\\frac{2}{6}=\\frac{1}{3}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch015.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.2.2 条件概率的应用计算",
+      "options": {
+        "A": "$\\frac { 1 } { 3 }$",
+        "B": "$\\frac { 2 } { 3 }$",
+        "C": "$\\frac { 1 } { 4 }$",
+        "D": "$\\frac { 3 } { 4 }$"
+      }
+    },
+    {
+      "id": "ch02-q0057",
+      "knowledge_points": [
+        "2.1",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{设口袋中装有}2n-1\\text{只白球，}2n\\text{只黑球，一次取出}n\\text{只球，如果已知取出的球都是同一种颜色，则计算该颜色是黑色的概率为}(\\text{.})$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{设 } A \\text{ “取出的 } n \\text{ 只球均为白球}”，B “\\text{取出的} n \\text{只球均为黑色}” ，C “\\text{取出的} n \\text{只球均为同一种颜色}”. \\text{显然}，A,B \\text{互不相容}，\\text{且有} C=A\\cup B. \\therefore P(C)=P(A)+P(B). \\\\ & \\text{又因 } B\\subset C, \\text{ 则 } B\\cap C=B, P(BC)=P(B) \\\\ & P(A)=\\frac{C_{2n-1}^{n}}{C_{4n-1}^{n}}, \\quad P(B)=\\frac{C_{2n}^{n}}{C_{4n-1}^{n}}. \\\\ & \\therefore P(B|C)=\\frac{P(BC)}{P(C)}=\\frac{P(B)}{P(C)}=\\frac{P(B)}{P(A)+P(B)}=\\frac{C_{2n}^{n}}{C_{2n-1}^{n}+C_{2n}^{n}}=\\frac{2}{3}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch015.json",
+      "source": "Mufumoca/math",
+      "topic": "1.4.2.2 条件概率的应用计算",
+      "options": {
+        "A": "$\\frac { 2 } { 3 }$",
+        "B": "$\\frac { 1 } { 4 }$",
+        "C": "$\\frac { 1 } { 2 }$",
+        "D": "$\\frac { 1 } { 3 }$"
+      }
+    },
+    {
+      "id": "ch02-q0088",
+      "knowledge_points": [
+        "2.3",
+        "2.2",
+        "2.1",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{三个箱子}，\\text{每一个箱子中有}4\\text{个黑球}，1\\text{个白球}，\\text{第二个箱子中有}3\\text{个黑球}，3\\text{个白球}，\\text{第三个箱子中有}3\\text{个黑球}，5\\text{个白球}，\\text{现随机地取一个箱子}，\\text{再从这个箱子中取出一个球}，(1)\\text{这个球为白球的概率为}\\underline{\\hspace{2em}}；(2)\\text{已知取出的球是白球}，\\text{此球属于第二个箱子的概率为}\\underline{\\hspace{2em}}.\\text{下列选项正确的是}(). \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{设 } A_i = \\{\\text{取自第 } i \\text{ 只箱子}\\},\\ i=1,2,3,\\ B=\\{\\text{取出的球是白球}\\},\\\\&(1) \\text{由全概率公式 } P(B)=\\sum_{i=1}^3 P(A_i)P(B|A_i)=\\frac{1}{3}\\frac{1}{5}+\\frac{1}{3}\\frac{3}{6}+\\frac{1}{3}\\frac{5}{8}=\\frac{53}{120};\\\\&(2) \\text{由贝叶斯公式 } P(A_2|B)=\\frac{P(A_2)P(B|A_2)}{P(B)}=\\frac{\\frac{1}{3}\\frac{3}{6}}{\\frac{53}{120}}=\\frac{20}{53}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch017.json",
+      "source": "Mufumoca/math",
+      "topic": "1.5.2 贝叶斯公式",
+      "options": {
+        "A": "$\\frac { 53 } { 120 } \\, , \\; \\frac { 20 } { 53 }$",
+        "B": "$\\frac {55}{120} \\, , \\ \\frac {20}{55}$",
+        "C": "$\\frac { 13 } { 30 } \\, , \\ \\frac { 5 } { 13 }$",
+        "D": "$\\frac { 20 } { 53 } , \\ \\frac { 53 } { 120 }$"
+      }
+    },
+    {
+      "id": "ch02-q0106",
+      "knowledge_points": [
+        "2.4",
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{事件}A,B\\text{相互独立},\\text{且}P(A)=p,\\ P(B)=q,\\ (0<p<1,\\ 0<q<1),\\text{则}P(A\\cup B)=(\\ ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于} \\, A,B \\text{相互独立}, \\text{所以} \\, P(AB)=P(A)P(B)=pq \\,, \\text{根据概率的性质有} \\\\&P(A\\cup B)=P(A)+P(B)-P(AB)=p+q-pq \\, .\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch018.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.1 两个事件的独立性",
+      "options": {
+        "A": "$\\, p + q - p q$",
+        "B": "$p + q$",
+        "C": "$(1 - p) (1 - q)$",
+        "D": "$p(1-q)$"
+      }
+    },
+    {
+      "id": "ch02-q0119",
+      "knowledge_points": [
+        "2.4",
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {设} \\, A_{1}, A_{2}, A_{3} \\text {是随机试验} E \\text {的三个相互独立的事件，且知} P(A_{1}) = \\alpha, \\ P(A_{2}) = \\beta, \\ P(A_{3}) = \\gamma, \\text {则事件“} A_{1} \\text {发生且} \\\\ A_{2}, A_{3} \\text {至少有一个发生”的概率是( ).} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{由于 } A_1, A_2, A_3 \\text{ 是相互独立的，} \\\\ & \\text{解一　根据概率的性质有} \\\\ & P(A_1(A_2 \\cup A_3)) = P(A_1 A_2 \\cup A_1 A_3) = P(A_1 A_2) - P(A_1 A_2 A_3) \\\\ & \\qquad\\qquad= a \\beta + \\alpha \\gamma - a \\beta \\gamma = a (\\beta + \\gamma - \\beta \\gamma) \\, . \\\\ & \\text{解二　由于 } A_1 = A_1 \\overline{A_2} \\overline{A_3} + A_1 (A_2 \\cup A_3) \\, , \\text{ 所以} \\, \\\\ & P(A_1 (A_2 \\cup A_3)) = P(A_1) - P(A_1 \\overline{A_2} \\overline{A_3}) = a - a (1 - \\beta) (1 - \\gamma) \\\\ & \\qquad\\qquad= a [ 1 - (1 - \\beta) (1 - \\gamma) ] \\, . \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch019.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.2 多个事件的独立性",
+      "options": {
+        "A": "$\\alpha [ 1 - ( 1 - \\beta ) ( 1 - \\gamma ) ]$",
+        "B": "$\\alpha ( 1 - \\beta ) ( 1 - \\gamma )$",
+        "C": "$[ 1 - \\alpha - ( 1 - \\beta ) ( 1 - \\gamma ) ]$",
+        "D": "$\\alpha - ( 1 - \\beta ) ( 1 - \\gamma )$"
+      }
+    },
+    {
+      "id": "ch02-q0127",
+      "knowledge_points": [
+        "2.1",
+        "2.4",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {甲、乙2人独立地对同一目标各射击1次，其命中率分别为0.6与0.5．现已知目标被命中，则它是甲射中的概率是} \\\\ (\\text {)} . \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{令 }C=\\{\\text{目标已射中}\\},\\ A=\\{\\text{甲射中}\\},\\ B=\\{\\text{乙射中}\\}.\\\\&\\text{则 }P(A)=0.6,\\ P(B)=0.5,\\ P(AB)=P(A)P(B)=0.6\\times 0.5=0.3\\,.\\\\&\\text{所以 }P(C)=P(A\\cup B)=P(A)+P(B)-P(AB)=0.8\\,,\\\\&\\text{则 }P(A|C)=\\frac{P(AC)}{P(C)}=\\frac{P(A)}{P(C)}=\\frac{0.6}{0.8}=\\frac{3}{4}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch020.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.3事件的独立性应用",
+      "options": {
+        "A": "$\\frac { 3 } { 4 }$",
+        "B": "$0.6$",
+        "C": "$\\frac { 5 } { 11 }$",
+        "D": "$\\frac { 6 } { 11 }$"
+      }
+    },
+    {
+      "id": "ch02-q0131",
+      "knowledge_points": [
+        "2.4",
+        "1.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{电路由元件}A \\text{与两个并联的元件}B,C \\text{串联而成，若}A,B,C \\text{损坏与否是相互独立的，且他们损坏的概率依次为}0.3,0.2,0.1, \\text{则电路断路的概率是}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}P(D) &= P(A \\cup BC) = P(A) + P(BC) - P(ABC) = P(A) + P(B) P(C) - P(A) P(B) P(C) \\\\&= 0.3 + 0.2 \\times 0.1 - 0.3 \\times 0.2 \\times 0.1 = 0.314\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch020.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.3事件的独立性应用",
+      "options": {
+        "A": "$0.314$",
+        "B": "$0.294$",
+        "C": "$0.32$",
+        "D": "$0.304$"
+      }
+    },
+    {
+      "id": "ch02-q0138",
+      "knowledge_points": [
+        "2.4",
+        "1.3",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{甲袋中有4只红球，6只白球；乙袋中有6只红球，10只白球.现从两袋中各任取1球，则2个球颜色相同的概率是} \\quad (\\text{.}) \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{设 }A=\\{ \\text{甲袋取出为红球}\\},\\,B=\\{ \\text{乙袋取出为红球}\\}, \\text{则显然题目要求的是 }P(A\\overline{B}\\cup \\overline{A}B).\\\\&\\text{因为从甲、乙两袋中取球的事件是相互独立的,}\\\\&\\text{所以 }P(AB)=P(A)P(B)=\\frac{4}{10}\\times \\frac{6}{16}=\\frac{3}{20},\\,P(\\overline{A}\\,B)=P(\\overline{A})P(\\overline{B})=\\frac{6}{10}\\times \\frac{10}{16}=\\frac{3}{8},\\\\&\\text{从而 }P(A\\overline{B}\\cup \\overline{A}B)=P(AB)+P(\\overline{A}\\,B)=\\frac{21}{40}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch020.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.3事件的独立性应用",
+      "options": {
+        "A": "$\\frac { 21 } { 40 }$",
+        "B": "$\\frac { 6 } { 40 }$",
+        "C": "$\\frac { 15 } { 40 }$",
+        "D": "$\\frac { 19 } { 40 }$"
+      }
+    },
+    {
+      "id": "ch02-q0150",
+      "knowledge_points": [
+        "2.1",
+        "2.4",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned} \\text{假设开关}a,b,c,d\\text{开或关的概率都是}0.5,\\text{且各开关是否关闭相互独立},\\text{求如果发现灯亮时},\\text{开关}a\\text{与}b\\text{同时关闭的概率为}()。 \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} P(E) &= P(AB \\cup C \\cup D) \\\\ &= P(AB) + P(C) + P(D) - P(ABC) - P(ABD) - P(CD) + P(ABCD) \\\\ &= P(A)P(B) + P(C) + P(D) - P(A)P(B)P(C) - P(A)P(B)P(D) - P(C)P(D) + P(A)P(B)P(C)P(D) \\\\ &= 0.8125, \\\\ P(AB|E) &= \\frac{P(AB)}{P(E)} = \\frac{0.25}{0.8125} \\approx 0.31. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch020.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.3事件的独立性应用",
+      "options": {
+        "A": "$0.31$",
+        "B": "$0.74$",
+        "C": "$0.55$",
+        "D": "$0.28$"
+      }
+    },
+    {
+      "id": "ch02-q0173",
+      "knowledge_points": [
+        "2.5",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\frac{3}{4}.\\ \\text{若射击直到中靶为止，则射击次数为}3\\text{的概率为}().$",
+      "answer": "A",
+      "analysis": "$\\text{射击次数为}3, \\text{说明前两次都没有射中，第三次射中了，所以概率应该为}(\\frac{1}{4})^{2}\\times \\frac{3}{4}.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch021.json",
+      "source": "Mufumoca/math",
+      "topic": "1.6.4 伯努利概型",
+      "options": {
+        "A": "$( { \\frac { 1 } { 4 } } ) ^ { 2 } \\times { \\frac { 3 } { 4 } }$",
+        "B": "$(\\frac{3}{4})^{3}$",
+        "C": "$( { \\frac { 3 } { 4 } } ) ^ { 2 } \\times { \\frac { 1 } { 4 } }$",
+        "D": "$(\\frac{1}{4})^{3}$"
+      }
+    },
+    {
+      "id": "ch03-q0008",
+      "knowledge_points": [
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设离散随机变量} X \\text{的分布律为} P\\{X=i\\} = \\frac{a}{2N},\\ i=1,2,\\cdots,N, \\text{则} a=().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由分布律的性质}\\sum_{i}p_{i}=1\\text{有}\\\\&\\sum_{i=1}^{N}P\\{X=i\\}=\\frac{a}{2}\\sum_{i=1}^{N}\\frac{1}{N}=1\\Rightarrow \\frac{a}{2}=1\\,,\\\\&\\text{即}\\,\\,\\,a=2\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch022.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.1 分布律及其性质",
+      "options": {
+        "A": "$^ 2$",
+        "B": "$1$",
+        "C": "$\\frac { 1 } { 2 }$",
+        "D": "$0$"
+      }
+    },
+    {
+      "id": "ch03-q0017",
+      "knowledge_points": [
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{设} X \\text{为一离散型随机变量，其分布律为} \\begin{bmatrix} X & -1 & 0 & 1 \\\\ p_{i} & 1/2 & 1-2q & q^{2} \\end{bmatrix} \\quad \\text{则} q \\text{的值为}( ). \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\because \\text{离散型随机变量的概率函数} P\\{X=x_{i}\\}=p_{i},\\ \\text{满足}\\sum_{i}p_{i}=1,\\ \\text{且}0\\leq p_{i}\\leq 1, \\\\ \\therefore \\quad \\begin{cases} 1/2+1-2q+q^{2}=1 \\\\ \\quad 0\\leq 1-2q\\leq 1 \\\\ \\quad q^{2}\\leq 1 \\end{cases}, \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch022.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.1 分布律及其性质",
+      "options": {
+        "A": "$q = 1 - \\sqrt { 1 / 2 }$",
+        "B": "$q = 1 - \\sqrt { 2 }$",
+        "C": "$q = \\sqrt { 1 / 2 }$",
+        "D": "$\\begin{array}{l} q = 1 + \\sqrt { 1 / 2 } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch03-q0041",
+      "knowledge_points": [
+        "2.5",
+        "3.4",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设随机变量} \\lambda \\text{的概率密度函数为} f(x) = \\{ \\begin{array}{ll} 3x^{2}, & 0 < x < 1 \\\\ 0, & \\text {其它} \\end{array}, \\text {若随机变量} Y \\text {表示对} \\lambda \\text {的} \\\\ \\text {三次独立观察中事件} \\{X \\leq \\frac{2}{3} \\} \\text{出现的次数}，P(Y = 0) = (\\ )。 \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{对于随机变量}X\\text{有}p=P\\left(X\\leq \\frac{2}{3}\\right)=\\int_{0}^{2/3}3x^{2}dx=\\frac{8}{27}\\,,\\\\&\\text{对于随机变量}Y\\text{,依题意有}Y\\sim B(3,p)\\,,\\text{故}\\\\&P(Y=0)=C_{3}^{0}p^{0}(1-p)^{3}=\\left(1-\\frac{8}{27}\\right)^{3}=\\left(\\frac{19}{27}\\right)^{3}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch023.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.2.1.1 二项分布（0-1分布）",
+      "options": {
+        "A": "$\\left( \\frac { 19 } { 27 } \\right) ^ { 3 }$",
+        "B": "$\\left( \\frac { 8 } { 27 } \\right) ^ { 3 }$",
+        "C": "$\\begin{aligned}1 - \\left( \\frac{19}{27} \\right)^3\\end{aligned}$",
+        "D": "$\\begin{aligned}1 - \\left( \\frac{8}{27} \\right)^3\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0043",
+      "knowledge_points": [
+        "3.2",
+        "2.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\sum_{i=1}^{4}P(X = i)=\\frac{5}{4}$",
+      "answer": "D",
+      "analysis": "$$\n\\begin{aligned}& \\text{一天销售为5件的概率是} p=\\frac{\\lambda^{5}}{5!}e^{-\\lambda}\\,.\\, \\text{于是所求概率为}\\\\& P_{4}(1)=C_{4}^{1}P^{1}(1-P)^{4-1}=C_{4}^{4}\\left(\\frac{\\lambda^{5}}{5!}e^{-\\lambda}\\right)\\left(1-\\frac{\\lambda^{5}}{5!}e^{-\\lambda}\\right)^{3}=4\\left(\\frac{\\lambda^{5}}{5!}e^{-\\lambda}\\right)\\left(1-\\frac{\\lambda^{5}}{5!}e^{-\\lambda}\\right)^{3}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch023.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.2.1.1 二项分布（0-1分布）",
+      "options": {
+        "A": "$\\left( \\frac { \\lambda ^ { 5 } } { 5 ! } e ^ { - \\lambda } \\right) ^ { 3 } \\left( 1 - \\frac { \\lambda ^ { 5 } } { 5 ! } e ^ { - \\lambda } \\right)$",
+        "B": "$\\begin{aligned}4 \\Bigg( \\frac{\\lambda^5}{5!} e^{-\\lambda} \\Bigg)^3 \\Bigg( 1 - \\frac{\\lambda^5}{5!} e^{-\\lambda} \\Bigg)\\end{aligned}$",
+        "C": "$\\left( \\frac { \\lambda ^ { 5 } } { 5 ! } e ^ { - \\lambda } \\right) \\left( 1 - \\frac { \\lambda ^ { 5 } } { 5 ! } e ^ { - \\lambda } \\right) ^ { 3 }$",
+        "D": "$\\begin{aligned}4 \\Bigg( \\frac{\\lambda^5}{5!} e^{-\\lambda} \\Bigg) \\Bigg( 1 - \\frac{\\lambda^5}{5!} e^{-\\lambda} \\Bigg)^3\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0048",
+      "knowledge_points": [
+        "2.5",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {设一批产品共} N \\text {个，其中有} M \\text {个次品.对这批产品进行放回抽样，连续抽取} n \\text {次}. \\\\ \\text {设被抽查的} n \\text {个产品中的次品数为} X, \\text {则} P\\{X=i\\} = (\\quad), i=1,2,\\cdots. \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{由伯努利定理可知，事件 } A(\\text{发生的概率为 } p)\\text{ 在 } n \\text{ 重伯努利试验中出现 } k \\text{ 次的概率为} \\\\ P\\{X=k\\} = C_n^k p^k (1-p)^{n-k}.\\ \\text{故抽查 } n \\text{ 个产品中的次品数为 } X=i \\text{ 的概率为} \\\\ P\\{X=i\\} = C_n^i \\frac{M}{N}i^{j}(1-\\frac{M}{N})^{n-i}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch023.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.2.1.1 二项分布（0-1分布）",
+      "options": {
+        "A": "$\\begin{aligned}C_{n}^{i}\\bigg(\\frac{M}{N}\\bigg)^{i}\\bigg(1-\\frac{M}{N}\\bigg)^{n-i}\\end{aligned}$",
+        "B": "$\\begin{aligned}C_{N}^{i}\\bigg(\\frac{M}{N}\\bigg)^{i}\\bigg(1-\\frac{M}{N}\\bigg)^{N-i}\\end{aligned}$",
+        "C": "$\\begin{aligned}C_{n}^{i}\\bigg(\\frac{M}{N}\\bigg)^{n-i}\\bigg(1-\\frac{M}{N}\\bigg)^{i}\\end{aligned}$",
+        "D": "$\\begin{aligned}C_{N}^{i}\\bigg(\\frac{M}{N}\\bigg)^{N-i}\\bigg(1-\\frac{M}{N}\\bigg)^{i}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0076",
+      "knowledge_points": [
+        "3.2",
+        "2.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {一实习生用同一台机器接连独立地制造} 3 \\text {个同种零件，第} i \\text {个零件是不合格的概率} p_{i} = \\frac{1}{i+1} \\ (i=1,2,3), \\text {以} X \\text {表示} \\\\ 3 \\text {个零件中合格品的个数，则} P\\{X=2\\} =() . \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设 } A_i(i=1,2,3) \\text{分别表示第 } i \\text{个产品合格，则} \\\\ P\\{\\overline{A_1}\\}&=\\frac{1}{2},\\ P\\{\\overline{A_2}\\}&=\\frac{1}{3},\\ P\\{\\overline{A_3}\\}&=\\frac{1}{4}. \\\\ \\text{又 3个零件的独立制造的，所以 } \\lambda \\text{的分布律为} \\\\ P\\{X=0\\}&=P\\{\\overline{A_1}\\overline{A_2}\\overline{A_3}\\}=P\\{\\overline{A_1}\\}P\\{\\overline{A_2}\\}P\\{\\overline{A_3}\\}=\\frac{1}{2}\\frac{1}{3}\\frac{1}{4}=\\frac{1}{24}, \\\\ P\\{X=1\\}&=P\\{(\\overline{A_1}\\overline{A_2}\\overline{A_3})\\cup(\\overline{A_1}\\overline{A_2}\\overline{A_3})\\cup(\\overline{A_1}\\overline{A_2}A_3\\}&=P\\{A_1\\overline{A_2}A_3\\}+P\\{\\overline{A_1}\\overline{A_2}A_3\\}+P\\{\\overline{A_1}\\overline{A_2}A_3\\}&=P\\{A_1\\}P\\{\\overline{A_3}\\}+P\\{\\overline{A_1}\\}P\\{\\overline{A_2}\\}P\\{A_3\\}=\\frac{6}{24}, \\\\ P\\{X=2\\}&=P\\{(\\overline{A_1}A_2A_3)\\cup(\\overline{A_1}\\overline{A_2}A_3)\\cup(\\overline{A_1}A_2\\overline{A_3}\\}&=P\\{(\\overline{A_1}A_2A_3\\}+P\\{(\\overline{A_1}A_2A_3\\}+P\\{(\\overline{A_1}A_2\\overline{A_3}\\})&=P\\{\\overline{A_1}\\}P\\{A_2\\}P\\{A_3\\}+P\\{\\overline{A_1}\\}P\\{\\overline{A_2}\\}P\\{A_3\\}+P\\{A_1\\}P\\{A_2\\}P\\{\\overline{A_3}\\}=\\frac{11}{24}, \\\\ P\\{X=3\\}&=P\\{A_1A_2A_3\\}=P\\{A_1\\}P\\{A_2\\}P\\{A_3\\}=\\frac{6}{24}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch025.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.2.2 一般离散型随机变量的概率计算",
+      "options": {
+        "A": "$\\frac { 11 } { 24 }$",
+        "B": "$\\frac { 1 } { 24 }$",
+        "C": "$\\frac { 1 } { 4 }$",
+        "D": "$\\frac { 13 } { 24 }$"
+      }
+    },
+    {
+      "id": "ch03-q0081",
+      "knowledge_points": [
+        "3.2",
+        "1.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{盒中有}12\\text{只晶体管，其中有}10\\text{只正品，}2\\text{只次品.现从盒中任取}3\\text{只，设}3\\text{只中所含次品数为}X, \\\\ \\text{则}P\\{X=1\\}=( ). \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{依题意可知，}\\lambda \\text{为古典概型的离散随机变量，其分布律为} \\\\ P\\{X=0\\}=\\frac{C_{10}^{1}C_{2}^{0}}{C_{1}^{1}}=\\frac{6}{11},\\\\ P\\{X=1\\}=\\frac{C_{10}^{2}C_{2}^{1}}{C_{1}^{1}}=\\frac{9}{22},\\\\ P\\{X=2\\}=\\frac{C_{10}^{1}C_{2}^{2}}{C_{1}^{1}}=\\frac{1}{22},\\\\ P\\{X=3\\}=P\\{\\varnothing\\}=0.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch025.json",
+      "source": "Mufumoca/math",
+      "topic": "2.1.2.2 一般离散型随机变量的概率计算",
+      "options": {
+        "A": "$\\frac { 9 } { 22 }$",
+        "B": "$\\frac { 6 } { 22 }$",
+        "C": "$\\frac {1}{22}$",
+        "D": "$\\frac { 9 } { 11 }$"
+      }
+    },
+    {
+      "id": "ch03-q0088",
+      "knowledge_points": [
+        "3.3",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{设}\\xi \\text{的分布律为}\\\\ \\begin{array}{|c|c|c|c|} \\hline \\xi & 0 & 1 & 2 \\\\ \\hline p_i & 0.25 & 0.35 & 0.40 \\\\ \\hline \\end{array} \\quad \\text{而} \\ F(x)=P\\{\\xi \\leq x\\}, \\text{则} F(\\sqrt{2})=()\\ . \\end{aligned}\n$$",
+      "answer": "C",
+      "analysis": "$$\n\\begin{aligned}&\\text{离散型分布函数的计算公式为} \\quad& F(x)=P\\{X\\leq x\\}=\\sum_{x\\leq x}p_{i}\\,,\\\\&\\text{所以}F(\\sqrt{2})=P\\{\\xi=0\\}+P\\{\\xi=1\\}\\,=0.6\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch033.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.2 分布函数与分布律",
+      "options": {
+        "A": "$0.25$",
+        "B": "$0.00$",
+        "C": "$0.60$",
+        "D": "$0.35$"
+      }
+    },
+    {
+      "id": "ch03-q0095",
+      "knowledge_points": [
+        "3.3",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设随机变量}X\\text{的分布函数为}F(x)=\\begin{cases}0,&x<1\\\\ 9/19,&1\\leq x<2\\\\ 15/19,&2\\leq x<3\\\\ 1,&x\\geq 3\\end{cases},\\text{则正确的是( ).}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{由于} F(x) \\text{是一个阶梯型函数，故知} X \\text{是一个离散型随机变量，} F(x) \\text{的跳跃点分别为} 1,2,3, \\text{对应的跳跃高度分别为} 9/19,6/19,4/19, \\text{故} X \\text{的概率分布为} \\end{aligned}\n$$\n\n$$\n\\begin{array}{|c|c|c|c|} \\hline X & 1 & 2 & 3 \\\\ \\hline p_i & 9/19 & 6/19 & 4/19 \\\\ \\hline \\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch033.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.2 分布函数与分布律",
+      "options": {
+        "A": "$P(X = 1) = \\frac{9}{19}$",
+        "B": "$P(X = 1) = \\frac{1}{19}$",
+        "C": "$P(X = 2) = \\frac{5}{19}$",
+        "D": "$\\begin{array}{l}P(X=3)={\\frac{14}{19}}\\end{array}$"
+      }
+    },
+    {
+      "id": "ch03-q0104",
+      "knowledge_points": [
+        "3.2",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设}X\\text{的分布律为}\\frac{X}{P}\\begin{vmatrix} 0 & 1 & 2 \\\\ \\hline 0.3 & 0.5 & 0.2 \\end{vmatrix},\\text{其分布函数}F(x)，\\text{则}F(1.5)=().\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由分布律的性质}P\\{a\\leq X\\leq b\\}=\\sum_{k\\in[a,b]}P\\{X=k\\}\\text{得}\\\\&F(1.5)=P\\{X\\leq 1.5\\}=\\sum_{k\\in(-\\infty,1.5]}P\\{X=k\\}=P\\{X=0\\}+P\\{X=1\\}=0.8\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch033.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.2 分布函数与分布律",
+      "options": {
+        "A": "$0.8$",
+        "B": "$0.5$",
+        "C": "$0.7$",
+        "D": "$0.3$"
+      }
+    },
+    {
+      "id": "ch03-q0106",
+      "knowledge_points": [
+        "3.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\text{连续随机变量} \\, \\chi \\text{的概率密度为} \\, f(x) = \\begin{cases} k \\sqrt{x}, & 0 < x < 1 \\\\ 0, & \\text{其它} \\end{cases}, \\text{则分布函数} \\, F(x) = ( \\ \\ ) .\n$$",
+      "answer": "B",
+      "analysis": "$$\n\\begin{aligned}&\\text{由概率密度的性质}\\int_{-\\infty}^{+\\infty}f(x)dx=1\\text{得}\\\\&\\int_{-\\infty}^{+\\infty}f(x)dx=\\int_{0}^{1}k\\sqrt{x}dx=\\frac{2}{3}kx^{3/2}|_{0}^{1}\\Rightarrow k=\\frac{3}{2}\\,,\\\\&\\text{由连续随机变量的分布函数}F(x)=\\int_{-\\infty}^{+\\infty}f(t)dt\\text{得}\\\\&\\text{(1)当}x<0\\text{时，}F(x)=\\int_{-\\infty}^{t}0dt=0\\,;\\\\&\\text{(2)当}0\\leq x<1\\text{时，}F(x)=\\int_{-\\infty}^{t}0dt+\\int_{0}^{t}\\frac{3}{2}\\sqrt{t}dt=x^{3/2}\\,;\\\\&\\text{(3)当}x\\geq 1\\text{时，}F(x)=\\int_{-\\infty}^{t}f(t)dt=\\int_{-\\infty}^{t}0dt+\\int_{0}^{t}\\frac{3}{2}\\sqrt{t}dt+\\int_{0}^{t}1dt=1\\,.\\\\&\\text{综上所述，得}\\\\&F(x)=\\begin{cases}0,\\qquad x<0\\\\x^{3/2},\\qquad 0\\leq x<1\\,;\\\\1,\\qquad x\\geq 1\\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch034.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.3 分布函数与概率密度",
+      "options": {
+        "A": "$\\begin{array}{l} { r } { F ( x ) = \\{ \\begin{array}{l} { l l } { 0 , \\ x < 0 } \\\\ { x ^ { 2 / 3 } , \\ x \\geq 0 } \\end{array} } \\end{array}$",
+        "B": "$\\begin{aligned}F(x)=\\begin{cases}0, & \\ \\ x<0\\\\x^{3/2}, & \\ \\ 0\\leq x<1\\\\1, & \\ \\ \\ x\\geq 1\\end{cases}\\end{aligned}$",
+        "C": "$\\begin{aligned}F(x)=\\begin{cases}0, & \\quad x<0\\\\x^{2/3}, & \\quad 0\\leq x<1\\\\1, & \\quad x\\geq 1\\end{cases}\\end{aligned}$",
+        "D": "$\\begin{aligned}F(x)=\\begin{cases}x^{2/3},\\ x<1\\\\ \\\\1,\\ x\\geq1\\end{cases}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0110",
+      "knowledge_points": [
+        "3.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{随机变量} \\, \\lambda \\text{的概率密度为} \\, f(x) = \\frac{1}{2} e^{-|x|}, \\ -\\infty < x < +\\infty , \\text{则} \\, \\lambda \\text{的分布函数} \\, F(x) = ( \\, ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{随机变量}\\lambda \\text{的概率密度为}\\\\&f(x)=\\frac{1}{2}e^{-|t|}(-\\infty < x < +\\infty)=\\begin{cases}\\frac{1}{2}e^{-x},\\; x \\geq 0\\\\1\\\\ \\frac{1}{2}e^{x},\\; x < 0\\end{cases},\\\\&\\text{由连续型随机变量分布函数}F(x)=\\int_{-\\infty}^{x}f(t)dt\\text{得}\\\\&(1)\\text{当}x<0\\text{时，}F(x)=\\int_{-\\infty}^{x}\\frac{1}{2}e^{t}\\,dt=\\frac{1}{2}e^{x},\\\\&(2)\\text{当}x \\geq 0\\text{时，}F(x)=\\int_{-\\infty}^{x}\\frac{1}{2}e^{t}\\,dt+\\int_{0}^{x}\\frac{1}{2}e^{-t}\\,dt=\\frac{1}{2}+(-\\frac{1}{2}e^{-t})|_{0}^{x}=1-\\frac{1}{2}e^{-x}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch034.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.3 分布函数与概率密度",
+      "options": {
+        "A": "$\\begin{aligned}F(x)=\\{\\begin{array}{ll}\\displaystyle \\frac{1}{2}e^{x}, & \\ \\ x<0 \\\n1.5ex] \\\\1-\\displaystyle \\frac{1}{2}e^{-x}, & \\ \\ x\\geq 0\\end{array}\\end{aligned}$",
+        "B": "$\\begin{aligned}F(x)=\\{\\begin{array}{ll}\\displaystyle \\frac{1}{2}e^{x}, & \\ \\ x<0 \\\\ \\\\1-e^{-x/2}, & \\ \\ x\\geq 0\\end{array}\\end{aligned}$",
+        "C": "$\\begin{aligned}F(x)=\\{\\begin{array}{cc}e^{x}, & \\ x<0 \\\\ \\\\1-e^{-x}, & \\ x\\geq 0\\end{array}\\end{aligned}$",
+        "D": "$\\begin{aligned}F(x)=\\{\\begin{array}{ll}\\displaystyle \\frac{1}{2}e^{x}, & \\ \\ x<0 \\\\ \\\\1-e^{-x}, & \\ \\ x\\geq 0\\end{array}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0119",
+      "knowledge_points": [
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设随机变量} \\lambda \\text{的分布函数为} F(x) = \\begin{cases} 0, & x \\leq 0 \\\\ x^2, & 0 < x \\leq 1, \\\\ 1, & 1 < x \\end{cases}, \\text{则概率} P\\{0.3 < X < 0.7\\} = ( \\ ) .\n$$",
+      "answer": "D",
+      "analysis": "$$\n\\begin{aligned}\\text{由连续型随机变量分布函数的性质，有} \\\\P\\{0.3 < X < 0.7\\} = F(0.7) - F(0.3) = 0.7^2 - 0.3^2 = 0.4\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch035.json",
+      "source": "Mufumoca/math",
+      "topic": "2.3.4 分布函数与概率计算",
+      "options": {
+        "A": "$0.7$",
+        "B": "$0.5$",
+        "C": "$0.6$",
+        "D": "$0.4$"
+      }
+    },
+    {
+      "id": "ch03-q0133",
+      "knowledge_points": [
+        "3.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{随机变量}X\\text{的密度函数为}f(x)\\text{，且为偶函数，设}F(x)\\text{是其分布函数，则( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{由} F(x) = \\int_{-\\infty}^{x} f(x) dx \\text{有} \\\\ F(-a) = \\int_{-\\infty}^{-a} f(x) dx = - \\int_{+\\infty}^{a} f(-x) dx = \\int_{a}^{+\\infty} f(x) dx \\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch026.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.1 概率密度及其性质",
+      "options": {
+        "A": "$\\begin{aligned}F(-a) = \\int_{a}^{+\\infty} f(x) dx \\, , \\ \\ \\forall a \\in R\\end{aligned}$",
+        "B": "$\\, F ( x ) \\text {为奇函数} \\,$",
+        "C": "$\\begin{array}{l} { r } { F ( x ) \\text {为偶函数} } \\end{array}$",
+        "D": "$\\begin{array}{l} { r } { F ( - a ) = F ( a ) } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch03-q0138",
+      "knowledge_points": [
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设 } \\varphi (x) = \\begin{cases} \\frac{x}{c} e^{-x^{2}/2c}, & x > 0 \\\\ 0, & x \\leq 0 \\end{cases} \\text{是变量 } \\xi \\text{的概率密度，则常数 } c = ( \\ \\ ) .\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l} \\text {由概率密度的性质} \\int_{- \\infty}^{+\\infty} f(x) dx = 1, \\text {有} \\int_{-\\infty}^{+\\infty} \\varrho(x) dx = \\int_{0}^{+\\infty} \\frac{x}{c} e^{-x^{2}/2c} dx = 1, \\text {即} -e^{-x^{2}/2c}|_{0}^{+\\infty} = 1. \\\\ \\text {当} c > 0 \\text {时，上式成立}. \\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch026.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.1 概率密度及其性质",
+      "options": {
+        "A": "$\\text{任意正常数}$",
+        "B": "$\\text{仅取} 1$",
+        "C": "$\\text{仅取} - 1$",
+        "D": "$\\text{可以是任意非零常数}$"
+      }
+    },
+    {
+      "id": "ch03-q0144",
+      "knowledge_points": [
+        "3.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设}\\varphi(x)\\text{是某随机变量}\\xi\\text{的密度函数，则有}( ).$",
+      "answer": "C",
+      "analysis": "$$\n\\begin{aligned} & \\text{概率密度有2个性质：} \\\\ & (1)\\ f(x)\\geq 0; \\\\ & (2)\\ \\int_{-\\infty}^{+\\infty} f(x)dx=1. \\\\ & \\text{随机变量的分布函数有：} \\\\ & (1)\\ 0\\leq F(x)\\leq 1; \\\\ & (2)\\text{单调非减(若}x_{1}<x_{2},\\text{则}F(x_{1})\\leq F(x_{2})\\text{));} \\\\ & (3)\\ \\lim_{x\\rightarrow +\\infty}F(x)=1\\ (\\lim_{x\\rightarrow -\\infty}F(x)=0; \\\\ & (4)\\text{右连续性(}\\lim_{x\\rightarrow x_{1}}F(x)=F(x_{0})\\text{).} \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch026.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.1 概率密度及其性质",
+      "options": {
+        "A": "$\\begin{array}{l} { r } { 0 \\leq \\varphi ( x ) \\leq 1 } \\end{array}$",
+        "B": "$\\lim_{x \\rightarrow + \\infty} \\varphi(x) = 1$",
+        "C": "$\\int_{- \\infty}^{+ \\infty} \\varphi(x) dx = 1$",
+        "D": "$\\varphi ( x ) { \\text {单调不减} }$"
+      }
+    },
+    {
+      "id": "ch03-q0152",
+      "knowledge_points": [
+        "3.3",
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text{设随机变量} \\, \\lambda \\text{的概率密度为} \\, f(x)=f(-x), \\ F(x)\\text{是} \\lambda \\text{的分布函数. 则对任意实数} \\, a, \\text{错误的是( ).} \\end{array}\n$$",
+      "answer": "D",
+      "analysis": "$$\n\\begin{aligned} & \\text{由} F(x)=\\int_{-\\infty}^{x} f(t)dt \\text{有} \\\\ & \\quad F(-a)=\\int_{-\\infty}^{-a} f(t)dt\\xrightarrow{t=-x}-\\int_{+\\infty}^{a} f(-x)dx=\\int_{a}^{+\\infty} f(x)dx \\\\ & \\quad\\quad=1-\\int_{-\\infty}^{a} f(x)dx=1-F(a). \\\\ & \\text{所以} F(a)=\\int_{-\\infty}^{a} f(t)dt\\xrightarrow{t=-x}-\\int_{+\\infty}^{a} f(-x)dx=\\int_{-a}^{+\\infty} f(x)dx\\,. \\\\ & \\text{当} a=0 \\text{时，} F(-0)=1-F(0)\\Rightarrow F(0)=\\frac{1}{2}\\,. \\text{故} \\\\ & \\quad F(-a)=1-\\int_{-\\infty}^{a} f(x)dx=1-\\int_{-\\infty}^{a} f(x)dx-\\int_{0}^{x} f(x)dx \\\\ & \\quad\\quad=1-F(0)-\\int_{0}^{x} f(x)dx=\\frac{1}{2}-\\int_{0}^{x} f(x)dx\\,. \\\\ & \\quad P\\{X\\leq a\\}=P\\{-a\\leq X\\leq a\\}=F(a)-F(-a)=2F(a)-1\\,. \\\\ & \\quad P\\{X>a\\}=1-P\\{X\\leq a\\}=2-2F(a)\\,. \\\\ & \\text{注意：本题可以直接把}  \\phi(x)  \\text{当做标准正态密度函数来计算。} \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch026.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.1 概率密度及其性质",
+      "options": {
+        "A": "$\\begin{aligned}P\\{|X|\\leq a\\}=2F(a)-1\\,,\\;\\;(a>0)\\end{aligned}$",
+        "B": "$\\begin{aligned}F(a)=\\int_{-a}^{+\\infty} f(x) dx\\end{aligned}$",
+        "C": "$\\begin{aligned}P\\{|X>a\\}=2-2F(a)\\,,\\;\\;(a>0)\\end{aligned}$",
+        "D": "$\\begin{array}{l} { l } { { F ( - a ) = 1 - \\displaystyle \\int _ { 0 } ^ { a } f ( x ) d x } } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch03-q0159",
+      "knowledge_points": [
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{若随机变量} \\xi \\sim U[1,6], \\text{则方程} x^{2} + \\xi x + 1 = 0 \\text{有实根的概率为( )}.$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{要使} x^{2}+\\xi x+1=0 \\text{有实根，则必须满足} b^{2}-4ac=\\xi^{2}-4\\geq 0,\\text{即有实根的概率为} \\\\ & P\\{\\xi^{2}-4\\geq 0\\}=P\\{\\xi\\geq 2\\}+P\\{\\xi\\leq-2\\}=\\frac{4}{5}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch029.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.1.1 均匀分布与指数分布",
+      "options": {
+        "A": "$\\frac { 4 } { 5 }$",
+        "B": "$\\frac { 1 } { 5 }$",
+        "C": "$\\frac {2}{5}$",
+        "D": "$\\frac { 3 } { 5 }$"
+      }
+    },
+    {
+      "id": "ch03-q0165",
+      "knowledge_points": [
+        "3.4",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设} \\zeta \\text{在}[-3,5]\\text{上服从均匀分布，事件}B \\text{为“方程}x^{2}-\\zeta x+1=0\\text{有实根}”，\\text{则}P(B)=()\\text {.}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{一元二次方程}x^2-\\xi x+1=0 \\text{有实根的充要条件是}\\\\ \\xi^2-4\\geq 0,\\\\ \\text{又}\\xi \\text{为随机变量，所以方程有实根的概率}P(B)\\text{为}\\\\ P(B)=P\\{\\xi^2-4\\geq 0\\}=P\\{\\xi\\leq -2\\text{或}\\xi\\geq 2\\}\\\\ =P\\{\\xi\\leq -2\\}+P\\{\\xi\\geq 2\\}\\\\ =\\int_{-\\frac{\\pi}{3}}^{-\\frac{\\pi}{2}}\\!\\!dx+\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\!\\!dx=\\frac{1}{2}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch029.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.1.1 均匀分布与指数分布",
+      "options": {
+        "A": "$\\frac { 1 } { 2 }$",
+        "B": "$\\frac { 3 } { 4 }$",
+        "C": "$\\frac { 3 } { 8 }$",
+        "D": "$1$"
+      }
+    },
+    {
+      "id": "ch03-q0167",
+      "knowledge_points": [
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{已知}X\\sim f(x)=\\begin{cases}c\\lambda e^{-\\lambda x},\\,x>a\\\\ 0,\\quad\\text{其它}\\end{cases}(\\lambda>0)，\\text{关于常数}c\\text{及}P\\{a-1<X\\leq a+1\\},\\text{下列说法正确的是( ).}\n$$",
+      "answer": "C",
+      "analysis": "$$\n\\begin{aligned}&\\text{由概率密度函数的性质知}\\int_{-\\infty}^{+\\infty}f(x)dx=1,\\ \\text{而}\\\\&\\quad\\int_{-\\infty}^{+\\infty}f(x)dx=\\int_{-\\infty}^{a}0dx+\\int_{a}^{+\\infty}c\\lambda e^{-\\lambda x}dx\\\\&\\quad \\\\&\\quad \\\\&\\quad \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch029.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.1.1 均匀分布与指数分布",
+      "options": {
+        "A": "$\\begin{array}{l} { r } { P \\{ a - 1 < X \\leq a + 1 \\} \\, = e ^ { - \\lambda } } \\end{array}$",
+        "B": "$\\begin{aligned}c = e^{j a} - 2\\end{aligned}$",
+        "C": "$\\begin{aligned}P\\{a-1 < X \\leq a+1\\} \\, = 1 - e^{-\\lambda}\\end{aligned}$",
+        "D": "$\\begin{aligned}c = e^{j a} + 1\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0173",
+      "knowledge_points": [
+        "3.4",
+        "2.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned} \\text{某型号电子管，其寿命(以小时计)为一随机变量}X,，\\text{概率密度}\\ f(x)=\\begin{cases} \\dfrac{100}{x^{2}},\\ x\\geq 100 \\\\ \\\\ 0, \\ \\ \\text{其它} \\end{cases}, \\text{则三个电子管使用}150 \\text{小时都不需要更换的概率为}().\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} P\\{X>150\\}&=\\int_{150}^{+\\infty}f(x)dx=\\int_{150}^{+\\infty}\\frac{100}{x^{2}}dx\\\\&=-\\frac{100}{x}\\int_{150}^{+\\infty}f(x)dx=\\frac{100}{150}=\\frac{2}{3}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch031.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.2 一般连续型随机变量事件的概率计算",
+      "options": {
+        "A": "$\\frac { 8 } { 27 }$",
+        "B": "$\\frac {1}{27}$",
+        "C": "$\\frac { 16 } { 27 }$",
+        "D": "$\\frac { 10 } { 27 }$"
+      }
+    },
+    {
+      "id": "ch03-q0223",
+      "knowledge_points": [
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设 } \\xi \\sim N(2, 2^3), \\text{ 且有 } \\Phi(4) = 1, \\ \\Phi(3) = 0.99865, \\ \\Phi(2) = 0.9772, \\ \\Phi(1) = 0.8413, \\text{ 则 } P\\{-4 < \\xi < -1\\} = (\\text{.})$",
+      "answer": "B",
+      "analysis": "$$\n\\begin{aligned}&\\text{若}X\\sim N(\\mu,\\sigma^2)\\text{，则}\\frac{X-\\mu}{\\sigma}\\sim N(0,1)\\,,\\\\&\\text{所以}\\,\\,\\,U=\\frac{\\xi-2}{3}\\sim N(0,1)\\,,\\\\&\\text{从而}\\,\\,\\,P\\{-4<\\xi<-1\\}=P\\{-\\frac{-4-2}{3}<\\frac{\\xi-2}{3}<\\frac{-1-2}{3}\\}=P\\{-2<U<-1\\}\\,,\\\\&\\text{又}P\\{-2<U<-1\\}=\\Phi(-1)-\\Phi(-2)=[1-\\Phi(1)]-[1-\\Phi(2)]=\\Phi(2)-\\Phi(1)\\\\&\\quad=0.9772-0.8413=0.1359\\,.\\\\&\\text{故}\\,\\,\\,P\\{-4<\\xi<-1\\}=0.1359\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch028.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.3 正态分布标准化与应用",
+      "options": {
+        "A": "$0.8413$",
+        "B": "$0.1359$",
+        "C": "$0.9772$",
+        "D": "$0.2618$"
+      }
+    },
+    {
+      "id": "ch03-q0228",
+      "knowledge_points": [
+        "3.5",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {设} \\xi \\sim N(0,1), \\text {已知} \\xi \\text {的分布函数为} P\\{\\zeta \\leq x\\} = F(x)(0 \\leq x < +\\infty) \\text {且} 0 < a < b, \\text {用分布函数} F(x) \\text {之值表示概率} \\\\ P\\{-b < \\zeta \\leq -a\\} = (\\ )\\ . \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{标准正态分布}F(x)\\text{在}x=-t\\,(t>0)\\text{的概率计算为}F(-t)=1-F(t)\\,,\\\\&\\text{故}\\,\\,\\,P\\{-b<\\xi\\leq-a\\}=F(-a)-F(-b)=[1-F(a)]-[1-F(b)]=F(b)-F(a)\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch030.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.1.2 正态分布",
+      "options": {
+        "A": "$F(b) - F(a)$",
+        "B": "$\\, F ( b ) + F ( a ) - 1 \\,$",
+        "C": "$F(a) + 1 - F(b)$",
+        "D": "$\\underline{2 - [F(a) + F(b)]}$"
+      }
+    },
+    {
+      "id": "ch03-q0235",
+      "knowledge_points": [
+        "3.5",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text {设} \\zeta \\sim N(0,1), \\text {已知} \\zeta \\text {的分布函数} P\\{\\zeta \\leq x\\} = F(x)(0 \\leq x < + \\infty) \\text {且} a > 0, \\text {用分布函数} F(x) \\text {之值表示概率} \\\\ P\\{\\xi < a\\} = (\\quad). \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{由标准正态分布的对称性，有} \\\\P\\{|\\xi|<a\\}&=P\\{-a<\\xi<a\\}=F(a)-F(-a)=2F(a)-1\\;.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch030.json",
+      "source": "Mufumoca/math",
+      "topic": "2.2.4.1.2 正态分布",
+      "options": {
+        "A": "$2 F ( a ) - 1$",
+        "B": "$F(a)$",
+        "C": "$1 - F (a)$",
+        "D": "$2[1-F(a)]$"
+      }
+    },
+    {
+      "id": "ch03-q0249",
+      "knowledge_points": [
+        "3.6",
+        "3.5",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{设}X\\sim N(0,1),\\text{关于}Y=2X^{2}+1\\text{的概率密度，正确的是( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{因}y=2x^2+1 \\text{是非单调函数，故用分布函数法先求}F_y(y).\\\\ F_y(y)=P\\{Y\\leq y\\}=P\\{2X^2+1\\leq y\\}(\\text{当}y>1\\text{时})\\\\ =P\\left\\{-\\sqrt{\\frac{y-1}{2}}\\leq X\\leq \\sqrt{\\frac{y-1}{2}}\\right\\}=\\int_{-\\sqrt{\\frac{y-1}{2}}}^{\\sqrt{\\frac{y-1}{2}}}\\frac{1}{2\\pi}e^{-\\frac{x^2}{2}}dx,\\\\ \\text{所以}f_y(y)=F_y(y)=\\frac{2}{\\sqrt{2\\pi}}e^{-\\frac{1}{2}\\frac{y-1}{2}}\\cdot\\frac{1}{2\\sqrt{2\\sqrt{y-1}}},y>1,\\text{于是}\\\\ f_y(y)=\\begin{cases} \\frac{1}{2\\sqrt{\\pi(y-1)}}e^{-\\frac{y-1}{4}},y>1\\\\ 0,\\quad y\\leq 1 \\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch037.json",
+      "source": "Mufumoca/math",
+      "topic": "2.4.2.1 连续函数情形",
+      "options": {
+        "A": "$\\begin{aligned}f_{y}(y) = \\frac{1}{2 \\sqrt{\\pi (y-1)}} e^{-\\frac{y-1}{4}} \\; , \\; \\; y > 1\\end{aligned}$",
+        "B": "$\\begin{aligned}f_{y}(y) = \\frac{1}{2 \\sqrt{\\pi (y-1)}} e^{-\\frac{y-1}{4}} \\; , \\; \\; y < 1\\end{aligned}$",
+        "C": "$\\begin{aligned}f_{y}(y)=0, \\ \\ y>1\\end{aligned}$",
+        "D": "$\\begin{aligned}f_{y}(y)=\\frac{1}{2\\sqrt{\\pi(y-1)}}e, \\ \\ y<1\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch03-q0254",
+      "knowledge_points": [
+        "3.5",
+        "3.6"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设}\\,\\zeta \\text{服从正态分布} \\, N(1,4)\\,,\\,\\text{则}\\,\\eta = \\zeta - 1 \\text{的分布密度}\\,\\varphi_{\\eta}(y) = (\\,).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{设随机变量 } X \\text{ 有密度函数 } f_{x}(y),\\ Y=g(X) \\text{ 是连续的随机变量，} y=g(x) \\text{ 是严格单调函数，其反函数为} \\\\& \\quad x=h(y), \\text{ 则随机变量 } Y \\text{ 的概率密度为 } f_{Y}(y)=f_{x}(h(y))|h'(y)|, \\\\& \\text{所以}\\ \\ \\varphi_{y}(y)=\\varphi_{x}(h(y))|h'(y)|=\\frac{1}{2\\sqrt{2\\pi}}e^{-[(y+1)-1]^{2/8}}, 1=\\frac{1}{2\\sqrt{2\\pi}}e^{-y^{2/8}}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch037.json",
+      "source": "Mufumoca/math",
+      "topic": "2.4.2.1 连续函数情形",
+      "options": {
+        "A": "$\\varphi_{\\eta}(y) = \\frac{1}{2 \\sqrt{2 \\pi}} e^{-y^{2}/8}$",
+        "B": "$\\varphi_{\\eta}(y) = \\frac{1}{\\sqrt{2\\pi}} e^{-y^{2}/8}$",
+        "C": "$\\varphi_{\\eta}(y)=\\frac{1}{\\sqrt{2\\pi}}e^{-y^{2}/4}$",
+        "D": "$\\varphi_{\\eta}(y)=\\frac{2}{\\sqrt{2\\pi}}e^{-y^{2}/4}$"
+      }
+    },
+    {
+      "id": "ch03-q0296",
+      "knowledge_points": [
+        "3.6",
+        "3.5",
+        "3.3",
+        "3.4"
+      ],
+      "type": "fill_blank",
+      "difficulty": 3,
+      "prompt": "设随机变量 $X$ 服从正态分布 $N(0,1)$，则随机变量 $Y=|X|$ 的概率密度\n$f_Y(y)=$________。",
+      "answer": "$f_Y(y)=\\begin{cases}0,&y\\le 0,\\\\[1mm] \\dfrac{2}{\\sqrt{2\\pi}}e^{-y^2/2},&y>0.\\end{cases}$",
+      "analysis": "当 $y>0$ 时，\n$F_Y(y)=P(|X|\\le y)=P(-y\\le X\\le y)=2\\Phi(y)-1$；\n当 $y\\le0$ 时，$F_Y(y)=0$。对 $F_Y$ 求导得\n$f_Y(y)=2\\varphi(y)=\\dfrac{2}{\\sqrt{2\\pi}}e^{-y^2/2}\\ (y>0)$，其余为 $0$。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "随机变量函数的分布"
+    },
+    {
+      "id": "ch03-q0311",
+      "knowledge_points": [
+        "3.5",
+        "3.2",
+        "5.1",
+        "5.2"
+      ],
+      "type": "short_answer",
+      "difficulty": 3,
+      "prompt": "设考生的外语成绩（百分制）\\(X\\) 服从正态分布，平均成绩（即参数 \\(\\mu\\) 之值）为 72 分，96 分以上的人占考生总数的 \\(2.3\\%\\)。今任取 100 个考生的成绩，以 \\(Y\\) 表示成绩在 60 分至 84 分之间的人数，求：（1）\\(Y\\) 的分布列；（2）\\(EY\\) 和 \\(DY\\)。已知 \\(\\Phi(2)=0.977,\\ \\Phi(1)=0.8413\\)。",
+      "answer": "（1）\\(Y\\sim B(100,0.6826)\\)，\\(P(Y=k)=C_{100}^k(0.6826)^k(0.3174)^{100-k}\\)，\\(k=0,1,\\ldots,100\\)；（2）\\(EY=68.26,\\ DY\\approx21.6657\\)。",
+      "analysis": "由 \\(P(X>96)=0.023\\) 得 \\(1-\\Phi(\\frac{24}{\\sigma})=0.023\\)，故 \\(\\Phi(\\frac{24}{\\sigma})=0.977=\\Phi(2)\\)，得 \\(\\sigma=12\\)。于是 \\(p=P(60\\le X\\le84)=\\Phi(1)-\\Phi(-1)=2\\Phi(1)-1=0.6826\\)，故 \\(Y\\sim B(100,0.6826)\\)，\\(EY=100p=68.26\\)，\\(DY=100p(1-p)\\approx21.6657\\)。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "正态分布"
+    },
+    {
+      "id": "ch04-q0002",
+      "knowledge_points": [
+        "4.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知离散随机向量} (X,Y) \\text{的联合分布律为} p_{ij} = \\frac{i+j}{30},\\ \\ i = 0,1,2,3,\\ j = 0,1,2,\\ \\text{则} \\ P\\{X+Y=4\\} = (\\ \\ ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{根据联合分布律的概率计算式子}P\\{X,Y\\in D\\}&=\\sum_{(x,y)\\in D}p_{ij},\\text{有}\\\\P\\{X+Y=4\\}&=\\sum_{i=0}^{3}p_{i,4-i}=p_{22}+p_{31}=\\frac{4}{15}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch041.json",
+      "source": "Mufumoca/math",
+      "topic": "3.2.1.1 联合分布律",
+      "options": {
+        "A": "$\\frac { 4 } { 15 }$",
+        "B": "$\\frac { 7 } { 30 }$",
+        "C": "$\\frac { 3 } { 5 }$",
+        "D": "$\\frac { 2 } { 5 }$"
+      }
+    },
+    {
+      "id": "ch04-q0009",
+      "knowledge_points": [
+        "3.4",
+        "3.6"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned}\\text{设随机变量}Y \\text{服从参数为1的指数分布，随机变量}\\\\X_{k}=\\begin{cases}0,\\;Y\\leq k\\\\1,\\;Y>k\\end{cases},\\;k=1,2,\\\\ \\text{则}\\{X_{1}=1\\}\\text{的概率为}（）. \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{因为} \\; Y \\text{服从参数为} 1 \\text{的指数分布，} \\; X_{1} = \\begin{cases} 0, \\text{若} Y \\leq 1 \\\\ 1, \\text{若} Y > 1 \\end{cases}, \\; \\text{所以有} \\\\ P\\{X_{1} = 1\\} = P\\{Y > 1\\} = \\int_{1}^{+\\infty} e^{-y} dy = e^{-1}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch041.json",
+      "source": "Mufumoca/math",
+      "topic": "3.2.1.1 联合分布律",
+      "options": {
+        "A": "$e ^ { - 1 }$",
+        "B": "$e^{-1} - e^{-2}$",
+        "C": "$e ^ { - 2 }$",
+        "D": "$1 - e ^ { - 2 }$"
+      }
+    },
+    {
+      "id": "ch04-q0028",
+      "knowledge_points": [
+        "4.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{二维随机变量} (X,Y) \\text{的联合分布函数} F(X,Y) \\text{的定义是，对任意实数} x,y，( ).$",
+      "answer": "A",
+      "analysis": "$\\text{根据定义，} \\, F(x,y) = P\\{X \\leq x, \\, Y \\leq y\\}.$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch040.json",
+      "source": "Mufumoca/math",
+      "topic": "3.1.2 二维连续型随机变量及其分布的概念",
+      "options": {
+        "A": "$\\begin{aligned}F(x,y)=P\\{X\\leq x,Y\\leq y\\}\\end{aligned}$",
+        "B": "$\\begin{aligned}F(x,y)=P\\{X<x,Y<y\\}\\end{aligned}$",
+        "C": "$\\begin{aligned}F(x,y)=P\\{X<x,Y\\leq y\\}\\end{aligned}$",
+        "D": "$\\begin{aligned}F(x,y)=P\\{X\\leq x, Y< y\\}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0037",
+      "knowledge_points": [
+        "4.1",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{用} (X, Y) \\text{的联合分布函数} F (X, Y) \\text{表示} P \\{ X > a, \\, Y > b \\} = ( \\ \\ ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{根据联合分布函数的定义} \\, F(x,y)=P\\{X\\leq x, Y\\leq y\\}\\,, \\text{有} \\\\&\\qquad P\\{X>a, Y>b\\}=1+F(a,b)-F(+\\infty,b)-F(a,+\\infty)\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch040.json",
+      "source": "Mufumoca/math",
+      "topic": "3.1.2 二维连续型随机变量及其分布的概念",
+      "options": {
+        "A": "$1 + F (a , b ) - F ( + \\infty , b ) - F ( a , + \\infty )$",
+        "B": "$F(b,c)-F(a,c)$",
+        "C": "$F(a,b)-F(a,b-0)$",
+        "D": "$F(-\\infty,a)-F(-\\infty,0)$"
+      }
+    },
+    {
+      "id": "ch04-q0040",
+      "knowledge_points": [
+        "4.1",
+        "1.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知二维随机变量}(\\xi,\\eta)\\text{的联合分布函数}F(x,y)=P\\{\\xi<x,\\eta<y\\},\\text{则事件}\\{\\xi\\geq 2,\\eta\\geq 3\\}\\text{的概率是}( ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}P\\{\\xi\\geq 2, \\eta\\geq 3\\} &= P\\{\\xi\\geq 2\\} - P\\{\\xi\\geq 2, \\eta<3\\}\\\\&= \\left[1-P(\\xi<2)\\right] - \\left[P\\{\\eta<3\\} - P\\{\\xi<2, \\eta<3\\}\\right]\\\\&= 1 - F(2, +\\infty) - F(+\\infty, 3) + F(2, 3)\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch040.json",
+      "source": "Mufumoca/math",
+      "topic": "3.1.2 二维连续型随机变量及其分布的概念",
+      "options": {
+        "A": "$1 - F(2, +\\infty) - F(+\\infty, 3) + F(2, 3)$",
+        "B": "$F(2, 3)$",
+        "C": "$F(2, +\\infty)$",
+        "D": "$1 - F(2, 3)$"
+      }
+    },
+    {
+      "id": "ch04-q0042",
+      "knowledge_points": [
+        "4.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设随机变量}(\\xi,\\eta)\\text{的分布函数为}F(x,y),\\text{其边缘分布函数}F_{\\eta}(y)\\text{为}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{假设}(\\xi,\\eta)\\text{存在密度函数}f(x,y),\\text{则}\\\\F_{y}(y)=&\\int_{-\\infty}^{y}f_{y}(t)dt=\\int_{-\\infty}^{y}[\\int_{-\\infty}^{+\\infty}f(x,t)dx]dt\\\\=&\\int_{-\\infty}^{y}[\\lim_{x\\rightarrow+\\infty}\\int_{-\\infty}^{x}f(x,t)du]dt=\\lim_{x\\rightarrow+\\infty}\\int_{-\\infty}^{y}\\int_{-\\infty}^{x}f(u,t)dudt\\\\=&\\lim_{x\\rightarrow+\\infty}F(x,y),\\\\ \\text{同理},\\ F_{\\xi}(x)=\\lim_{y\\rightarrow+\\infty}F(x,y).\\\\ \\text{当然，当}(\\xi,\\eta)\\text{为离散型的时候，同样满足},\\\\F_{\\xi}(x)=\\lim_{y\\rightarrow+\\infty}F(x,y),\\ F_{\\eta}(y)=\\lim_{x\\rightarrow+\\infty}F(x,y).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch040.json",
+      "source": "Mufumoca/math",
+      "topic": "3.1.2 二维连续型随机变量及其分布的概念",
+      "options": {
+        "A": "$\\lim_{x \\rightarrow + \\infty} F(x, y)$",
+        "B": "$\\lim_{y \\rightarrow -\\infty} F(x, y)$",
+        "C": "$F(x, 0)$",
+        "D": "$F(0, x)$"
+      }
+    },
+    {
+      "id": "ch04-q0054",
+      "knowledge_points": [
+        "4.1",
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\text{设二维随机变量}(\\xi,\\eta)\\text{的联合概率密度函数是}\\varphi(x,y)，\\text{则关于}\\xi\\text{的边缘分布函数}\nF_{1}(x)=(\\begin{array}{c} \\end{array}.\n$$",
+      "answer": "A",
+      "analysis": "$\\text{根据连续型随机变量边缘分布的定义有} \\, F_{1}(x) = \\int_{-\\infty}^{x} \\left\\{ \\int_{-\\infty}^{+\\infty} \\varphi\\left(x,y\\right) dy \\right\\} dx \\, .$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch048.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.1.2 联合与边缘概率密度",
+      "options": {
+        "A": "$\\int_{-\\infty}^{x}\\left\\{\\int_{-\\infty}^{+\\infty}\\varphi\\left(x,y\\right)dy\\right\\}dx$",
+        "B": "$\\int_{- \\infty}^{x} \\varphi(x,y) d x$",
+        "C": "$\\varphi (x, + \\infty )$",
+        "D": "$\\int_{-x}^{x} \\varphi(x,y) d y$"
+      }
+    },
+    {
+      "id": "ch04-q0056",
+      "knowledge_points": [
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设连续型随机向量} (X,Y) \\text{的联合密度为} f(x,y)=\\begin{cases} 6xy,\\ 0<x<1,0<y<2(1-x) \\\\ \\quad 0,\\ \\ \\text{其它} \\end{cases}, \\text{则} X \\text{的边缘概率密度为}().\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{随机变量} \\, \\lambda \\text{ 的边缘概率密度为} \\, f_{\\lambda}(x)=\\int_{-\\infty}^{+\\infty} f(x,y) dy, \\\\& \\text{则当} \\, 0<x<1 \\text{时，} \\, f_{\\lambda}(x)=\\int_{0}^{2(1-x)} 6xy dy=12x(1-x)^2. \\\\& \\text{当} \\, x \\leq 0 \\text{或者} \\, x \\geq 1 \\text{时，} \\, f(x,y)=0, \\text{从而} \\, f_{\\lambda}(x)=0. \\\\& \\text{故} \\, \\lambda \\text{的边缘概率密度为} \\\\& \\quad f_{\\lambda}(x)=\\begin{cases} 12x(1-x), \\, \\, 0<x<1 \\\\ 0, \\quad \\text{其它} \\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch048.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.1.2 联合与边缘概率密度",
+      "options": {
+        "A": "$\\begin{aligned}f_{x}(x)=\\{\\begin{aligned}12x(1-x)^{2}, & \\ 0<x<1\\\\0, & \\ \\ \\ \\ \\ \\ \\ \\text{其它}\\end{aligned}\\end{aligned}$",
+        "B": "$\\begin{aligned}f_{\\lambda}(x)=\\begin{cases}6x(1-x)^2, \\ 0\\leq x\\leq 1\\\\ \\ \\ \\ \\ \\ \\ 0, \\ \\ \\ \\ \\ \\ \\text{其他}\\end{cases}\\end{aligned}$",
+        "C": "$\\begin{aligned}f_{\\chi}(x) = 12x (1-x^2)\\end{aligned}$",
+        "D": "$\\begin{aligned}f_{\\chi}(x)=\\begin{cases}3x(1-\\dfrac{x}{2})^{2},\\ 0<x\\leq 2\\\\ \\quad\\quad\\quad0,\\qquad\\text{其它}\\end{cases}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0063",
+      "knowledge_points": [
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned}\\text{设二维随机变量} (X,Y) \\text{的概率密度为}\\\\f(x,y) = \\begin{cases}4.8y(1-x), & 0 \\leq x \\leq 1, x \\leq y \\leq 1 \\\\0, & \\text{其它}\\end{cases}, \\\\\\text{则边缘概率密度 } f_{Y}(y) = ( ).\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}f_{y}(y)=\\int_{-\\infty}^{+\\infty}f(x,y)dx=\\begin{cases}\\int_{0}^{y}4.8y(1-x)dx,\\;0\\leq y\\leq 1\\\\0,\\quad\\text{其它}\\end{cases}=\\begin{cases}2.4y^{2}(2-y),\\;0\\leq y\\leq 1\\\\0,\\quad\\text{其它}\\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch048.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.1.2 联合与边缘概率密度",
+      "options": {
+        "A": "$\\begin{aligned}\\begin{cases}2.4y^2(2-y),\\; 0\\leq y\\leq 1\\\\ \\qquad0,\\qquad\\text{其它}\\end{cases}\\end{aligned}$",
+        "B": "$\\begin{aligned}\\begin{cases}2.4y(4y-y^2),\\; 0\\leq y\\leq 1\\\\ \\qquad\\;\\;0,\\qquad\\;\\; \\text{其它}\\end{cases}\\end{aligned}$",
+        "C": "$\\begin{aligned}\\{\\begin{aligned}4.8y^2(2-y), & \\ 0\\leq y\\leq 1\\\\0, & \\quad\\quad\\text{其它}\\end{aligned}\\end{aligned}$",
+        "D": "$\\begin{aligned}\\{\\begin{aligned}4.8y(y-y^2), & \\ 0\\leq y\\leq 1\\\\0, & \\quad\\ \\ \\ \\text{其它}\\end{aligned}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0075",
+      "knowledge_points": [
+        "4.3",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text {设二维随机变量} (\\xi , \\eta ) \\text {的联合概率密度是} \\varphi ( x , y ) = \\frac { 1 } { 2 \\pi \\sigma ^ { 2 } } e ^ { - \\frac { x ^ { 2 } + y ^ { 2 } } { 2 \\sigma ^ { 2 } } } ( \\sigma > 0 ) , \\text {则可得关于} \\xi \\text {的边缘分布密度为} \\\\ \\varphi _ { 1 } ( x ) = ( \\ ) . \\end{array}\n$$",
+      "answer": "B",
+      "analysis": "$$\n\\begin{aligned}\\begin{array}{l}\\text{根据联合正态分布的性质，可知}\\zeta,\\eta\\text{独立，于是}\\\\ \\varphi_{i}(x)=\\frac{1}{\\sqrt{2\\pi\\sigma}}e^{-\\frac{x^{2}}{2\\sigma^{2}}}\\left(\\sigma>0\\right).\\end{array}\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch050.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.2.1 二维均匀分布",
+      "options": {
+        "A": "$\\frac { 1 } { \\sqrt { 2 \\pi } } e ^ { - \\frac { x ^ { 2 } } { 2 \\sigma ^ { 2 } } }$",
+        "B": "$\\frac { 1 } { \\sqrt { 2 \\pi } \\sigma } e ^ { - \\frac { x ^ { 2 } } { 2 \\sigma ^ { 2 } } }$",
+        "C": "$\\frac { 1 } { \\sqrt { 2 \\pi } } e ^ { - \\frac { x ^ { 2 } } { 2 } }$",
+        "D": "$\\frac { 1 } { 2 \\pi \\sigma } e ^ { - \\frac { x ^ { 2 } } { 2 \\sigma ^ { 2 } } }$"
+      }
+    },
+    {
+      "id": "ch04-q0080",
+      "knowledge_points": [
+        "4.3",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{aligned}\\varphi(x,y)&=\\frac{1}{2\\pi\\sigma_{1}\\sigma_{2}\\sqrt{1-\\rho^{2}}}\\exp\\left\\{-\\frac{1}{2\\left(1-\\rho^{2}\\right)}\\left[\\frac{\\left(x-a\\right)^{2}}{\\sigma_{1}^{2}}-\\frac{2\\rho(x-a)\\left(y-b\\right)}{\\sigma_{1}\\sigma_{2}}+\\frac{\\left(y-b\\right)^{2}}{\\sigma_{2}^{2}}\\right]\\right\\}\\end{aligned} \\text{其中} a,b,\\sigma_{1},\\sigma_{2},\\rho \\text{均为常数}，\\text{且} \\sigma_{1}>0,\\sigma_{2}>0,|\\rho|<1，\\text{则求得关于} \\xi \\text{及关于} \\eta \\text{的边缘概率密度} \\varphi_{1}\\left(x\\right) \\text{与} \\varphi_{2}\\left(y\\right) \\text{分别是}（.）\n$$",
+      "answer": "C",
+      "analysis": "$$\n\\begin{aligned}f_{c}(x)=\\frac{1}{\\sqrt{2\\pi}\\sigma_{1}}e^{-\\frac{(x-a)^{2}}{2\\sigma_{1}^{2}}},\\ f_{\\eta}(y)=\\frac{1}{\\sqrt{2\\pi}\\sigma_{2}}e^{-\\frac{(y-b)^{2}}{2\\sigma_{2}^{2}}}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch050.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.2.1 二维均匀分布",
+      "options": {
+        "A": "$\\begin{aligned}f_{\\zeta}(x) = \\frac{1}{\\sqrt{2\\pi \\sigma_1}} e^{-\\frac{(x-b)^2}{2\\sigma_1^2}}\\;,\\;\\;f_{\\eta}(y) = \\frac{1}{\\sqrt{2\\pi \\sigma_2}} e^{-\\frac{(y-a)^2}{2\\sigma_2^2}}\\end{aligned}$",
+        "B": "$\\begin{aligned}f_{\\zeta}(x)=\\frac{1}{\\sqrt{2\\pi}\\sigma_{2}}e^{-\\frac{(x-a)^{2}}{2\\sigma_{1}^{2}}},\\;\\;f_{\\eta}(y)=\\frac{1}{\\sqrt{2\\pi}\\sigma_{1}}e^{-\\frac{(y-b)^{2}}{2\\sigma_{2}^{2}}}\\end{aligned}$",
+        "C": "$\\begin{aligned}f_{\\xi}(x) = \\frac{1}{\\sqrt{2\\pi}\\sigma_1} e^{-\\frac{(x-a)^2}{2\\sigma_1^2}} , \\;\\; f_{\\eta}(y) = \\frac{1}{\\sqrt{2\\pi}\\sigma_2} e^{-\\frac{(y-b)^2}{2\\sigma_2^2}}\\end{aligned}$",
+        "D": "$\\begin{aligned}f_{\\zeta}(x) = \\frac{1}{\\sqrt{2\\pi}\\sigma_{2}} e^{-\\frac{(x-b)^{2}}{2\\sigma_{1}^{2}}},\\;\\;f_{\\eta}(y) = \\frac{1}{\\sqrt{2\\pi}\\sigma_{1}} e^{-\\frac{(y-a)^{2}}{2\\sigma_{2}^{2}}}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0082",
+      "knowledge_points": [
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text{设}(X,Y) \\text{服从圆域}D: x^{2}+y^{2}\\leq 1 \\text{上的均匀分布，记}(X,Y) \\text{的概率密度为}f(x,y)，\\text{则}f(0,0)=()\\ . \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{如图，首先求圆域}D\\text{的面积}\\\\&\\quad S_D=\\pi r^2=\\pi,\\\\&\\text{根据均匀联合分布的定义，得}\\\\&\\quad f(x,y)=\\begin{cases}\\frac{1}{\\pi},\\ x^2+y^2\\leq 1\\\\0,\\ \\text{其它}\\end{cases},\\\\&\\text{由于}(0,0)\\in D,\\ \\text{故}f(0,0)=\\frac{1}{\\pi}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch050.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.2.1 二维均匀分布",
+      "options": {
+        "A": "$\\frac { 1 } { \\pi }$",
+        "B": "$1$",
+        "C": "$\\frac { 1 } { 2 }$",
+        "D": "$\\frac { 1 } { \\pi ^ { 2 } }$"
+      }
+    },
+    {
+      "id": "ch04-q0096",
+      "knowledge_points": [
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{若} \\, \\bigl( \\xi , \\eta \\bigr) \\text{的联合概率密度为} \\, \\varphi \\bigl( x , y \\bigr) = \\begin{cases} e^{-(x+y)}, \\ x > 0 , y > 0 \\\\ \\ \\ \\ \\ \\ 0, \\quad \\text{其它} \\end{cases} , \\text{则有} \\, P \\bigl\\{ \\xi > 1 \\bigr\\} = \\, ( \\ ) \\, .\n$$",
+      "answer": "C",
+      "analysis": "$$\n\\begin{array}{l}P\\bigl\\{\\xi > 1 \\bigr\\} = 1 - P\\bigl\\{\\xi \\leq 1 \\bigr\\} = 1 - \\int_{0}^{1} e^{-x} dx \\int_{0}^{+ \\infty} e^{-y} dy = 1 - (1 - e^{-1}) = e^{-1}\\,.\\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch052.json",
+      "source": "Mufumoca/math",
+      "topic": "3.3.3 二维连续型随机变量的概率计算",
+      "options": {
+        "A": "$1 - e ^ { - 2 }$",
+        "B": "$1 - e ^ { - 1 }$",
+        "C": "$e ^ { - 1 }$",
+        "D": "$e ^ { - 2 }$"
+      }
+    },
+    {
+      "id": "ch04-q0124",
+      "knowledge_points": [
+        "4.5",
+        "3.5",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{两个相互独立的随机变量}x\\text{和}y\\text{分别服从正态分布}N(0,1),N(1,1),\\ \\text{则}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{因为} X\\sim N(0,1),\\ Y\\sim N(1,1),\\ \\text{且} X\\text{与} Y\\text{相互独立，所以} \\\\ X+Y\\sim N(1,2),\\ X-Y\\sim N(-1,2),\\\\ \\text{由正态分布性质知，} \\ P\\{X+Y\\leq 1\\}=\\frac{1}{2}\\text{成立}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch059.json",
+      "source": "Mufumoca/math",
+      "topic": "3.5.4 常见随机变量的独立性",
+      "options": {
+        "A": "$\\begin{aligned}P\\{X+Y\\leq 1\\}=\\frac{1}{2}\\end{aligned}$",
+        "B": "$\\begin{aligned}P\\{X-Y \\leq 1\\} = \\frac{1}{2}\\end{aligned}$",
+        "C": "$\\begin{aligned}P\\{X-Y \\leq 0\\} = \\frac{1}{2}\\end{aligned}$",
+        "D": "$\\begin{aligned}P\\{X+Y\\leq 0\\}=\\frac{1}{2}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0132",
+      "knowledge_points": [
+        "4.4",
+        "4.3",
+        "3.4",
+        "1.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned} \\text{甲乙两人约定中午} 12:30 \\text{分在某地会面.如果甲来到时间在} 12:15 \\text{到} 12:45 \\text{之间是均匀分布，乙独立地到达，而且到达时间在} 12:00 \\text{到} 13:00 \\text{之间是均匀分布，则甲先到的概率为}(\\text{.}) \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设} \\; x \\text{为甲到达时刻，} y \\text{为乙到达时刻，以12时为起点，以分为单位，依题意} X \\sim U(15,45), Y \\sim U(0,60), \\\\ f_{X}(x) = \\begin{cases} 1/30, & 15 < x < 45 \\\\ 0, & \\text{其它} \\end{cases}, \\; f_{Y}(y) = \\begin{cases} 1/60, & 0 < x < 60 \\\\ 0, & \\text{其它} \\end{cases}, \\\\ \\text{由} \\; x \\text{与} y \\text{独立性知} \\\\ f(x,y) = \\begin{cases} 1/1800, & 15 < x < 45, \\; 0 < y < 60 \\\\ 0, & \\text{其它} \\end{cases}, \\\\ \\text{甲先到的概率为} \\; P\\{X < Y\\}, \\\\ P\\{X < Y\\} = \\int_{15}^{45} \\left[ \\int_{x}^{60} \\frac{1}{1800} dy \\right] dx = 1/2.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch059.json",
+      "source": "Mufumoca/math",
+      "topic": "3.5.4 常见随机变量的独立性",
+      "options": {
+        "A": "$\\frac { 1 } { 2 }$",
+        "B": "$\\frac { 1 } { 3 }$",
+        "C": "$\\frac{5}{6}$",
+        "D": "$\\frac{2}{3}$"
+      }
+    },
+    {
+      "id": "ch04-q0145",
+      "knowledge_points": [
+        "4.5",
+        "4.4",
+        "3.4",
+        "4.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 4,
+      "prompt": "$$\n\\begin{aligned} f_{X}(x) & =\\begin{cases} 1, 0 \\leq x \\leq 1 \\\\ 0, \\ \\ \\text{其它} \\end{cases}, \\ f_{Y}(y) = \\begin{cases} Ae^{-y}, y>0 \\\\ 0, \\ \\ y \\leq 0 \\end{cases}, \\end{aligned} \\text{则随机变量} Z=2X+Y \\text{的概率密度函数为}（.）\n$$",
+      "answer": "B",
+      "analysis": "$$\n\\begin{aligned}&1=\\int_{-\\infty}^{\\pi}f_{x}(y)dy=\\int_{0}^{\\pi}A\\cdot e^{-y}dy=A.\\\\&\\text{因}X\\text{与}Y\\text{相互独立，故}(X,Y)\\text{的联合概率密度为}\\\\&f(x,y)=\\begin{cases}e^{-y},\\ 0\\leq x\\leq 1,\\ y>0\\\\0,\\quad\\text{其它}\\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch062.json",
+      "source": "Mufumoca/math",
+      "topic": "3.6.2 二维连续型随机变量的函数的分布",
+      "options": {
+        "A": "$\\begin{aligned}f_{z}(z)=\\{\\begin{array}{cc}0, & \\quad z<0\\\\1-e^{-z})/2, & \\quad 0\\leq z<2\\\\e^{2}+1)e^{-z}/2, & \\quad z\\geq2\\end{array}\\end{aligned}$",
+        "B": "$\\begin{aligned}f_z(z)=\\begin{cases}0, & z<0\\\\1-e^{-z})/2, & 0\\leq z<2\\\\e^2-1)e^{-z}/2, & z\\geq 2\\end{cases}\\end{aligned}$",
+        "C": "$\\begin{aligned}f_{z}(z)=\\{\\begin{array}{cc}0, & \\ \\ z<0 \\\\ \\\\ (1+e^{-z})/2, & \\ \\ 0\\leq z<2 \\\\ \\\\ (e^{2}+1)e^{-z}/2, & \\ \\ \\ z\\geq2\\end{array}\\end{aligned}$",
+        "D": "$\\begin{aligned}f_{z}(z)=\\{\\begin{array}{cc}0, & \\quad z<0 \\\\1+e^{-z})/2, & \\quad 0\\leq z<2 \\\\e^{2}-1)e^{-z}/2, & \\quad z\\geq 2\\end{array}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch04-q0170",
+      "knowledge_points": [
+        "4.5",
+        "4.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设随机变量}x\\text{和}y\\text{相互独立，其分布函数分别为}F_{x}(x)\\text{与}F_{y}(y)\\text{，则随机变量}Z=\\min(X,Y)\\text{的分布函数}F_{x}(z)\\text{等于( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}F(z) & = P\\{Z\\leq z\\} = 1 - P\\{\\min(X,Y) > z\\} \\\\& = 1 - P\\{X > z\\} P\\{Y > z\\} = 1 - [1 - F_x(z)][1 - F_y(z)] \\\\& = F_x(z) + F_y(z) - F_x(z) F_y(z).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch063.json",
+      "source": "Mufumoca/math",
+      "topic": "3.6.3 最大、最小函数的分布",
+      "options": {
+        "A": "$\\begin{aligned}F_x(z)+F_y(z)-F_x(z)F_y(z)\\end{aligned}$",
+        "B": "$\\min \\{F_{\\chi}(z), F_{y}(z)\\}$",
+        "C": "$\\frac{1}{2}[F_{x}(z)+F_{y}(z)]$",
+        "D": "$F_{x}(z)F_{y}(z)$"
+      }
+    },
+    {
+      "id": "ch04-q0172",
+      "knowledge_points": [
+        "4.5",
+        "4.1",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 4,
+      "prompt": "$$\n\\begin{array}{l} \\text{设随机变量}X,Y \\text{相互独立，且}X,Y \\text{的分布函数分别为}F_{x}(x),F_{y}(y)\\text{．令}\\zeta=\\min(X,Y),\\eta=\\max\\{X,Y\\}\\text{，则}(\\zeta,\\eta)\\text{的分布函数}F(u,v)=()\\text{．} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}F(u,v)=&P\\{\\min(X,Y)\\leq u,\\ \\max\\{X,Y\\}\\leq v\\}=P\\{\\min(X,Y)\\leq u,\\ X\\leq v,\\ Y\\leq v\\}\\\\=&P\\{X\\leq v,\\ Y\\leq v\\}-P\\{u\\leq X\\leq v,\\ u\\leq Y\\leq v\\}\\\\=&P\\{X\\leq v\\}P\\{Y\\leq v\\}-P\\{u\\leq X\\leq v\\}P\\{u\\leq Y\\leq v\\}\\\\=&F_{\\chi}(v)F_{\\gamma}(v)-(F_{\\chi}(v)-F_{\\chi}(u))\\left(F_{\\gamma}(v)-F_{\\gamma}(u)\\right)\\\\=&F_{\\chi}(u)F_{\\gamma}(v)+F_{\\chi}(v)F_{\\gamma}(u)+F_{\\chi}(u)F_{\\gamma}(u).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch063.json",
+      "source": "Mufumoca/math",
+      "topic": "3.6.3 最大、最小函数的分布",
+      "options": {
+        "A": "$\\begin{aligned}F_{x}(u)F_{y}(v)+F_{x}(v)F_{y}(u)+F_{x}(u)F_{y}(u)\\end{aligned}$",
+        "B": "$\\begin{aligned}1-F_{x}(u)F_{y}(v)\\end{aligned}$",
+        "C": "$(1 - F _ { x } ( u ) ) ( 1 - F _ { y } ( v ) )$",
+        "D": "$1 - (1 - F _ { x } ( u ) ) ( 1 - F _ { y } ( v ) )$"
+      }
+    },
+    {
+      "id": "ch04-q0191",
+      "knowledge_points": [
+        "4.5"
+      ],
+      "type": "short_answer",
+      "difficulty": 3,
+      "prompt": "已知 $X$ 与 $Y$ 独立同分布，且 $X\\sim N(0,1)$，$Z=X+Y$。求：\n（1）利用卷积公式求 $Z$ 的概率密度 $f_Z(z)$；\n（2）利用（1）的结论给出 $n$ 个相互独立的正态随机变量的线性函数服从何分布。",
+      "answer": "（1）$Z\\sim N(0,2)$，$f_Z(z)=\\dfrac{1}{2\\sqrt{\\pi}}\\mathrm{e}^{-z^2/4}$；（2）若 $X_i\\sim N(\\mu_i,\\sigma_i^2)$ 相互独立，则 $Z=b+\\sum_{i=1}^{n}a_iX_i\\sim N\\!\\left(b+\\sum_{i=1}^n a_i\\mu_i,\\ \\sum_{i=1}^n a_i^2\\sigma_i^2\\right)$（$a_i$ 不全为 $0$）。",
+      "analysis": "（1）$f_Z(z)=\\int_{-\\infty}^{+\\infty}f_X(x)f_Y(z-x)\\mathrm dx=\\int_{-\\infty}^{+\\infty}\\frac{1}{\\sqrt{2\\pi}}\\mathrm e^{-x^2/2}\\cdot\\frac{1}{\\sqrt{2\\pi}}\\mathrm e^{-(z-x)^2/2}\\mathrm dx$\n$=\\frac{1}{2\\pi}\\int_{-\\infty}^{+\\infty}\\mathrm e^{-\\frac{1}{2}[2(x-z/2)^2+z^2/2]}\\mathrm dx$，令 $u=x-\\frac z2$ 化简得\n$f_Z(z)=\\dfrac{1}{\\sqrt{2\\pi\\cdot 2}}\\mathrm e^{-z^2/(2\\cdot2)}$，即 $Z\\sim N(0,2)=N(0,1+1)$。\n（2）独立正态变量的线性组合仍服从正态分布：$Z=b+\\sum a_iX_i\\sim N\\!\\left(b+\\sum a_i\\mu_i,\\ \\sum a_i^2\\sigma_i^2\\right)$。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "Normal 变量和的分布（卷积）"
+    },
+    {
+      "id": "ch04-q0193",
+      "knowledge_points": [
+        "4.5"
+      ],
+      "type": "fill_blank",
+      "difficulty": 3,
+      "prompt": "设二维随机变量 $(X,Y)$ 服从区域 $G=\\{(x,y)\\mid 0\\le x\\le1,\\ 0\\le y\\le2\\}$ 上的均匀分布，$Z=\\min(X,Y)$，则 $P(Z\\le 1/2)=$ ______。",
+      "answer": "5/8",
+      "analysis": "$G$ 的面积为 $2$。$P(Z>1/2)=P(X>1/2,Y>1/2)=\\dfrac{\\frac12\\times\\frac32}{2}=\\frac38$，故 $P(Z\\le1/2)=1-\\frac38=\\frac58$。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "二维随机变量函数的分布（和、瑞利分布、max/min分布）"
+    },
+    {
+      "id": "ch04-q0201",
+      "knowledge_points": [
+        "4.3",
+        "4.4",
+        "4.5"
+      ],
+      "type": "short_answer",
+      "difficulty": 3,
+      "prompt": "设二维随机向量 $(X,Y)$ 的概率密度为\n$$f(x,y)=\\begin{cases}6e^{-2x-3y},&x>0,\\ y>0,\\\\0,&\\text{其他}.\\end{cases}$$\n求：\n（1）$(X,Y)$ 的边缘概率密度 $f_X(x)$、$f_Y(y)$，并问 $X,Y$ 是否相互独立？为什么？\n（2）$Z=X+Y$ 的概率密度。",
+      "answer": "（1）$f_X(x)=\\begin{cases}2e^{-2x},&x>0,\\\\0,&x\\le0,\\end{cases}$ $\\quad f_Y(y)=\\begin{cases}3e^{-3y},&y>0,\\\\0,&y\\le0.\\end{cases}$ 由于 $f(x,y)=f_X(x)f_Y(y)$，故 $X,Y$ 相互独立。\n（2）$f_Z(z)=\\begin{cases}6(e^{-2z}-e^{-3z}),&z>0,\\\\0,&z\\le0.\\end{cases}$",
+      "analysis": "当 $x>0$ 时，$f_X(x)=\\int_0^\\infty 6e^{-2x-3y}dy=2e^{-2x}$；当 $y>0$ 时，$f_Y(y)=\\int_0^\\infty6e^{-2x-3y}dx=3e^{-3y}$。其余为 $0$。边缘密度之积等于联合密度，故相互独立。再由卷积公式\n$$f_Z(z)=\\int_{-\\infty}^\\infty f_X(x)f_Y(z-x)\\,dx\n=\\int_0^z 2e^{-2x}\\,3e^{-3(z-x)}\\,dx\n=6(e^{-2z}-e^{-3z}),\\quad z>0.$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "二维随机变量函数的分布（和、瑞利分布、max/min分布）"
+    },
+    {
+      "id": "ch05-q0009",
+      "knowledge_points": [
+        "5.1",
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\text{设随机变量}X,Y \\text{同分布，概率密度为}f(x)=\\begin{cases}2x\\theta^{2},&0<x<\\frac{1}{\\theta},\\\\ 0,&\\text{其它}\\end{cases},\\text{使}E(C(X+2Y))=\\frac{1}{\\theta}\\text{的}C=().\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{因}X,Y\\text{同分布，故}\\\\&E(C(X+2Y))=E(CX)+2E(CY)=3CE(X)\\,,\\\\&\\text{又}E(X)=\\int_{0}^{1/\\theta}x\\cdot 2x\\theta^{2}dx=\\frac{2}{3\\theta}\\,,\\\\&\\text{故}3C\\cdot \\frac{2}{3\\theta}=\\frac{1}{\\theta}\\,,\\text{得}C=\\frac{1}{2}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch066.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.1 数学期望的概念与性质",
+      "options": {
+        "A": "$\\frac { 1 } { 2 }$",
+        "B": "$\\frac { 1 } { 3 }$",
+        "C": "$\\frac { 1 } { 2 \\theta ^ { 2 } }$",
+        "D": "$\\frac { 2 } { 3 \\theta }$"
+      }
+    },
+    {
+      "id": "ch05-q0016",
+      "knowledge_points": [
+        "5.1",
+        "4.4",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{设随机变量} \\xi_{1}, \\xi_{2}, \\cdots, \\xi_{n} \\text{是} n \\text{个相互独立同分布的随机变量，且都服从} B(1,p) \\text{分布，则} E\\left(\\xi_{k} \\sum_{i=1}^{n} \\xi_{i}\\right)=()\\,.$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E\\bigg(\\xi_i\\sum_{i=1}^n \\xi_i\\bigg)&=E(\\xi_i^2)+E\\big(\\sum_{i=1}^n \\xi_i \\xi_i\\big)=E(\\xi_k^2)+\\sum_{\\substack{i=1\\\\i\\neq k}}^n E(\\xi_i\\xi_i)=E(\\xi_k^2)+\\sum_{\\substack{i=1\\\\i\\neq k}}^n E(\\xi_k)E(\\xi_i)\\\\&=p+(n-1)p^2=p[1+(n-1)p]\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch066.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.1 数学期望的概念与性质",
+      "options": {
+        "A": "$\\begin{aligned}p[1+(n-1)p]\\end{aligned}$",
+        "B": "$(n - 1) p ^ { 2 }$",
+        "C": "$n p ^ { 2 }$",
+        "D": "$p + n p ^ { 2 }$"
+      }
+    },
+    {
+      "id": "ch05-q0021",
+      "knowledge_points": [
+        "5.1",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{设} \\, P \\bigl \\{ X = n \\bigr \\} = a ^ { n } ( a > 0 , n \\geq 1 ) \\, , \\, \\text{且} \\, E ( X ) = 1 \\, , \\, \\text{则} \\, a \\text{的值为} \\, ( \\, ) \\, .$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于}P\\{X=n\\}=a^{n}\\leq 1,\\text{且}\\sum_{n=1}^{\\infty}a^{n}=1,\\text{故}|a|<1,\\\\&\\text{又}E(X)=\\sum_{n=1}^{\\infty}na^{n}=1,\\text{且}\\\\&f(x)=\\sum_{n=1}^{\\infty}nx^{a}=x\\sum_{n=1}^{\\infty}nx^{a-1}x(\\frac{1}{1-x})^{\\prime}=\\frac{x}{(1-x)^{2}},\\\\&\\text{故}\\frac{a}{(1-a)^{2}}=1,\\text{即}\\ a^{2}-3a+1=0,\\text{解得满足}|a|<1\\text{的根为}a=\\frac{3-\\sqrt{5}}{2}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch066.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.1 数学期望的概念与性质",
+      "options": {
+        "A": "$\\frac { 3 - \\sqrt { 5 } } { 2 }$",
+        "B": "$\\frac { 3 + \\sqrt { 5 } } { 2 }$",
+        "C": "$\\frac {3 + \\sqrt {6}}{2}$",
+        "D": "$1$"
+      }
+    },
+    {
+      "id": "ch05-q0023",
+      "knowledge_points": [
+        "5.1",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned}\\text{甲，乙两人进行打靶，所得分数分别记为}X_{1},X_{2}, \\text{它们的分布律分别为} \\\\\\begin{array}{|c|c|c|c|} \\hline X_{1} & 0 & 1 & 2 \\\\ \\hline p_{k} & 0 & 0.2 & 0.8 \\\\ \\hline X_{2} & 0 & 1 & 2 \\\\ \\hline p_{k} & 0.6 & 0.3 & 0.1 \\\\ \\hline \\end{array} \\text{则它们的成绩的好坏为（）.} \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{我们来计算}X_{i}\\text{的数学期望}，\\text{得}\\\\&\\quad E(X_{i})=0\\times 0+1\\times 0.2+2\\times 0.8=1.8(\\text{分}).\\\\&\\text{这意味着}，\\text{如果甲进行很多次的射击}，\\text{那么}，\\text{所得分数的算术平均就接近}1.8，\\text{而乙所得分数的数学期望为}\\\\&\\quad E(X_{i})=0\\times 0.6+1\\times 0.3+2\\times 0.1=0.5(\\text{分}).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch066.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.1 数学期望的概念与性质",
+      "options": {
+        "A": "$\\cdot \\text{乙的成绩远不如甲的成绩}$",
+        "B": "$\\text{甲的成绩远不如乙的成绩}$",
+        "C": "$\\text{甲乙成绩的好坏程度一样}$",
+        "D": "$\\text{无法评价甲乙成绩的好坏}$"
+      }
+    },
+    {
+      "id": "ch05-q0056",
+      "knowledge_points": [
+        "5.1",
+        "3.4",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\text{设随机变量} \\lambda \\text{的密度函数为} \\ f(x) = \\begin{cases} \\dfrac{x}{\\sigma} e^{-\\dfrac{x^{2}}{2\\sigma^{2}}}, & x > 0 \\\\ 0, & \\text{其它} \\end{cases}, \\text{其中} \\sigma > 0, \\text{则} E(X) = ( ).\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E(\\mathcal{X})&=\\int_{0}^{+\\infty}x\\cdot \\frac{x}{\\sigma^{2}}e^{-\\frac{x^{2}}{2\\sigma^{2}}}dx=-\\int_{0}^{+\\infty}xde^{-\\frac{x^{2}}{2\\sigma^{2}}}=\\int_{0}^{+\\infty}e^{-\\frac{x^{2}}{2\\sigma^{2}}}dx\\\\&=\\sqrt{2\\pi}\\sigma\\int_{0}^{+\\infty}\\frac{1}{\\sqrt{2\\pi}\\sigma}e^{-\\frac{x^{2}}{2\\sigma^{2}}}dx=\\sqrt{2\\pi}\\sigma\\times\\frac{1}{2}=\\sqrt{\\frac{\\pi}{2}}\\sigma\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch068.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.2.2 连续型随机变量的期望",
+      "options": {
+        "A": "$\\sqrt { \\frac { \\pi } { 2 } } \\sigma$",
+        "B": "$\\pi \\sigma$",
+        "C": "$\\sqrt { \\pi } \\sigma$",
+        "D": "$\\frac { \\pi } { 2 } \\sigma$"
+      }
+    },
+    {
+      "id": "ch05-q0061",
+      "knowledge_points": [
+        "5.1",
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned}\\text{设连续型随机变量}X\\text{的概率密度为} \\\\f(x)=\\begin{cases}kx^a, & 0 < x < 1 \\\\0, & \\text{其它}\\end{cases}, \\\\ \\text{其中}k,a>0, \\text{又已知}E(X)=0.75, \\text{则}k,a\\text{的值为( ).}\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\because \\int_{-\\infty}^{+\\infty} f(x) dx = 1,\\ \\int_{-\\infty}^{+\\infty} x f(x) dx = 0.75,\\\\&\\because \\int_{0}^{1} kx^a dx = 1,\\ \\int_{0}^{1} x-kx^a dx = 0.75,\\ \\text{即} \\\\&\\qquad\\qquad\\qquad\\qquad\\qquad\\frac{k}{a+1}x^{a+1}\\vert_{0}^{1} = 1,\\ \\frac{k}{a+2}x^{a+2}\\vert_{0}^{1} = 0.75,\\\\&\\text{即}\\ \\begin{cases}\\frac{k}{a+1} = 1\\\\ \\frac{k}{a+2} = 0.75\\end{cases},\\\\&\\therefore k=3,\\ a=2.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch068.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.2.2 连续型随机变量的期望",
+      "options": {
+        "A": "$\\, k \\! = \\! 3 , \\, a \\! = \\! 2 \\,$",
+        "B": "$\\, k \\! = \\! 3 , \\, a = 1 \\,$",
+        "C": "$\\, k \\! = \\! 2 , \\, a \\! = \\! 3 \\,$",
+        "D": "$\\begin{array}{l} { l } { { k = 1 \\, , \\, a = 2 } } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch05-q0068",
+      "knowledge_points": [
+        "5.1",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设} \\, \\xi \\text{的分布律为} \\, P\\{\\xi=k\\} = \\frac{1}{5}\\,, \\,\\, k=1,2,3,4,5\\,, \\text{则} \\, E(\\xi+2)^{2} = (\\,\\,).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由题意知，}\\\\&E(\\zeta)=\\frac{1}{5}(1+2+3+4+5)=3\\,,\\\\&E(\\zeta^{2})=\\frac{1}{5}(1+4+9+16+25)=11\\,,\\\\&\\text{则}E(\\zeta+2)^{2}=11+12+4=27\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch069.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.3.1 一维离散型随机变量的函数的期望",
+      "options": {
+        "A": "$27$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$20$"
+      }
+    },
+    {
+      "id": "ch05-q0075",
+      "knowledge_points": [
+        "2.5",
+        "3.4",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\text{设随机变量}x \\text{的概率密度为}f(x)=\\begin{cases}2x, & 0<x<1 \\\\ 0, & \\text{其它}\\end{cases}.\\text{现对}x \\text{进行四次独立重复观察，用}Y \\text{表示观测值不大于0.5的次数，则}E(Y^{2})=()\\text{.}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{首先求}''\\lambda \\text{的观测值不大于}0.5''\\text{的概率}p,\\\\& \\qquad p=P\\{X\\leqslant 0.5\\}=\\int_{0}^{0.5}2xdx=0.25=\\frac{1}{4},\\\\& \\text{设对}\\lambda \\text{进行四次观察有}k\\text{次的观察值不大于}0.5(k=0,1,2,3,4),\\text{则有}\\\\& \\qquad Y\\sim b(n,p)=b(4,\\frac{1}{4}),\\\\& \\text{于是}E(Y)=np=1,\\ D(Y)=np(1-p)=\\frac{3}{4},\\text{而}\\\\& \\qquad E(Y^2)=D(Y)+[E(Y)]^2=\\frac{3}{4}+1^2=\\frac{7}{4}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch070.json",
+      "source": "Mufumoca/math",
+      "topic": "4.1.3.2 一维连续型随机变量的函数的期望",
+      "options": {
+        "A": "$\\frac { 7 } { 4 }$",
+        "B": "$\\frac { 4 } { 3 }$",
+        "C": "$\\frac { 3 } { 8 }$",
+        "D": "$\\frac{7}{8}$"
+      }
+    },
+    {
+      "id": "ch05-q0118",
+      "knowledge_points": [
+        "5.2",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设随机变量} \\xi \\text{服从} \\lambda = 2 \\text{的泊松分布，则} D(2 \\xi ) \\text{等于( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l} \\text {由于随机变量}\\,\\xi \\text {服从}\\,\\lambda=2 \\text {的泊松分布，则}D(\\xi)=2, \\text {从而}D(2\\xi)=4D(\\xi)=8.\\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch074.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.1 方差的概念与性质",
+      "options": {
+        "A": "$8$",
+        "B": "$\\_ 4$",
+        "C": "$2$",
+        "D": "$\\mathbf { 16 }$"
+      }
+    },
+    {
+      "id": "ch05-q0124",
+      "knowledge_points": [
+        "5.1",
+        "5.2",
+        "2.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设}\\,\\xi \\text{与}\\eta \\text{独立，且}E(\\xi )=E(\\eta )=0\\,,\\,\\,D(\\xi )=D(\\eta )=1\\,,\\text{则}E[(\\xi +\\eta )^{2}]=(\\,\\,).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E[(\\xi+\\eta)^2] &= E(\\xi^2+\\eta^2+2\\xi\\eta) \\, = E(\\xi^2) \\, + E(\\eta^2) \\\\&= D(\\xi) + [E(\\xi)]^2 + D(\\eta) + [E(\\eta)]^2 = 2 \\; .\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch075.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.2.1 离散型随机变量的方差",
+      "options": {
+        "A": "$_{\\text{ 2 }}$",
+        "B": "$1$",
+        "C": "$^ 3$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "ch05-q0130",
+      "knowledge_points": [
+        "5.2",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设正态分布随机变量} \\xi \\text{的概率密度为} \\varphi (x) = \\frac {1}{\\sqrt {2 \\pi } \\sqrt {3}} e ^ { - \\frac { ( x + 2 ) ^ { 2 } } { 6 } } , \\text{则} \\xi \\text{的方差是} ( ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{array}{l}\\text{由概率密度可以知道，随机变量}\\xi\\sim N(-2,3)\\text{，又由正态分布的性质知}D(\\xi)=3\\,.\\end{array}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch076.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.2.2 连续型随机变量的方差",
+      "options": {
+        "A": "$^ 3$",
+        "B": "$\\sqrt { 3 }$",
+        "C": "$\\sqrt { 6 }$",
+        "D": "$6$"
+      }
+    },
+    {
+      "id": "ch05-q0139",
+      "knowledge_points": [
+        "5.2",
+        "5.1",
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{具有下面概率密度的随机变量中，方差不存在的是( )} .$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于}\\int_{-\\infty}^{+\\infty}|x\\cdot\\frac{1}{\\pi\\sqrt{3}}(1+\\frac{x^{2}}{3})^{-1}|dx=2\\int_{0}^{+\\infty}\\frac{\\sqrt{3}x}{\\pi(3+x^{2})}dx=\\frac{\\sqrt{3}}{\\pi}\\tan\\frac{x}{\\pi}\\tan\\frac{x}{3}|_{0}^{+\\infty}=\\infty\\,,\\\\&\\text{故若密度函数为}\\varphi_{3}(x)=\\frac{1}{\\pi\\sqrt{3}}(1+\\frac{x^{2}}{3})^{-1}\\,,\\text{则数学期望是不存在的.从而方差也不存在.}\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch076.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.2.2 连续型随机变量的方差",
+      "options": {
+        "A": "$\\varphi_{3}(x)=\\frac{1}{\\pi\\sqrt{3}}(1+\\frac{x^{2}}{3})^{-1}$",
+        "B": "$\\begin{aligned}\\varphi_{1}(x) = \\begin{cases}0, \\ x \\not \\in [0,2] \\\\ \\\\ \\displaystyle \\frac{1}{2}, \\ x \\in [0,2] \\end{cases}\\end{aligned}$",
+        "C": "$\\varphi _ { 2 } ( x ) = { \\frac { 1 } { \\sqrt { 10 \\pi } } } e ^ { - { \\frac { x ^ { 2 } } { 10 } } }$",
+        "D": "$\\varphi_4 (x) = e ^ { - 2 | x | }$"
+      }
+    },
+    {
+      "id": "ch05-q0145",
+      "knowledge_points": [
+        "3.2",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设随机变量}Z \\text{服从二项分布}B(n,p)，\\text{已知}E(X)=1.6，D(X)=1.28，\\text{则参数}n,p\\text{各为}（）.$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由二项分布的数学期望和方差知，}\\\\&E(X)=np=1.6,\\ \\ \\ \\ D(X)=np(1-p)=1.28\\,,\\\\&\\text{解得}n=8,\\ p=0.2\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch083.json",
+      "source": "Mufumoca/math",
+      "topic": "4.3.1.1 常见离散型分布的期望与方差",
+      "options": {
+        "A": "$\\, n \\, { = } \\, 8 \\, , \\; \\; \\, p \\, { = } \\, 0 . 2 \\,$",
+        "B": "$\\, n \\, { = } \\, 4 \\, , \\; \\; p \\, { = } \\, 0 . 4 \\,$",
+        "C": "$\\, n \\, { = } \\, 2 \\, , \\; \\; p \\, { = } \\, 0 . 8 \\,$",
+        "D": "$n = 10 \\, , \\; \\; p = 0.16$"
+      }
+    },
+    {
+      "id": "ch05-q0151",
+      "knowledge_points": [
+        "3.2",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{已知随机变量} \\xi \\text{服从二项分布，且} E(\\xi)=2.4,D(\\xi)=(1.2)^{2}, \\text{则二项分布的参数} n \\text{与} p \\text{之值为} (\\text{.})$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\begin{array}{l}\\text{若}\\,\\xi\\sim B(n,p)\\,,\\,\\,\\text{则}\\,E(\\xi)=np\\,,\\,\\,\\,D(\\xi)=np(1-p)\\,,\\\\ \\text{将}\\,E(\\xi)=2.4,D(\\xi)=(1.2)^2\\text{分别代入上式，得}\\\\ \\quad \\end{array}n=6,p=0.4\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch083.json",
+      "source": "Mufumoca/math",
+      "topic": "4.3.1.1 常见离散型分布的期望与方差",
+      "options": {
+        "A": "$n = 6 , p = 0.4$",
+        "B": "$n = 4 , p = 0.6$",
+        "C": "$\\scriptstyle n = 25 , p = 0 . 096$",
+        "D": "$\\begin{array}{l} { r } { n = 3 , p = 0 . 8 } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch05-q0164",
+      "knowledge_points": [
+        "5.1",
+        "5.2",
+        "3.2",
+        "2.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{一台设备由三大部件构成，在设备运转中部件需调整概率为} 0.1, 0.2, 0.3, \\text{假设各部件的状态相互独立，以} X \\text{表示同时需要调整的部件数，则} X \\text{的期望与方差分别为} ( ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设 } X \\text{ 是同时需要调整的部件数，可能值为 } 0,1,2,3, \\\\ \\text{记 } p_i = P\\{X=i\\}, \\ i=0,1,2,3, \\quad \\text{有 } p_0 = 0.9 \\times 0.8 \\times 0.7 = 0.504, \\\\ p_1 = 0.1 \\times 0.8 \\times 0.7 + 0.9 \\times 0.2 \\times 0.7 + 0.9 \\times 0.8 \\times 0.3 = 0.398, \\\\ p_2 = 0.1 \\times 0.2 \\times 0.7 + 0.1 \\times 0.8 \\times 0.3 + 0.9 \\times 0.2 \\times 0.3 = 0.092, \\\\ p_3 = 0.1 \\times 0.2 \\times 0.3 = 0.006, \\end{aligned} \\quad  \\text{故 } X \\text{ 的分布列为} \\begin{array}{|c|c|c|c|c|} \\hline X & 0 & 1 & 2 & 3 \\\\ \\hline p_i & 0.504 & 0.398 & 0.092 & 0.006 \\\\ \\hline \\end{array} \\begin{aligned} E(X) &= 0 \\times 0.504 + 1 \\times 0.398 + 2 \\times 0.092 + 3 \\times 0.006 = 0.6, \\\\ E(X^2) &= 0^2 \\times 0.504 + 1^2 \\times 0.398 + 2^2 \\times 0.092 + 3^2 \\times 0.006 = 0.82, \\\\ D(X) &= 0.82 - 0.6^2 = 0.46. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch085.json",
+      "source": "Mufumoca/math",
+      "topic": "4.3.2.1 离散型随机变量的期望与方差",
+      "options": {
+        "A": "$0.6 , \\ 0.46$",
+        "B": "$\\texttt { 0 . 6 , 0 . 82 }$",
+        "C": "$0.4, \\ 0.46$",
+        "D": "$\\texttt { 0 . 4 , 0 . 82 }$"
+      }
+    },
+    {
+      "id": "ch05-q0170",
+      "knowledge_points": [
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设随机变量} \\lambda \\text {的概率密度为} \\\\ f (x) = \\{ \\begin{array}{ll} a x ^ {2} + b x + c, & 0 < x < 1 \\\\ 0, & \\text {其它} \\end{array}, \\\\ \\text {并已知} E (X) = 0. 5, D (X) = 0. 15, \\text {则系数} a, b, c \\text {为} () . \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由概率密度函数的性质：}\\int_{-\\infty}^{+\\infty}x(x)dx=1,\\text{有}\\int_{0}^{1}(ax^{2}+bx+c)dx=1,\\text{即}\\\\&\\quad \\frac{1}{3}a+\\frac{b}{2}+c=1.\\quad ①\\\\&\\text{又由}E(X)=\\int_{-\\infty}^{+\\infty}xf(x)dx=\\int_{0}^{1}x(ax^{2}+bx+c)dx=\\frac{a}{4}+\\frac{b}{3}+\\frac{c}{2},\\text{有}\\\\&\\quad \\frac{1}{4}a+\\frac{1}{3}b+\\frac{1}{2}c=0.5.\\quad ②\\\\&\\text{再由}E(X^{2})=\\int_{-\\infty}^{+\\infty}x^{2}f(x)dx=\\int_{0}^{1}x^{2}(ax^{2}+bx+c)dx=\\frac{1}{5}a+\\frac{1}{4}b+\\frac{1}{3}c,\\text{有}\\\\&\\quad \\frac{1}{5}a+\\frac{1}{4}b+\\frac{1}{3}c=0.4.\\quad ③\\\\&\\text{解由式①、②、③联立的方程组，得}a=12,b=-12,c=3.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch087.json",
+      "source": "Mufumoca/math",
+      "topic": "4.3.3.1 连续型随机变量的期望与方差",
+      "options": {
+        "A": "$\\begin{array}{l} { l } { { a = 12 , \\, b = - 12 , \\, c = 3 } } \\end{array}$",
+        "B": "$\\begin{array}{l} { l } { { a = 12 , \\, b = - 12 , \\, c = - 3 } } \\end{array}$",
+        "C": "$\\, a = 12 , \\, b = 12 , \\, c = 3 \\,$",
+        "D": "$\\, a = 12 , \\, b = 12 , \\, c = - 3 \\,$"
+      }
+    },
+    {
+      "id": "ch05-q0185",
+      "knowledge_points": [
+        "5.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{aligned}\\text{设}\\xi,\\eta\\text{的联合分布律为}\\quad&\\\\&\\begin{array}{c|ccc}\\xi\\setminus\\eta & -1 & 1 \\\\ \\hline -1 & 1/3 & 1/6 \\\\ 1 & 1/6 & 1/3 \\end{array}\\\\ \\text{则}\\operatorname{cov}(\\xi,\\eta)=\\left(\\ \\right).\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{由题意知}\\quad&\\begin{array}{|c|c|c|} & & \\\\ \\hline - & -1 & 1 \\\\ & & \\\\ & 1/2 & 1/2 \\end{array} & - & \\begin{array}{|c|c|c|} & & \\\\ & -1 & 1 \\\\ & & \\\\ & 1/2 & 1/2 \\end{array} & - & \\begin{array}{|c|c|c|} & & \\\\ & -1 & 1 \\\\ & & \\\\ & 1/3 & 2/3 \\end{array} \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch089.json",
+      "source": "Mufumoca/math",
+      "topic": "4.4.1 协方差的概念与性质",
+      "options": {
+        "A": "$\\frac { 1 } { 3 }$",
+        "B": "$\\textbf { 0 }$",
+        "C": "$\\frac { 1 } { 2 }$",
+        "D": "$\\frac { 2 } { 3 }$"
+      }
+    },
+    {
+      "id": "ch05-q0187",
+      "knowledge_points": [
+        "5.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{已知随机变量}\\,\\xi_{1},\\xi_{2},\\xi_{3}\\text{的协方差}\\,\\text{cov}(\\xi_{1},\\xi_{3})=2\\,,\\,\\,\\text{cov}(\\xi_{2},\\xi_{3})=1\\,,\\,\\text{则}\\,\\text{cov}(\\xi_{1}+\\xi_{2},3\\xi_{3})=\\,(\\,\\,).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{由题意知，}\\ \\ \\text{cov}(\\xi_1+\\xi_2,3\\xi_3)=3\\text{cov}(\\xi_1,\\xi_3)+3\\text{cov}(\\xi_2,\\xi_3)=9\\ .\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch089.json",
+      "source": "Mufumoca/math",
+      "topic": "4.4.1 协方差的概念与性质",
+      "options": {
+        "A": "$^ 9$",
+        "B": "$^ 2$",
+        "C": "$^ 3$",
+        "D": "$.6$"
+      }
+    },
+    {
+      "id": "ch05-q0201",
+      "knowledge_points": [
+        "5.3",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设随机变量} X \\text{与} Y \\text{的相关系数为} 0.2，\\text{且} D(X) = 25，\\ D(Y) = 9，\\text{则} D(X-2Y) = (\\ ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}D(X-2Y)=D(X)+4D(Y)-4\\mathrm{cov}(X,Y)\\, =25+36-4\\times 0.2\\times 5\\times 3=49\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch092.json",
+      "source": "Mufumoca/math",
+      "topic": "4.4.4 相关系数计算",
+      "options": {
+        "A": "$49$",
+        "B": "$25$",
+        "C": "$29$",
+        "D": "$45$"
+      }
+    },
+    {
+      "id": "ch05-q0222",
+      "knowledge_points": [
+        "5.3",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{随机变量} \\, \\xi , \\eta \\text{相互独立与不相关的正确关系是}( ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{随机变量不相关，是说不线性相关，但可以有其他的关系.}\\\\& \\text{故若}\\,\\xi,\\eta \\text{不相关，未必有}\\,\\xi,\\eta \\text{独立；反之，若}\\,\\xi,\\eta \\text{独立，则必定有}\\,\\xi,\\eta \\text{不相关}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch093.json",
+      "source": "Mufumoca/math",
+      "topic": "4.4.5 随机变量的不相关性",
+      "options": {
+        "A": "$\\xi,\\eta \\text{独立} \\Rightarrow \\xi,\\eta \\text{不相关}$",
+        "B": "$\\xi , \\eta \\text{不相关} \\Leftrightarrow \\xi , \\eta \\text{独立}$",
+        "C": "$\\xi , \\eta \\text{不相关} \\Rightarrow \\xi , \\eta \\text{独立}$",
+        "D": "$\\xi,\\eta \\text{独立不能推出}\\,\\xi,\\eta \\text{不相关}$"
+      }
+    },
+    {
+      "id": "ch05-q0234",
+      "knowledge_points": [
+        "5.4",
+        "5.3",
+        "5.2",
+        "5.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设随机变量} X \\text {和} Y \\text {的数学期望分别为} -2 \\text {和} 2, \\text {方差分别为} 1 \\text {和} 4, \\text {相关系数为} -0.5, \\text {则根据切比雪夫不等式有} \\\\ P \\left\\{ | X + Y | \\geq 6 \\right\\} \\leq (\\quad). \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E(X+Y) &= E(X) + E(Y) = -2 + 2 = 0 \\,, \\\\\\rho_{XY} &= \\frac{\\mathrm{cov}(X,Y)}{\\sqrt{D(X)\\sqrt{D(Y)}}} = -0.5 \\Rightarrow \\mathrm{cov}(X,Y) = -1 \\,, \\\\D(X+Y) &= D(X) + D(Y) + 2 \\mathrm{cov}(X,Y) = 3 \\,, \\end{aligned}\\text{根据切比雷夫不等式} P\\{|X-E(X)| \\geq \\epsilon\\} \\leq \\frac{D(X)}{\\epsilon^2}，\\text{有}\\begin{aligned}P\\Bigl\\{|X+Y| \\geq 6\\Bigr\\} &= P\\{ |X+Y)-0| \\geq 6 \\} \\\\&\\leq \\frac{D(X+Y)}{6^2} = \\frac{3}{36} = \\frac{1}{12} \\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch081.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.4 切比雪夫不等式",
+      "options": {
+        "A": "$\\frac { 1 } { 12 }$",
+        "B": "$\\frac { 1 } { 6 }$",
+        "C": "$\\frac { 1 } { 24 }$",
+        "D": "$\\frac { 1 } { 36 }$"
+      }
+    },
+    {
+      "id": "ch05-q0236",
+      "knowledge_points": [
+        "5.1",
+        "5.2",
+        "3.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\text{设随机变量} \\, \\chi \\text{的概率密度为} \\, f(x) = \\begin{cases} 2x, \\ 0 < x < 1 \\\\ 0, \\ \\text{其它} \\end{cases}, \\quad \\text{则} \\, P\\{ |X - E(X)| \\geq 2\\sqrt{D(X)} = (\\ ) \\, .\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{由 } E(X) = & \\int_0^1 x^2 x dx = \\frac{2}{3}, \\ E(X^2) = \\int_0^1 x^2 \\cdot 2x dx = \\frac{1}{2}, \\text{得 } D(X) = E(X^2) - [E(X)]^2 = \\frac{1}{18}. \\\\ P\\bigl\\{|X-E(X)| \\geq 2\\sqrt{D(X)}\\bigr\\} = & \\, 1-P\\bigl\\{|X-E(X)| < 2\\sqrt{D(X)}\\bigr\\} \\\\& = 1-P\\{ |X-\\frac{2}{3}| < \\frac{\\sqrt{2}}{3}\\} = 1-\\int_{\\frac{2-\\sqrt{2}}{3}}^{\\frac{2+\\sqrt{2}}{3}} f(x) dx \\\\& = 1-\\int_{\\frac{2-\\sqrt{2}}{3}}^12x dx = \\frac{6-4\\sqrt{2}}{9}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch081.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.4 切比雪夫不等式",
+      "options": {
+        "A": "$\\frac { 6 - 4 \\sqrt { 2 } } { 9 }$",
+        "B": "$\\frac { 9 - 8 \\sqrt { 2 } } { 9 }$",
+        "C": "$\\frac { 6 + 4 \\sqrt { 2 } } { 9 }$",
+        "D": "$\\frac { 9 + 8 \\sqrt { 2 } } { 9 }$"
+      }
+    },
+    {
+      "id": "ch05-q0257",
+      "knowledge_points": [
+        "5.4",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设随机变量} \\zeta \\text{的数学期望和方差均是} \\, m+1 \\,(m \\text{为自然数}) \\, , \\, \\text{那么} \\, P\\bigl\\{0<\\xi<2(m+1)\\bigr\\} \\geq (\\, ) \\, .$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}P\\{0<\\xi<2(m+1)\\} &= P\\{-(m+1)<\\xi-(m+1)<m+1\\}\\\\&=P\\{\\xi-(m+1)|<m+1\\}\\geq 1-\\frac{m+1}{(m+1)^2}=\\frac{m}{m+1}\\;.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch081.json",
+      "source": "Mufumoca/math",
+      "topic": "4.2.4 切比雪夫不等式",
+      "options": {
+        "A": "$\\frac {m}{m + 1}$",
+        "B": "$\\frac { 1 } { m + 1 }$",
+        "C": "$\\textbf { 0 }$",
+        "D": "$\\frac { 1 } { m }$"
+      }
+    },
+    {
+      "id": "ch05-q0276",
+      "knowledge_points": [
+        "5.5",
+        "3.4",
+        "3.5",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned} \\text{计算机在进行数学计算时，遵从四舍五入原则。} \\text{为简单计，现在对小数点后面第一位进行舍入运算，} \\text{则误差} X \\text{可以认为服从}[-0.5,0.5] \\text{上的均匀分布。} \\text{若在一项计算中进行了} 100 \\text{次数字计算，则平均误差落在区间}[-\\sqrt{3}/20, \\sqrt{3}/20] \\text{上的概率为}()。\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设}X_{i}\\text{表示第}i\\text{次运算中产生的误差，则}X_{1},X_{2},\\cdots,X_{100}\\text{相互独立，都服从[-0.5,0.5]上的均匀分布，} \\\\ E(X_{i})=0,D(X_{i})=1/12,\\;i=1,2,\\cdots,100,\\;\\text{从而} \\\\ Y_{100}=\\frac{\\sum_{i=1}^{100}X_{i}-100\\times 0}{\\sqrt{100/12}}=\\frac{\\sqrt{3}}{5}\\sum_{i=1}^{100}X_{i}\\stackrel{\\text{定义}}{\\sim}N(0,1). \\\\ \\text{平均误差}\\overline{X}=\\frac{1}{100}\\sum_{i=1}^{100}X_{i}\\text{落在}\\left[-\\frac{\\sqrt{3}}{20},\\frac{\\sqrt{3}}{20}\\right]\\text{上的概率为} \\\\ P\\left\\{-\\frac{\\sqrt{3}}{20}\\leq\\overline{X}\\leq\\frac{\\sqrt{3}}{20}\\right\\}=P\\left\\{-\\frac{\\sqrt{3}}{20}\\leq\\frac{1}{100}\\sum_{i=1}^{100}X_{i}\\leq\\frac{\\sqrt{3}}{20}\\right\\} \\\\ =P\\left\\{-3\\leq\\frac{\\sqrt{3}}{5}\\sum_{i=1}^{100}X_{i}\\leq 3\\right\\}\\approx\\Phi(3)-\\Phi(-3)=0.9973.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch100.json",
+      "source": "Mufumoca/math",
+      "topic": "5.2.2 两个中心极限定理的应用",
+      "options": {
+        "A": "$\\Phi ( 3 ) - \\Phi ( - 3 )$",
+        "B": "$\\Phi ( 2 ) - \\Phi ( - 2 )$",
+        "C": "$\\Phi ( 1 ) - \\Phi ( - 1 )$",
+        "D": "$\\Phi ( 4 ) - \\Phi ( - 4 )$"
+      }
+    },
+    {
+      "id": "ch05-q0297",
+      "knowledge_points": [
+        "5.3",
+        "5.2"
+      ],
+      "type": "fill_blank",
+      "difficulty": 1,
+      "prompt": "设随机变量 $X,Y$ 的相关系数为 $0.5$，若 $Z=X-0.4$，则 $Y$ 与 $Z$ 的相关系数为 ________．",
+      "answer": "$0.5$",
+      "analysis": "加减常数不改变随机变量的相关关系：$\\mathrm{Cov}(Y,Z)=\\mathrm{Cov}(Y,X-0.4)=\\mathrm{Cov}(Y,X)$，且 $D(Z)=D(X)$，故 $\\rho_{YZ}=\\rho_{XY}=0.5$．",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "协方差和相关系数、矩"
+    },
+    {
+      "id": "ch05-q0304",
+      "knowledge_points": [
+        "5.1",
+        "4.3",
+        "4.4",
+        "5.2"
+      ],
+      "type": "fill_blank",
+      "difficulty": 3,
+      "prompt": "设二维随机变量 $(X,Y)$ 服从正态分布 $N(1,-1;1,2;0)$，则 $\\mathrm{E}(XY^2)=$ ______。",
+      "answer": "3",
+      "analysis": "这里依次给出 μ₁=1，μ₂=-1，σ₁²=1，σ₂²=2，ρ=0。二维正态中 ρ=0 等价于 X 与 Y 相互独立，而 X 与 g(Y)=Y² 也相互独立，故 E(XY²)=E(X)·E(Y²)=1×[D(Y)+(E(Y))²]=1×(2+1)=3。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "数学期望（离散、连续、函数期望、性质）"
+    },
+    {
+      "id": "ch06-q0004",
+      "knowledge_points": [
+        "6.1",
+        "3.4",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设}X_{1},X_{2},\\cdots,X_{n}\\text{是来自均匀分布总体}U(0,c)\\text{的样本，则其联合概率密度为}f(x_{1},x_{2},\\cdots,x_{n})=(\\text{.}).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{总体}X \\text{的概率密度为}f(x)=\\begin{cases}\\dfrac{1}{c},&0<x<c\\\\0,&\\text{其它}\\end{cases},\\text{样本}X_{1},X_{2},\\cdots,X_{n}\\text{的联合概率密度则为}\\\\f(x_{1},x_{2},\\cdots,x_{n})=\\prod_{i=1}^{n}f(x_{i})=\\begin{cases}\\dfrac{1}{c^{n}},&0<x_{1},x_{2},\\cdots,x_{n}<c\\\\0,&\\text{其它}\\end{cases}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch101.json",
+      "source": "Mufumoca/math",
+      "topic": "6.1.1 简单随机样本与样本的联合分布",
+      "options": {
+        "A": "$\\begin{aligned}\\begin{cases}\\dfrac{1}{c^n}, & 0<x_1,x_2,\\cdots,x_n<c\\\\0, & \\quad\\quad\\quad\\text{其它}\\end{cases}\\end{aligned}$",
+        "B": "$\\begin{aligned}\\begin{cases}\\dfrac{x_1+x_2+\\cdots+x_n}{c^n}, & 0<x_1,x_2,\\cdots,x_n<c\\\\0, & \\text{其它}\\end{cases}\\end{aligned}$",
+        "C": "$\\begin{aligned}\\begin{cases}\\dfrac{1}{c}, & 0 < x_1, x_2, \\cdots, x_n < c \\\\ \\\\0, & \\quad\\quad\\quad\\text{其它}\\end{cases}\\end{aligned}$",
+        "D": "$\\begin{aligned}\\begin{cases}\\displaystyle \\frac{x_1 x_2 \\cdots x_n}{c^n}, & 0 < x_1, x_2, \\cdots, x_n < c \\\\0, & \\text{其它}\\end{cases}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch06-q0006",
+      "knowledge_points": [
+        "6.1",
+        "3.2",
+        "2.5",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text {设总体} \\lambda \\text {服从参数为} p (0 < p < 1) \\text {的} 0\\text {-} 1 \\text {分布，即} P \\{X = 1 \\} = p, \\, P \\{X = 0 \\} = 1 - p, \\text {其样本} X _ {1}, X _ {2}, \\cdots , X _ {n} \\text {的联合概率分布为( ).} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{样本}X_1,X_2,\\cdots,X_n\\text{的联合概率分布为} \\\\ P\\{X_1=i_1,X_2=i_2,\\cdots,X_n=i_n\\}&=p^k(1-p)^{n-s},\\\\ \\text{其中}i_k(1\\leq k\\leq n)\\text{取}1\\text{或}0,\\ s_n=i_1+i_2+\\cdots+i_n\\text{是样本观察值中取值为}1\\text{的总数}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch101.json",
+      "source": "Mufumoca/math",
+      "topic": "6.1.1 简单随机样本与样本的联合分布",
+      "options": {
+        "A": "$\\begin{aligned}p^{s_n}(1-p)^{n-s_n},\\ \\text{其中}\\ s_n=i_1+i_2+\\cdots+i_n,\\ \\ i_k(1\\leq k\\leq n)\\text{取}1\\text{或}0\\end{aligned}$",
+        "B": "$\\begin{aligned}p^{s_n}(1-p)\\, ,\\,\\, \\text{其中}\\, s_n = i_1 + i_2 + \\cdots + i_n\\, ,\\,\\,\\, i_k (1\\leq k\\leq n) \\text{取} 1 \\text{或} 0\\end{aligned}$",
+        "C": "$\\begin{array}{l}p^{s_{n}}(1+p)^{s_{1}},\\text{其中}s_{n}=i_{1}+i_{2}+\\cdots+i_{n},\\,\\,\\,i_{k}(1\\leq k\\leq n)\\text{取}1\\text{或}0\\end{array}$",
+        "D": "$\\begin{array}{l}p(1-p)^{s_{k}},\\text{其中}s_{n}=i_{1}+i_{2}+\\cdots+i_{n},\\ i_{k}(1\\leq k\\leq n)\\text{取}1\\text{或}0\\end{array}$"
+      }
+    },
+    {
+      "id": "ch06-q0019",
+      "knowledge_points": [
+        "6.3",
+        "6.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设随机变量}X\\sim N(\\mu,1),Y\\sim \\chi^{2}(n),\\text{且}X,Y\\text{相互独立.令}T=\\frac{X-\\mu}{\\sqrt{Y}}\\sqrt{n},\\text{则下列结论正确的是( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{因为} \\; X \\sim N(0,1), \\; Y \\sim \\chi^2(n), \\; \\text{且} \\; \\lambda \\text{与} \\; Y \\text{相互独立，所以} \\\\ & \\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\frac{X-\\mu}{\\sqrt{Y/n}} \\sim t(n), \\\\ & \\text{即} \\; T = \\frac{X-\\mu}{\\sqrt{Y}} \\sqrt{n} \\sim t(n) \\, . \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch106.json",
+      "source": "Mufumoca/math",
+      "topic": "6.3.2 χ2分布、t分布和F分布",
+      "options": {
+        "A": "$\\, T \\sim t ( n ) \\,$",
+        "B": "$\\begin{aligned}T \\sim t(n-1)\\end{aligned}$",
+        "C": "$T \\sim N(0, 1)$",
+        "D": "$T \\sim F(1, n)$"
+      }
+    },
+    {
+      "id": "ch06-q0044",
+      "knowledge_points": [
+        "6.4",
+        "5.1",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text {设总体} \\xi \\text {服从} \\chi^{2} \\text {分布} \\chi^{2}(m), \\text {求样本} \\xi_{1}, \\xi_{2}, \\cdots, \\xi_{n} \\text {的样本均值} \\overline{\\xi} \\text {的期望} E(\\overline{\\xi})=()\\,. \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{根据卡方分布的数字特征有} \\quad E(\\bar{\\xi})=m,\\ D(\\bar{\\xi})=2m\\,.\\\\&\\text{根据样本均值的数字特征有} \\quad E(\\bar{X})=\\mu,\\ D(\\bar{X})=\\frac{\\sigma^2}{n},\\\\&\\text{于是有} \\quad E(\\bar{\\xi})=m,\\ D(\\bar{\\xi})=\\frac{2m}{n}\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch103.json",
+      "source": "Mufumoca/math",
+      "topic": "6.2.1 基本数字特征",
+      "options": {
+        "A": "$m$",
+        "B": "$n m$",
+        "C": "$\\frac {2 m}{n}$",
+        "D": "$\\frac {m}{n}$"
+      }
+    },
+    {
+      "id": "ch06-q0046",
+      "knowledge_points": [
+        "6.4",
+        "6.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{从总体} X \\text{抽样出容量为} 10 \\text{的一组样本，得样本观察值：} 1, 2, 4, 3, 3, 4, 5, 6, 4, 8，\\text{则样本均值为}( ).$",
+      "answer": "A",
+      "analysis": "$\\overline { x } = \\frac { 1 } { 10 } \\sum _ { i = 1 } ^ { 10 } x _ { i } = \\frac { 1 } { 10 } \\times 40 = 4 \\; .$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch103.json",
+      "source": "Mufumoca/math",
+      "topic": "6.2.1 基本数字特征",
+      "options": {
+        "A": "$4$",
+        "B": "$3$",
+        "C": "$4.5$",
+        "D": "$3.6$"
+      }
+    },
+    {
+      "id": "ch06-q0052",
+      "knowledge_points": [
+        "6.4",
+        "5.2",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{若母体} Z \\text{服从} \\chi^{2} \\text{分布} \\chi^{2}(m)，\\text{则说样本} Z_{1}, Z_{2}, \\cdots , Z_{n} \\text{之和} \\sum_{i=1}^{n} Z_{i} \\text{的方差为}( ).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{因为样本是随机抽样，所以}Z_1,Z_2,\\cdots,Z_n\\text{相互独立，根据卡方分布的性质，得}\\\\ & \\sum_{i=1}^{n}Z_i\\sim\\chi^2(mn)\\,.\\,\\\\ & \\text{又卡方分布}X\\sim\\chi^2(m)\\text{的数字特征为}E(X)=m,\\,D(X)=2m\\,，\\text{所以}\\\\ & E\\Bigl(\\sum_{i=1}^{n}Z_i\\Bigr)=mn,\\,\\,D\\Bigl(\\sum_{i=1}^{n}Z_i\\Bigr)=2mn\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch103.json",
+      "source": "Mufumoca/math",
+      "topic": "6.2.1 基本数字特征",
+      "options": {
+        "A": "$2 n m$",
+        "B": "$. m n$",
+        "C": "$\\frac { m } { n }$",
+        "D": "$\\frac { 2 m } { n }$"
+      }
+    },
+    {
+      "id": "ch06-q0086",
+      "knowledge_points": [
+        "6.4",
+        "6.3",
+        "4.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{array}{l} \\text {设} \\; X_{1}, X_{2}, \\cdots X_{n} \\text {是来自总体} \\; N(\\mu, \\sigma^{2}) \\text {的样本，} \\; \\overline{X} = \\frac{1}{n} \\sum_{i=1}^{n} X_{i}, \\; S_{n}^{2} = \\frac{1}{n-1} \\sum_{i=1}^{n} (X_{i} - \\overline{X})^{2}, \\text {则以下结论中错误的是()}. \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{若}X\\sim N(\\mu,\\sigma^2)\\,,\\,\\,\\text{则样本均值}\\,\\overline{X}\\,\\text{与样本方差}\\,S^2\\,\\text{相互独立，且}\\\\ \\overline{X}\\sim N(\\mu,\\frac{\\sigma^2}{n})\\,,\\qquad\\frac{\\overline{X}-\\mu}{\\sigma\\sqrt{n}}\\sim N(0,1)\\,,\\\\ \\frac{n-1}{\\sigma^2}S^2\\sim \\chi^2(n-1)\\,,\\qquad\\frac{\\overline{X}-\\mu}{S\\sqrt{n}}\\sim I(n-1)\\,.\\\\ \\text{即}\\,\\,\\frac{\\overline{X}-\\mu}{\\sigma}\\sim N(0,1)\\text{是错误的.}\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch108.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.2.1 单个正态总体的抽样分布定理",
+      "options": {
+        "A": "$\\frac{\\overline{X}-\\mu}{\\sigma} \\sim N(0,1)$",
+        "B": "$\\overline { x } \\text {与} S _ { n } ^ { 2 } \\text {独立}$",
+        "C": "$\\frac { n - 1 } { \\sigma ^ { 2 } } S _ { n } ^ { 2 } \\sim \\chi ^ { 2 } ( n - 1 )$",
+        "D": "$\\begin{aligned}\\frac{\\sqrt{n}(\\overline{X}-\\mu)}{S_{n}} \\sim t(n-1)\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch06-q0108",
+      "knowledge_points": [
+        "6.4",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{某种产品的平均生产时间是}65\\text{秒(每件)}, \\text{标准差为}25\\text{秒, 设产品的生产时间服从正态分布, 则样本容量至少应取} \\left( \\text{, } \\right) , \\text{才能使样本均值以} 95\\% \\text{的概率处于区间} \\left( 65-15, 65+15 \\right) \\text{之内. } \\left( \\Phi(1.96)=0.975, \\Phi(1.645)=0.95 \\right).$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{设产品生产时间为}X, \\text{则} \\quad& X\\sim N(65,25^2), \\quad \\frac{\\overline{X}-65}{25\\sqrt{n}}\\sim N(0,1), \\\\ \\text{为使}P(|\\overline{X}-65|<15)=0.95, \\text{必须} \\quad& \\frac{\\overline{X}-65}{25\\sqrt{n}}<\\frac{15}{25\\sqrt{n}}\\approx 1.96. \\\\ \\text{所以} \\quad& \\sqrt{n}\\approx 1.96\\times \\frac{5}{3}=3.3, \\text{即}n\\approx 3.2^3=10.89, \\text{取}n=11 \\text{即可}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch109.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.2.2 单个正态总体的抽样应用",
+      "options": {
+        "A": "$11$",
+        "B": "$8$",
+        "C": "$12$",
+        "D": "$^ 9$"
+      }
+    },
+    {
+      "id": "ch06-q0122",
+      "knowledge_points": [
+        "6.4",
+        "3.5"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text {从总体} X \\sim N ( \\mu , \\sigma ^ { 2 } ) \\text {中抽取容量为} 16 \\text {的样本.已知} \\sigma ^ { 2 } = 25 , \\text {则} \\overline { X } \\text {与} \\mu \\text {之差的绝对值小于} 2 \\text {的概率为( }. \\\\ \\Phi ( 1 . 5 ) = 0 . 9332 , \\Phi ( 1 . 6 ) = 0 . 9452 \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{由}\\sigma=5,\\,U\\text{统计量}\\,(\\overline{X}-\\mu)/\\frac{\\sigma}{\\sqrt{n}}\\sim&N(0,1),\\\\P\\{|\\overline{X}-\\mu|<2\\}=&P\\{\\left|\\overline{X}-\\mu\\right|/\\frac{\\sigma}{\\sqrt{n}}<\\frac{8}{5}\\}\\\\=&P\\{|U|<1.6\\}=2\\Phi(1.6)-1=0.8904.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch109.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.2.2 单个正态总体的抽样应用",
+      "options": {
+        "A": "$0.8904$",
+        "B": "$0.7827$",
+        "C": "$0.8664$",
+        "D": "$0.6983$"
+      }
+    },
+    {
+      "id": "ch06-q0136",
+      "knowledge_points": [
+        "6.4",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {分别从方差为} 20 \\text {和} 35 \\text {的正态总体中抽取容量为} 8 \\text {和} 10 \\text {的两个样本，求第一个样本方差不小于第二个样本方差的两倍的概率满足(）。} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{用}S_{1}^{2}\\text{和}S_{2}^{2}\\text{分别表示两个样本方差，由定理知}\\\\&\\quad F=\\frac{S_{1}^{2}/\\sigma_{1}^{2}}{S_{2}^{2}/\\sigma_{2}^{2}}=\\frac{S_{1}^{2}/20}{S_{2}^{2}/35}\\sim F(8-1,10-1)=F(7,9).\\\\&\\text{于是，}\\\\&\\quad P\\{S_{1}^{2}\\geq 2S_{2}^{2}\\}=P\\{\\frac{S_{1}^{2}}{S_{2}^{2}}\\geq 2\\}=P\\{\\frac{S_{1}^{2}/20}{S_{2}^{2}/35}\\geq 2\\times \\frac{35}{20}\\}=P\\{F\\geq 3.5\\}.\\\\&\\text{查}F\\text{分布表得}F_{0.05}(7,9)=3.29,F_{0.025}(7,9)=4.20,\\text{因而}F_{0.025}(7,9)=3.29<3.5<F_{0.025}(7,9)=4.20.\\text{即事件}\\{S_{1}^{2}\\geq 2S_{2}^{2}\\text{的概率介于}0.025\\text{和}0.05\\text{之间，故}0.025\\leq P\\{S_{1}^{2}\\geq 2S_{2}^{2}\\}\\leq 0.05.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch110.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.3.1 两个正态总体的抽样分布定理",
+      "options": {
+        "A": "$\\begin{array}{l} 0. 025 \\leq P \\{S _ {1} ^ {2} \\geq 2 S _ {2} ^ {2} \\} \\leq 0. 05 \\end{array}$",
+        "B": "$\\begin{array}{l} { r } { 0 . 025 \\leq P \\{ S _ { 1 } ^ { 2 } \\geq 2 S _ { 2 } ^ { 2 } \\} \\leq 0 . 06 } \\end{array}$",
+        "C": "$\\begin{array}{l} { r } { 0 . 015 \\leq P \\{ S _ { 1 } ^ { 2 } \\geq 2 S _ { 2 } ^ { 2 } \\} \\leq 0 . 05 } \\end{array}$",
+        "D": "$\\begin{array}{l} { r } { 0 . 025 \\leq P \\{ S _ { 1 } ^ { 2 } \\geq 2 S _ { 2 } ^ { 2 } \\} \\leq 0 . 04 } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch06-q0155",
+      "knowledge_points": [
+        "4.5",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设总体} \\xi \\text{服从} 0{-}1 \\text{分布，且} P\\{\\xi=1\\}=0.6,\\, X_{1},X_{2} \\text{为} \\xi \\text{的一个样本，则} \\eta=\\min\\{X_{1},X_{2}\\} \\text{的概率分布为}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\eta \\text{可取0和} 1, \\text{且} \\\\ P\\{\\eta=0\\} &= P\\{X_1=0, X_2=0\\} \\\\ &= P\\{X_1=0\\} \\cdot P\\{X_2=0\\} = 0.4 \\times 0.4 = 0.36 \\, , \\\\ P\\{\\eta=1\\} &= P\\{(X_1=0, X_2=1) \\cup (X_1=1, X_2=0) \\cup (X_1=1, X_2=1)\\} \\\\ &= P\\{X_1=0, X_2=1\\} + P\\{X_1=1, X_2=0\\} + P\\{X_1=1, X_2=1\\} \\\\ &= 0.4 \\times 0.6 + 0.6 \\times 0.4 + 0.6 \\times 0.6 = 0.64 \\, . \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch112.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.4 一般总体的抽样分布",
+      "options": {
+        "A": "$\\begin{array}{l}\n\\begin{array}{|c|c c|} \\hline \\eta & 0 & 1 \\\\ \\hline p & 0.64 & 0.36 \\\\ \\hline \\end{array}\n\\end{array}$",
+        "B": "$\\begin{array}{l}\n\\begin{array}{|c|c|c|} \\hline \\eta & 0 & 1 \\\\ \\hline p & 0.5 & 0.5 \\\\ \\hline \\end{array}\n\\end{array}$",
+        "C": "$\\begin{array}{l}\n\\begin{array}{|c|c|c|} \\hline \\eta & 0 & 1 \\\\ \\hline p & 0.4 & 0.6 \\\\ \\hline \\end{array}\n\\end{array}$",
+        "D": "$\\begin{array}{l}\n\\begin{array}{|c|c|c|} \\hline \\eta & 0 & 1 \\\\ \\hline p & 0.6 & 0.4 \\\\ \\hline \\end{array}\n\\end{array}$"
+      }
+    },
+    {
+      "id": "ch06-q0162",
+      "knowledge_points": [
+        "6.4",
+        "4.5",
+        "3.4",
+        "3.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$\\text{设总体}X\\text{在区间}[a,b]\\text{上服从均匀分布，则}Y=\\max\\{X_{1},X_{2},\\cdots,X_{n}\\} \\text{的概率密度为}f_{Y}(x)\\text{为( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}X&\\text{在}\\left[a,b\\right]\\text{上服从均匀分布，其分布函数为}\\\\&F(x)=\\begin{cases}0,&x<a\\\\ \\dfrac{x-a}{b-a},&x\\in[a,b],\\\\1,&x>b\\end{cases}\\\\Y&=\\max\\{X_{1},X_{2},\\cdots,X_{n}\\} \\text{的分布函数为}\\\\&F_{Y}(x)=[F(x)]^{n},\\\\Y&\\text{的概率密度为}\\\\&f_{Y}(x)=nF^{-1}(x)f(x)=\\dfrac{n(x-a)^{n-1}}{(b-a)^{n}},x\\in[a,b].\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch112.json",
+      "source": "Mufumoca/math",
+      "topic": "6.4.4 一般总体的抽样分布",
+      "options": {
+        "A": "$\\frac { n ( x - a ) ^ { n - 1 } } { ( b - a ) ^ { n } }$",
+        "B": "$\\frac { 2 n ( x - a ) ^ { n - 1 } } { ( b - a ) ^ { n } }$",
+        "C": "$\\frac { 2 n ( x - a ) ^ { n } } { ( b - a ) ^ { n } }$",
+        "D": "$\\frac { n ( x - a ) ^ { n } } { ( b - a ) ^ { n } }$"
+      }
+    },
+    {
+      "id": "ch06-q0176",
+      "knowledge_points": [
+        "6.4",
+        "5.1",
+        "3.4",
+        "7.1"
+      ],
+      "type": "fill_blank",
+      "difficulty": 2,
+      "prompt": "设总体 $X$ 的概率密度为 $f(x)=\\begin{cases}2e^{-2x},&x>0\\\\0,&x\\le 0\\end{cases}$，$X_1,X_2,\\cdots,X_n$ 是来自总体 $X$ 的简单随机样本，$\\bar X$ 为样本均值，$S^2$ 为样本方差，则 $\\mathrm{E}(\\bar X+S^2)=$ ______。",
+      "answer": "3/4",
+      "analysis": "X 服从参数为 2 的指数分布，E(X)=1/2，D(X)=1/4。由 E(X̄)=E(X)=1/2，且样本方差是总体方差的无偏估计，E(S²)=D(X)=1/4，故 E(X̄+S²)=1/2+1/4=3/4。",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "统计量及抽样分布"
+    },
+    {
+      "id": "ch07-q0006",
+      "knowledge_points": [
+        "7.1",
+        "5.4",
+        "5.1",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text{设} X_{1}, X_{2}, \\cdots , X_{n} \\text{为来自总体} X \\text{的样本，}\\overline{X} \\text{为其样本均值，}\\mu = E(X),\\ D(X) = 1, \\text{则( ).} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于没有给出总体分布，故无法求}\\mu\\text{的极大似然估计。}\\\\&E(\\overline{X})=D(\\overline{X})+E^2(\\overline{X})=\\frac{1}{n}+\\mu^2,\\ \\text{所以}\\overline{X}\\text{不是}\\mu^2\\text{的无偏估计。}\\\\&\\text{由切比雪夫不等式有}\\\\&P\\{\\overline{X}-\\mu|<\\varepsilon\\}\\geq 1-\\frac{1}{\\varepsilon^2}D(\\overline{X})=1-\\frac{1}{n\\varepsilon^2}D(X)=1-\\frac{1}{n\\varepsilon^2}.\\\\&\\text{如果是正态总体，则}\\sqrt{n(\\overline{X}-\\mu)}=\\left(\\frac{n\\overline{X}-n\\mu}{\\sqrt{n}}\\right)\\sim N(0,1),\\ n(\\overline{X}-\\mu)^2\\sim\\chi^2(1).\\\\&\\text{或由中心极限定理，当}\\sigma\\text{很大时，}n(\\overline{X}-\\mu)^2=\\left(\\frac{n\\overline{X}-n\\mu}{\\sqrt{n}}\\right)^2\\sim\\chi^2(1).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch113.json",
+      "source": "Mufumoca/math",
+      "topic": "7.1.1 点估计与区间估计的概念",
+      "options": {
+        "A": "$\\begin{aligned}P\\{|\\overline{X}-\\mu|<\\varepsilon\\}\\geq 1-\\frac{1}{n\\varepsilon^{2}}\\end{aligned}$",
+        "B": "$\\overline{x} \\text{是} \\mu \\text{的极大似然估计}$",
+        "C": "$\\overline{X}^{2} \\text{是} \\mu^{2} \\text{的无偏估计}$",
+        "D": "$\\begin{array}{l} { r } { n ( \\overline { { X } } - \\mu ) \\sim \\chi ^ { 2 } ( 1 ) } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch07-q0025",
+      "knowledge_points": [
+        "7.1",
+        "5.4",
+        "5.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设 } X_{1}, X_{2}, \\cdots , X_{n} \\text{ 是来自总体 } X \\text{ 的样本，则 } \\overline{X}^{k} = \\frac{1}{n} \\sum_{i=1}^{n} X_{i}^{k} \\text{ 是 } E(X^{k}) \\text{ 的( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E(\\overline{X}^k)&=\\frac{1}{n}\\sum_{i=1}^n E(X_i^k)=E(X^k),\\\\P\\{|\\overline{X}^k-E(X^k)|\\geq\\varepsilon\\}&\\leq\\frac{1}{n\\varepsilon^2}D(X^k),\\\\\\lim_{n\\rightarrow\\infty}P\\{|\\overline{X}^k-E(X^k)|\\geq\\varepsilon\\}&=0.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch114.json",
+      "source": "Mufumoca/math",
+      "topic": "7.1.2 估计量",
+      "options": {
+        "A": "$\\text{一致无偏估计量}$",
+        "B": "$\\text{一致估计量，但未必是无偏估计量}$",
+        "C": "$\\text{无偏估计量，但未必是一致估计量}$",
+        "D": "$\\text{未必是无偏估计量，也未必是一致估计量}$"
+      }
+    },
+    {
+      "id": "ch07-q0027",
+      "knowledge_points": [
+        "7.1",
+        "5.1",
+        "5.2",
+        "5.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 4,
+      "prompt": "$$\n\\begin{aligned}& \\text{设}X_{1},X_{2},\\cdots,X_{n} \\text{是来自正态总体}N(\\mu,\\sigma^{2})\\text{的样本，}\\overline{\\lambda}\\text{为样本均值.记}\\\\& Y_{n}=\\sum_{i=1}^{n}a_{i}X_{i}(\\text{常数}a_{i}\\geq 0,i=1,2,\\cdots,n,\\sum_{i=1}^{n}a_{i}=1),\\text{则以下结论错误的是（.）}.\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}E(Y_n)&=E(\\overline{X})=\\mu.\\\\D(\\overline{X})&=\\frac{1}{n}D(X)=\\frac{1}{n}\\sigma^2,\\ D(Y_n)=(\\sum_{i=1}^n a_i^\\gamma)D(X)=(\\sum_{i=1}^n a_i^\\gamma)\\sigma^2.\\\\ \\text{由数学不等式}&&\\sum_{i=1}^n a_i b_i\\leq\\sqrt{\\sum_{i=1}^n a_i^\\gamma}\\sqrt{\\sum_{i=1}^n b_i^\\gamma},\\\\ \\text{有}&&1=\\sum_{i=1}^n a_i=\\sum_{i=1}^n(a_{i\\cdot 1})\\leq\\sqrt{\\sum_{i=1}^n a_i^\\gamma}\\sqrt{\\sum_{i=1}^n 1^2}=\\sqrt{n}\\sqrt{\\sum_{i=1}^n a_i^2},\\\\&&\\sum_{i=1}^n a_i^\\gamma\\geq\\frac{1}{n}.\\\\ \\text{所以， }D(Y_n)\\geq D(\\overline{X}).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch114.json",
+      "source": "Mufumoca/math",
+      "topic": "7.1.2 估计量",
+      "options": {
+        "A": "$\\begin{array}{l} { r } { Y _ { n } \\text {是} \\mu \\text {的有效估计量} } \\end{array}$",
+        "B": "$\\begin{array}{l} Y _ {n} \\text {是} \\mu \\text {的无偏估计量} \\end{array}$",
+        "C": "$\\overline{x} \\text{是} Y_{n} \\text{中最有效的估计量}$",
+        "D": "$\\begin{array}{l}Y_{n}\\text{未必是}\\mu\\text{的一致估计量} \\end{array}$"
+      }
+    },
+    {
+      "id": "ch07-q0044",
+      "knowledge_points": [
+        "7.1",
+        "3.4",
+        "5.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设总体}X \\text{服从均匀分布}U[0,\\theta], \\text{则} \\theta \\text{的矩估计为}().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{均匀分布的一阶矩为}\\mu=E(X)=\\frac{\\theta}{2},\\text{得}\\theta=2\\mu\\\\& \\text{又由矩估计的定义，用样本一阶矩代替总体一阶矩，有，}\\\\& \\qquad\\quad \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch115.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.1.1 矩估计法",
+      "options": {
+        "A": "$\\begin{aligned}2\\overline{x}\\end{aligned}$",
+        "B": "$\\overline { x }$",
+        "C": "$\\scriptstyle 2 \\overline { X } - 1$",
+        "D": "$\\scriptstyle 2 \\overline { X } + 1$"
+      }
+    },
+    {
+      "id": "ch07-q0050",
+      "knowledge_points": [
+        "7.1",
+        "3.2",
+        "5.2",
+        "5.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 4,
+      "prompt": "$\\text{设总体}X\\sim b(k,p),\\ k\\text{是正整数，}0<p<1,k,p\\text{都未知，}X_{1},X_{2},\\cdots,X_{n}\\text{是一样本，则}p\\text{的矩估计为( }\\ \\text{).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} \\text{因总体} \\lambda \\text{服从二项分布} b(k,p), \\text{故令} & \\quad \\{ \\begin{array}{l} a_{1} = E(X) = kp \\\\ a_{2} = E(X^{2}) = D(X) + [E(X)]^{2} = kp(1-p) + (kp)^{2} \\end{array} \\\\ \\text{解此方程组得} & \\quad p = \\frac{a_{1} + a_{1}^{2} - a_{2}}{a_{1}}, k = \\frac{a_{1}^{2}}{a_{1} + a_{1}^{2} - a_{2}}. \\\\ \\text{用} & \\quad A_{1} = \\frac{1}{n} \\sum_{i=1}^{n} X_{i} = \\overline{X}, A_{2} = \\frac{1}{n} \\sum_{i=1}^{n} X_{i}^{2} \\text{分别代替} a_{1}, a_{2}, \\text{得} p, k \\text{的矩估计为} \\\\ & \\quad \\widehat{p} = \\frac{\\overline{X} - S^{2}}{X}, \\widehat{k} = [ \\frac{\\overline{X}^{2}}{X - S^{2}} ], \\\\ \\text{其中} & \\quad S^{2} = \\frac{1}{n} \\sum_{i=1}^{n} (X_{i} - \\overline{X})^{2}, [x] \\text{表示} x \\text{的最大整数部分}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch115.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.1.1 矩估计法",
+      "options": {
+        "A": "$\\hat{p} = \\frac{\\overline{X} - S^{2}}{\\overline{X}}, \\text{其中} S^{2} = \\frac{1}{n} \\sum_{i=1}^{n} (X_{i} - \\overline{X})^{2}$",
+        "B": "$\\hat{p} = \\frac{\\overline{X} + S^{2}}{\\overline{X}}, \\text{其中} S^{2} = \\frac{1}{n} \\sum_{i=1}^{n} (X_{i} - \\overline{X})^{2}$",
+        "C": "$\\begin{aligned}\\hat{p}=\\frac{\\overline{X}-S}{\\overline{X}}, \\text{其中} S^{2}=\\frac{1}{n}\\sum_{i=1}^{n}(X_{i}-\\overline{X})^{2}\\end{aligned}$",
+        "D": "$\\begin{aligned}\\hat{p}=\\frac{2\\overline{X}-S^{2}}{\\overline{X}} ,\\text{其中}S^{2}=\\frac{1}{n}\\sum_{i=1}^{n}(X_{i}-\\overline{X})^{2}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch07-q0067",
+      "knowledge_points": [
+        "7.1",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设}X_{1},X_{2},\\cdots,X_{n}\\text{是取自正态总体}N(0,\\sigma^{2})\\text{的简单随机样本，则}( \\text{)}\\text{是}\\sigma^{2}\\text{的无偏估计量}.$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{正态总体方差的无偏估计有两种：}\\\\1.\\ \\text{若均值已知，则}\\ \\frac{1}{n}\\sum_{i=1}^{n}(X_{i}-\\mu)^{2}\\text{是方差的无偏估计.}\\\\2.\\ \\text{若均值未知，则}\\ \\frac{1}{n-1}\\sum_{i=1}^{n}(X_{i}-\\overline{X})^{2}\\text{是方差的无偏估计.}\\\\ \\text{此题均值为0，故}\\ \\frac{1}{n^{2}}\\sum_{i=1}^{n}X_{i}^{2}\\text{是}\\sigma^{2}\\text{的无偏估计量.}\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch117.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.2.1 无偏性",
+      "options": {
+        "A": "$\\frac {1}{n} \\sum_ {i = 1} ^ {n} X _ {i} ^ {2}$",
+        "B": "$\\frac {1}{n - 1} \\sum_ {i = 1} ^ {n} X _ {i} ^ {2}$",
+        "C": "$\\frac {1}{n ^ {2}} \\sum_ {i = 1} ^ {n} X _ {i} ^ {2}$",
+        "D": "$\\frac{1}{n+1} \\sum_{i=1}^{n} X_{i}^{2}$"
+      }
+    },
+    {
+      "id": "ch07-q0084",
+      "knowledge_points": [
+        "7.1",
+        "5.1",
+        "3.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{容量为}n=1\\text{的样本}X_{1}\\text{来自总体}X\\sim B(1,p)\\text{，其中参数}0<p<1\\text{，则下述结论正确的是( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由}0{-}1\\text{分布的数字特征知}E(X)=p,\\,D(X)=p(1-p)\\,,\\\\&E(X^2)=D(X)+[E(X)]^2=p\\,.\\\\&\\text{所以统计量}X_1,X_1^2\\text{都是}p\\text{的无偏估计}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch117.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.2.1 无偏性",
+      "options": {
+        "A": "$\\begin{array}{l} X _ {1} \\text {是} p \\text {的无偏统计量} \\end{array}$",
+        "B": "$\\begin{aligned}X_{1} \\text{是} p \\text{的有偏统计量}\\end{aligned}$",
+        "C": "$\\begin{array}{l} X _ {1} ^ {2} \\text {是} p ^ {2} \\text {的无偏统计量} \\end{array}$",
+        "D": "$\\begin{array}{l} X _ {1} ^ {2} \\text {是} p \\text {的有偏统计量} \\end{array}$"
+      }
+    },
+    {
+      "id": "ch07-q0090",
+      "knowledge_points": [
+        "7.1",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设}X_{1},X_{2} \\text {是取自正态总体}X\\sim N(\\mu,1) \\text {的一个容量为}2 \\text {的样本，}\\widehat{\\mu}=\\alpha X_{1}+\\beta X_{2}\\text {（其中}\\alpha+\\beta=1\\text {）则当}\\alpha=\\underline{\\hspace{2em}}\\text {时，}\\\\ \\widehat{\\mu} \\text {是}\\mu \\text {的最小方差估计量.} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{根据有效性的定义有} & D(\\widehat{\\mu}) = \\alpha^2 + \\beta^2 = \\alpha^2 + (1-\\alpha)^2 \\triangleq d(\\alpha), \\\\& \\text{要使方差最小，即求方差函数} d(\\alpha) \\text{的最小值，求} d(\\alpha) \\text{关于} \\alpha \\text{求导数，并另其为零，有} & 2\\alpha - 2(1-\\alpha) = 0 \\Rightarrow \\alpha = \\frac{1}{2}. \\\\& \\frac{d^2(\\alpha)}{d\\alpha^2}\\bigg|_{\\alpha = \\frac{1}{2}} = 2 > 0, \\text{故} \\alpha = \\frac{1}{2} \\text{是} d(\\alpha) \\text{的最小值，此时} d(\\alpha) = (\\frac{1}{2})^2 + (1-\\frac{1}{2})^2 = \\frac{1}{2}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch118.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.2.2 有效性和相合性",
+      "options": {
+        "A": "$\\frac { 1 } { 2 }$",
+        "B": "$\\frac { 1 } { 3 }$",
+        "C": "$\\frac { 1 } { 4 }$",
+        "D": "$1$"
+      }
+    },
+    {
+      "id": "ch07-q0092",
+      "knowledge_points": [
+        "7.1",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\text{设}X_{1},X_{2},\\cdots,X_{n}\\text{为来自总体}X\\text{的样本，}\\overline{X},X_{i}(i=1,2,\\cdots,n)\\text{均为总体均值}E(X)=\\mu\\text{的无偏估计量，下列说法正确的是( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由于}E(\\overline{X})=\\mu,\\ E(X_{i})=\\mu\\,(i=1,2,\\,\\cdots,n),\\\\&\\text{所以}\\overline{X},\\ X_{i}(i=1,2,\\,\\cdots,n)\\\\&\\text{为}\\mu\\text{的无偏估计量，但}D(\\overline{X})=D\\left(\\frac{1}{n}\\sum_{i=1}^{n}X_{i}\\right)=\\frac{1}{n^{2}}\\sum_{i=1}^{n}D(X_{i})=\\frac{\\sigma^{2}}{n},\\,D(X_{i})=\\sigma^{2}\\,(i=1,2,\\,\\cdots,n),\\\\&\\text{故}\\overline{X}\\text{较}X_{i}(i=1,2,\\,\\cdots,n)\\text{更有效}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch118.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.2.2 有效性和相合性",
+      "options": {
+        "A": "$\\overline{X} \\text{较} X_{i}(i=1,\\,2,\\,\\cdots,\\,n) \\text{更有效}$",
+        "B": "$\\bar {D (X)} = \\frac {\\sigma^ {2}}{n - 1}$",
+        "C": "$\\bar { D ( X ) } = \\frac { \\sigma ^ { 2 } } { n + 1 }$",
+        "D": "$\\overline{\\chi} \\text{较} X_{i}(i=1,\\,2,\\,\\cdots,\\,n) \\text{更无效}$"
+      }
+    },
+    {
+      "id": "ch07-q0099",
+      "knowledge_points": [
+        "7.1",
+        "3.4",
+        "5.1",
+        "5.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设} X_{1},X_{2},X_{3},X_{4} \\text {是来自均值为} \\theta \\text {的指数分布总体的样本，其中} \\theta \\text {未知。设有估计量} \\quad T_{1}=\\frac{1}{6}(X_{1}+X_{2})+\\frac{1}{3}(X_{3}+X_{4}), \\\\ T_{2}=\\frac{X_{1}+2X_{2}+3X_{3}+4X_{4}}{5}, \\quad T_{3}=\\frac{X_{1}+X_{2}+X_{3}+X_{4}}{4}, \\text {下列说法正确的是()}. \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}(1)\\theta&=E(X),E(X_i)=E(X)=\\theta,D(X)=\\theta^2=D(X_i),i=1,2,3,4.\\\\&E(T_1)=E\\bigg(\\frac{1}{6}(X_1+X_2)+\\frac{1}{3}(X_3+X_4)\\bigg)=\\bigg(\\frac{2}{6}+\\frac{2}{3}\\bigg)\\theta=\\theta,\\\\&E(T_2)=\\frac{1}{5}E(X_1+2X_2+3X_3+4X_4)=\\frac{1}{5}(1+2+3+4)\\theta=2\\theta,\\\\&E(T_3)=\\frac{1}{4}E(X_1+X_2+X_3+X_4)=\\theta,\\text{因此，}T_1,T_3\\text{是}\\theta\\text{的无偏估计量.}2)\\ D(T_i)&=\\frac{2}{36}\\theta^2+\\frac{2}{9}\\theta^2=\\frac{10}{36}\\theta^2,\\ D(T_3)=\\frac{1}{16}\\cdot4\\theta^2=\\frac{4}{36}\\theta^2,\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch118.json",
+      "source": "Mufumoca/math",
+      "topic": "7.2.2.2 有效性和相合性",
+      "options": {
+        "A": "$\\theta \\text{的无偏估计中} \\ T_{3} \\text{较为有效}$",
+        "B": "$\\begin{array}{l} T _ { 1 } , \\, T _ { 2 } \\text {是} \\theta \\text {的无偏估计量} \\end{array}$",
+        "C": "$\\begin{array}{l} T _ { 2 } , \\, T _ { 3 } \\text {是} \\theta \\text {的无偏估计量} \\end{array}$",
+        "D": "$\\theta \\text{的无偏估计中} \\ T_{1} \\text{较为有效}$"
+      }
+    },
+    {
+      "id": "ch07-q0103",
+      "knowledge_points": [
+        "7.2",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设}X_{1},X_{2},\\cdots,X_{n}\\text{是来自正态总体}N(\\mu,\\sigma^{2})\\text{的一个样本，其中}\\mu,\\sigma^{2}\\text{未知，则}\\mu\\text{的置信度为}1-a(0<a<1)\\text{的置信区间长度}L=().$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{在}\\sigma^{2}\\text{未知的情形下，正态总体均值}\\mu\\text{的置信区间为}(\\bar{X}\\pm t_{o,2}(n-1)\\cdot\\frac{S}{\\sqrt{n}})\\cdot\\\\&\\text{于是，置信区间的长度为}L=2t_{o,2}(n-1)\\cdot\\frac{S}{\\sqrt{n}}\\cdot\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch119.json",
+      "source": "Mufumoca/math",
+      "topic": "7.3.1.1 均值的区间估计",
+      "options": {
+        "A": "$\\begin{aligned}2t_{a/2}(n-1)\\cdot \\frac{S}{\\sqrt{n}}\\end{aligned}$",
+        "B": "$\\begin{aligned}2t_{\\alpha/2}(n)\\cdot \\frac{S}{\\sqrt{n}}\\end{aligned}$",
+        "C": "$\\begin{aligned}2t_{a/2}(n-1)\\cdot \\frac{\\sigma}{\\sqrt{n}}\\end{aligned}$",
+        "D": "$\\begin{aligned}2t_{\\alpha/2}(n)\\cdot \\frac{\\sigma}{\\sqrt{n}}\\end{aligned}$"
+      }
+    },
+    {
+      "id": "ch07-q0122",
+      "knowledge_points": [
+        "7.2",
+        "6.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{array}{l} \\text{一个随机样本来自正态总体} X，\\text{总体标准差} \\sigma = 1.5，\\text{抽样前希望有} 95 \\% \\text{的置信水平使得} \\mu \\text{的估计的置信区间长度小于} 1.7，\\text{则至少应抽取容量为}（ ）\\text{的一个样本}。 \\left( \\Phi \\left( 1.645 \\right) = 0.95, \\Phi \\left( 1.96 \\right) = 0.975 \\right) \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned} & \\text{因方差已知，} \\mu \\text{ 的置信区间长度为} & L=2u_{n/2}\\cdot \\frac{\\sigma}{\\sqrt{n}}, \\\\ & \\text{于是} n=\\left(\\frac{2\\sigma}{L}u_{n/2}\\right)^2. \\\\ & \\text{由题知} u_{n/2025}=1.96,\\sigma=1.5,L=1.7,\\sqrt{50}\\approx 7.071, \\\\ & \\text{所以，样本容量} \\\\ & n=\\left(\\frac{2\\times 1.5\\times 1.96}{1.7}\\right)^2\\approx 11.96. \\\\ & \\text{向上取整数数} n=12, \\text{即欲使估计的区间长度为} 1.7 \\text{的置信水平为} 95\\%, \\text{所需样本容量为} n=12.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch119.json",
+      "source": "Mufumoca/math",
+      "topic": "7.3.1.1 均值的区间估计",
+      "options": {
+        "A": "$n = 12$",
+        "B": "$n \\! = \\! 11$",
+        "C": "$n = 13$",
+        "D": "$n = 14$"
+      }
+    },
+    {
+      "id": "ch07-q0129",
+      "knowledge_points": [
+        "7.2",
+        "6.3",
+        "6.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$\\left(\\lambda_{0.025}^{2}(9)=19.023,\\lambda_{0.975}^{2}(9)=2.700,\\lambda_{0.025}^{2}(8)=17.535,\\lambda_{0.975}^{2}(8)=2.180,\\sqrt{8}=2.83\\right)$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{已知}n=9,s=11(m/s),1-\\alpha=0.95,\\ \\chi_{0.025}^{2}(8)=17.535,\\ \\chi_{0.975}^{2}(8)=2.180.\\\\&\\text{于是}n\\text{的}0.95\\text{的置信区间为}\\left(\\frac{\\sqrt{8}s}{\\sqrt{\\chi_{0.025}^{2}(8)}},\\frac{\\sqrt{8}s}{\\sqrt{\\chi_{0.975}^{2}(8)}}\\right)=\\left(\\frac{2.83\\times 11}{4.187},\\frac{2.83\\times 11}{1.476}\\right)=\\left(7.435,21.091\\right).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch120.json",
+      "source": "Mufumoca/math",
+      "topic": "7.3.1.2 方差的区间估计",
+      "options": {
+        "A": "$(7.435, 21.091)$",
+        "B": "$(7.430, 21.072)$",
+        "C": "$(8.430, 31.072)$",
+        "D": "$(55.204, 444.037)$"
+      }
+    },
+    {
+      "id": "ch07-q0134",
+      "knowledge_points": [
+        "7.2",
+        "6.3",
+        "6.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned}&A,B\\text{两个地区种植同一型号的小麦}。\\text{现抽取了}19\\text{块面积相同的麦田}，\\text{其中}9\\text{块属于地区}A，\\text{另外}10\\text{块属于地区}B，\\text{测得它们的小麦产量}(\\text{以}kg\\text{计})\\text{分别如下}： \\\\&\\text{地区}A:100\\quad 105\\quad 110\\quad 125\\quad 110\\quad 98\\quad 105\\quad 116\\quad 112 \\\\&\\text{地区}B:101\\quad 100\\quad 105\\quad 115\\quad 111\\quad 107\\quad 106\\quad 121\\quad 102\\quad 92 \\\\&\\text{设地区}A\\text{的小麦产量}X\\sim N(\\mu_{1},\\sigma^{2})，\\text{地区}B\\text{的小麦产量}Y\\sim N(\\mu_{2},\\sigma^{2})，\\mu_{1},\\mu_{2},\\sigma^{2}\\text{均未知}，\\text{则这两个地区小麦的平均产量之差}\\mu_{1}-\\mu_{2}\\text{的}90\\%\\text{的置信区间为}（）。\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{由题意知所求置信区间的两个端点分别为}\\\\&(\\overline{X}-\\overline{Y})\\pm t_{\\alpha/2}(n_{1}+n_{2}-2)\\cdot S_{w}\\cdot\\sqrt{\\frac{1}{n_{1}}+\\frac{1}{n_{2}}}.\\quad\\\\&\\text{由}\\alpha=0.1,\\,n_{1}=9,\\,n_{2}=10,\\,\\,\\text{查表得}\\,t_{0.1/2}(17)=1.7396,\\,\\text{按已知数据计算得}\\\\&\\quad \\\\&\\quad \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch121.json",
+      "source": "Mufumoca/math",
+      "topic": "7.3.2.1 均值差的区间估计",
+      "options": {
+        "A": "$\\left( - 3 . 59 , \\ 9 . 59 \\right)$",
+        "B": "$\\left(- 3. 59, \\ 8. 59 \\right)$",
+        "C": "$(3.59, \\ 9.59)$",
+        "D": "$( 4.59 , \\, 9.59 )$"
+      }
+    },
+    {
+      "id": "ch07-q0162",
+      "knowledge_points": [
+        "7.2",
+        "6.3",
+        "6.4"
+      ],
+      "type": "fill_blank",
+      "difficulty": 2,
+      "prompt": "设一批零件的长度服从正态分布 $N(\\mu,\\sigma^2)$，其中 $\\mu,\\sigma^2$ 均未知．现从中随机抽取 16 个零件，测得样本均值为 $20\\ (\\mathrm{cm})$，样本标准差为 $1\\ (\\mathrm{cm})$，则 $\\mu$ 的置信度为 $0.90$ 的置信区间为 ________________．(可选用的部分数值：$t_{0.025}(16)=2.1199$，$t_{0.05}(15)=1.7531$，$t_{0.025}(14)=2.1448$，$t_{0.05}(14)=1.7613$，$\\Phi(1.645)=0.95$，$\\Phi(1.96)=0.975$)",
+      "answer": "$(19.5617,\\ 20.4383)$，即 $20\\pm 0.4383\\ (\\mathrm{cm})$",
+      "analysis": "方差未知，用 $t$ 区间：$\\bar x\\pm t_{\\alpha/2}(n-1)\\dfrac{s}{\\sqrt n}$，这里 $n=16$，$\\alpha=0.10$，故取 $t_{0.05}(15)=1.7531$，$\\dfrac{s}{\\sqrt n}=\\dfrac14=0.25$．区间为 $20\\pm 1.7531\\times0.25=20\\pm0.4383$，即 $(19.5617,\\ 20.4383)$．",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": null,
+      "source": null,
+      "topic": "区间估计（单个正态总体、两个正态总体、大样本）"
+    },
+    {
+      "id": "ch08-q0009",
+      "knowledge_points": [
+        "8.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{在统计假设的显著性检验中，给定了显著性水平} \\alpha , \\text{下列结论中错误的是( ).}$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}& \\text{拒绝域} \\; W \\text{是在给出显著性水平} \\alpha \\text{和检验统计量} \\; U \\text{下，由式子} P\\{\\text{拒绝} H_0 \\mid H_0 \\text{为真}\\} = \\alpha \\text{确定的} U \\text{的区域}. \\\\& \\text{故拒绝域} \\; W \\text{与检验统计量} \\; U \\text{显著性水平} \\alpha \\text{和原假设(或备择假设)有关}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch124.json",
+      "source": "Mufumoca/math",
+      "topic": "8.1.1 假设检验问题",
+      "options": {
+        "A": "$\\text{拒绝域的选法是唯一的}$",
+        "B": "$\\text{拒绝域的确定与水平} \\, \\alpha \\text{有关}$",
+        "C": "$\\text{拒绝域的确定与检验统计量的分布有关}$",
+        "D": "$\\text{拒绝域的确定与备选假设有关}$"
+      }
+    },
+    {
+      "id": "ch08-q0023",
+      "knowledge_points": [
+        "8.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$\\text{设显著水平为} \\alpha , \\text{当原假设} H_{0} \\text{正确时，由于样本的随机性，作出了“拒绝接受原假设”的决策，因而犯了错误，称为犯了} \\underline{\\hspace{2em}} \\text{错误}\\text{. }\\text{犯该错误的概率为} \\underline{\\hspace{2em}} \\text{，}\\text{() .}$",
+      "answer": "A",
+      "analysis": "$\\text{犯第一类错误记为} \\alpha \\text{，即} P\\{\\text{拒绝} H_{0} | H_{0} \\text{为真}\\} = \\alpha$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch125.json",
+      "source": "Mufumoca/math",
+      "topic": "8.1.2 假设检验中的两类错误",
+      "options": {
+        "A": "$\\text{第一类，} \\, \\alpha$",
+        "B": "$\\text{第一类},\\, \\beta$",
+        "C": "$\\text{第二类},\\, \\beta$",
+        "D": "$\\text{第二类，} \\, \\alpha$"
+      }
+    },
+    {
+      "id": "ch08-q0037",
+      "knowledge_points": [
+        "8.2",
+        "6.3",
+        "6.4"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned} \\text{水泥厂用自动包装机包装水泥，每袋额定重量是50kg.某日开工后随机抽查了9袋，得称重量如下：} \\quad 49.6\\quad 49.3 \\\\ 50.1\\quad 50.0\\quad 49.2\\quad 49.9\\quad 49.8\\quad 51.0\\quad 50.2\\quad ,\\ s=0.539 \\text{设每袋重量服从正态分布，在} \\alpha=0.05 \\text{下，检验每袋的额定重量是否有变化，则下列说法中不正确的是()}. \\ t_{0.025}(8)=2.306, t_{0.025}(9)=2.2622 \\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&(1) \\text{建立假设}\\ H_{0}: \\mu=50,\\ H_{1}: \\mu\\neq 50.\\\\&(2) \\text{选择统计量}\\ T=\\frac{\\bar{X}-\\mu_{0}}{S\\sqrt{n}}\\sim t(n-1).\\\\&(3) \\text{对于给定的显著性水平}\\ \\alpha, \\text{确定}k, \\text{使} P\\{|T|>\\alpha\\} \\text{查}t\\text{分布表得}k=t_{0.025}(8)=2.306, \\text{从而拒绝域为}|T|>2.306.\\\\&(4) \\text{由于}\\bar{x}=49.9,\\ s^{2}=0.29, \\text{所以} |T|<0.56<2.306, \\text{故应接受} H_{0}, \\text{即认为包装机工作正常}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch126.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.1.1 均值检验",
+      "options": {
+        "A": "$\\text{拒绝域为} \\, | T | \\geq 2 . 2622$",
+        "B": "$\\begin{aligned}\\text{假设检验为} \\; H_0: \\mu = 50, \\;\\;\\;\\; H_1: \\mu \\neq 50\\end{aligned}$",
+        "C": "$\\text{检验统计量为} \\; T = \\frac { \\overline { X } - 50 } { S / 3 }$",
+        "D": "$\\begin{array}{l}D > 0 \\\\ \\text{.在} \\alpha = 0.05 \\text{下,可认为包装机工作正常} \\end{array}$"
+      }
+    },
+    {
+      "id": "ch08-q0063",
+      "knowledge_points": [
+        "8.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned}& \\text{设总体}X\\sim N(\\mu,\\sigma^{2})，\\text{其中}\\mu\\text{未知},\\,X_{1},X_{2},\\cdots,X_{11}\\text{是一组样本，提出假设：}H_{0}: \\sigma^{2}=\\sigma_{0}^{2},\\ H_{1}: \\sigma^{2}\\neq\\sigma_{0}^{2}(\\sigma_{0}^{2}\\text{已知})，\\text{那么} \\\\& \\text{在显著性水平}\\alpha=0.05\\text{下，拒绝域是( ). }(\\chi_{0.25}^{2}(10)=20.483,\\chi_{0.975}^{2}(10)=3.247,\\chi_{0.05}^{2}(10)=18.307,\\chi_{0.95}^{2}(10)=3.94)\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{检验假设为}H_{0}: \\sigma^{2}=\\sigma_{0}^{2},\\ H_{1}: \\sigma^{2}\\neq \\sigma_{0}^{2};\\\\&\\text{检验统计量}\\chi^{2}=\\sum_{i=1}^{n}\\frac{X_{i}-\\overline{X}}{\\sigma_{0}}^{2}=\\frac{n-1}{\\sigma_{0}^{2}}S^{2}\\sim \\chi^{2}(n-1),\\ \\text{拒绝域为}\\ (0,\\chi^{2}_{n-1/2}(n-1))\\cup (\\chi^{2}_{n/2}(n-1),+\\infty)\\,.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch127.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.1.2 方差检验",
+      "options": {
+        "A": "$\\text{拒绝域为} \\, (0, \\chi_{1-\\alpha/2}^2 (n-1)) \\cup (\\chi_{\\alpha/2}^2 (n-1), +\\infty)$",
+        "B": "$( - \\infty , 3 . 247 ) \\cup ( 20 . 483 , + \\infty )$",
+        "C": "$3.247 \\leq \\chi ^{2} \\leq 20.483$",
+        "D": "$\\chi ^ { 2 } \\leq 3 . 94 \\text {或} \\chi ^ { 2 } \\geq 18 . 307$"
+      }
+    },
+    {
+      "id": "ch08-q0075",
+      "knowledge_points": [
+        "8.2"
+      ],
+      "type": "single_choice",
+      "difficulty": 1,
+      "prompt": "$$\n\\begin{aligned}& \\text{总体}X\\sim N\\bigl(\\mu,\\sigma^{2}\\bigr)\\text{，其中}\\mu\\text{未知，}X_{1},X_{2},\\cdots,X_{n}\\text{为来自}X\\text{的一个样本，样本方差为}S^{2}\\text{．在显著性水平}\\alpha\\text{下，检验假设：}H_{0}:\\sigma^{2}\\geq 16,H_{1}:\\sigma^{2}<16\\text{，所用检验统计量与拒绝域为()．}\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{正态总体方差的检验如下过程.}\\\\&1.\\text{若均值}\\mu\\text{已知，则}\\\\&\\quad(1)\\text{检验假设为}H_{0}:\\sigma^{2}=\\sigma_{0}^{2},\\ H_{1}:\\sigma^{2}\\neq\\sigma_{0}^{2};\\\\&\\quad(2)\\text{若}H_{0}\\text{为真，则有}\\chi^{2}=\\sum_{i=1}^{n}(\\frac{X_{i}-\\mu}{\\sigma_{0}})^{2}-\\chi^{2}(n),\\ \\text{此时拒绝域为}\\left(0,X_{1-\\sigma_{0}}^{2}(n)\\right)\\cup\\left(\\chi_{\\sigma_{0}}^{2}(n),+\\infty\\right).\\ \\text{其中}\\chi_{\\alpha}^{2}\\text{为}\\chi^{2}\\text{分布的}\\alpha\\text{分位数.}\\\\&\\text{另外：右侧检验：}H_{0}:\\sigma^{2}\\leq\\sigma_{0}^{2},\\ H_{1}:\\sigma^{2}>\\sigma_{0}^{2};\\ \\text{此时拒绝域为}\\left(\\chi_{\\sigma}^{2}(n),+\\infty\\right).\\\\&\\text{左侧检验：}H_{0}:\\sigma^{2}\\geq\\sigma_{0}^{2},\\ H_{1}:\\sigma^{2}<\\sigma_{0}^{2};\\ \\text{此时拒绝域为}\\left(0,X_{1-\\sigma}^{2}(n)\\right).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch127.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.1.2 方差检验",
+      "options": {
+        "A": "$\\begin{aligned}\\frac{(n-1)S^2}{16}\\,,\\,\\,\\left(0, \\chi_{1-\\alpha}^2(n-1)\\right)\\end{aligned}$",
+        "B": "$\\begin{aligned}\\sum_{i=1}^{n} \\left( \\frac{X_{i}-\\mu}{4} \\right)^{2}, \\ \\left( \\chi_{\\alpha}^{2}(n), +\\infty \\right)\\end{aligned}$",
+        "C": "$\\sum_{i=1}^{n} \\left( \\frac{X_{i} - \\mu}{4} \\right)^{2}, \\ \\left( 0, \\chi_{1-a}^{2}(n) \\right)$",
+        "D": "$\\frac{(n-1)S^{2}}{16}\\,,\\,\\,\\left(\\chi_{o}^{2}(n-1),+\\infty\\right)$"
+      }
+    },
+    {
+      "id": "ch08-q0096",
+      "knowledge_points": [
+        "8.3",
+        "8.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 2,
+      "prompt": "$$\n\\begin{aligned}\\text{设二正态总体}N(\\mu_{1},\\sigma_{1}^{2})\\text{和}N(\\mu_{2},\\sigma_{2}^{2})\\text{有两组相互独立样本，容量分别为}n_{1},n_{2},\\text{均值分别为}\\overline{X_{1}},\\overline{X},\\text{且}\\sigma_{1}^{2}\\text{和}\\sigma_{2}^{2}\\text{为已知},\\\\ \\text{要对}\\mu_{1}-\\mu_{2}\\text{作假设检验，统计假设为}H_{0};\\mu_{1}-\\mu_{2}=0,\\,H_{1};\\mu_{1}-\\mu_{2}<0,\\text{给定显著水平}\\alpha,\\text{则检验的拒绝区间为}\\left(\\,\\right).\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{双正态总体均值差的检验如下过程.若方差}\\sigma_{1}^{2},\\sigma_{2}^{2}\\text{已知}，\\text{则}\\\\&(1)\\text{检验假设}\\;H_{0}:\\mu_{1}-\\mu_{2}=\\mu_{0},\\;H_{0}:\\mu_{1}-\\mu_{2}\\neq\\mu_{0}.\\\\&(2)\\text{若}H_{0}\\text{成立}，\\text{则}U=\\sqrt{\\frac{(X-\\bar{Y})-\\mu_{0}}{\\sqrt{\\frac{\\sigma_{1}^{2}}{n_{1}}+\\frac{\\sigma_{2}^{2}}{n_{2}}}}}\\sim N(0,1)，\\text{拒绝域为}|U|>u_{\\alpha_{2}}. \\\\&\\text{右侧检验}：H_{0}:\\mu_{1}-\\mu_{2}\\leq\\mu_{0};\\;H_{1}:\\mu_{1}-\\mu_{2}>\\mu_{0}.\\text{此时拒绝域为}U>u_{\\alpha}. \\\\&\\text{左侧检验}：H_{0}:\\mu_{1}-\\mu_{2}\\geq\\mu_{0};\\;H_{1}:\\mu_{1}-\\mu_{2}<\\mu_{0}.\\text{此时拒绝域为}U<-u_{\\alpha}. \\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch128.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.2.1 均值差检验",
+      "options": {
+        "A": "$\\boldsymbol { U } < - \\boldsymbol { u } _ { \\alpha }$",
+        "B": "$\\left| U \\right| > u _ { a }$",
+        "C": "$\\boldsymbol { U } \\! > \\! \\boldsymbol { u } _ { a }$",
+        "D": "$\\vert U \\vert > u _ { \\alpha / 2 }$"
+      }
+    },
+    {
+      "id": "ch08-q0111",
+      "knowledge_points": [
+        "8.3",
+        "6.3",
+        "8.1"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设总体} X \\sim N(\\mu_{1},\\sigma^{2}), \\text {总体} Y \\sim N(\\mu_{2},\\sigma^{2}), \\text {其中}\\sigma^{2} \\text {未知，从总体} X,\\ Y \\text {各取容量为} 10 \\text {的样本，两样本独立．对于} \\\\ \\text {假设检验} H_{0}: \\mu_{1}-\\mu_{2}=4,\\ H_{1}: \\mu_{1}-\\mu_{2}\\neq 4,\\text {若显著性水平为}\\alpha=0.10,\\text {则检验的拒绝域为（）.} \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}\\text{双正态总体均值差(方差未知但相等)的检验统计量为}\\\\T=\\frac{X-Y-\\mu_{0}}{S_{w}\\sqrt{1/n_{1}+1/n_{2}}}\\sim t(n_{1}+n_{2}-2),\\\\ \\text{在双侧检验 }H_{0}:\\mu_{1}-\\mu_{2}=\\mu_{0},\\quad H_{1}:\\mu_{1}-\\mu_{2}\\neq \\mu_{0}\\text{下，得拒绝域为}\\\\|t|=\\left|\\frac{\\bar{x}-y-\\mu_{0}}{S_{w}\\sqrt{1/n_{1}+1/n_{2}}}\\right|>t_{0.2}(n_{1}+n_{2}-2).\\\\ \\text{其中 }S_{w}^{2}=\\frac{(n_{1}-1)S_{1}^{2}+(n_{2}-1)S_{2}^{2}}{n_{1}+n_{2}-2}.\\\\ \\text{把题目中具体数据代入，得拒绝域为}\\\\ \\left|\\frac{\\bar{x}-\\bar{y}-4}{\\sqrt{S_{1}^{2}+S_{2}^{2}}}\\sqrt{10}\\right|>t_{0.05}(18).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch128.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.2.1 均值差检验",
+      "options": {
+        "A": "$\\begin{aligned}\\left|\\frac{\\bar{(x-y}-4)}{\\sqrt{s_1^2+s_2^2}}\\sqrt{10}\\right|>t_{0.05}(18)\\end{aligned}$",
+        "B": "$\\begin{aligned}\\left|\\frac{\\bar{(x-y)}}{\\sqrt{s_1^2+s_2^2}}\\sqrt{10}\\right|>t_{0.05}(18)\\end{aligned}$",
+        "C": "$\\begin{array}{l} { r } { \\left| \\frac { ( \\overline { { x } } - \\overline { { y } } ) } { \\sqrt { s _ { 1 } ^ { 2 } + s _ { 2 } ^ { 2 } } } \\sqrt { 5 } \\right| > t _ { 0 . 05 } ( 18 ) } \\end{array}$",
+        "D": "$\\begin{array}{l} { r } { \\left| \\frac { ( \\overline { { x } } - \\overline { { y } } - 4 ) } { \\sqrt { s _ { 1 } ^ { 2 } + s _ { 2 } ^ { 2 } } } \\sqrt { 5 } \\right| > t _ { 0 . 05 } ( 18 ) } \\end{array}$"
+      }
+    },
+    {
+      "id": "ch08-q0124",
+      "knowledge_points": [
+        "8.3",
+        "8.1",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{aligned}\\text{总体}X\\sim N(\\mu_{1},\\sigma_{1}^{2}),\\text{总体}Y\\sim N(\\mu_{2},\\sigma_{2}^{2}),\\text{其中}\\mu_{1},\\mu_{2},\\text{未知}.\\ X_{1},X_{2},\\cdots,X_{n_{1}}\\text{与}Y_{1},Y_{2},\\cdots,Y_{n_{2}}\\text{分别是来自总体}X,Y\\text{的样本，两样本独立. 设两样本的样本方差分别为}S_{1}^{2},S_{2}^{2},\\text{对}H_{0}:\\frac{\\sigma_{1}^{2}}{\\sigma_{2}^{2}}=\\lambda(\\lambda>0,\\text{已知}),H_{1}:\\frac{\\sigma_{1}^{2}}{\\sigma_{2}^{2}}\\neq\\lambda,\\text{其检验统计量}F=(\\quad).\\end{aligned}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{根据已知条件，检验统计量选为}F=\\frac{S_{1}^{2}\\sigma_{1}^{2}}{S_{2}^{2}\\sigma_{2}^{2}}\\sim F\\big(n_{1}-1,n_{2}-1\\big)\\;,\\;\\text{当}H_{0}\\text{成立时}\\left(\\frac{\\sigma_{1}^{2}}{\\sigma_{2}^{2}}=\\lambda\\right)\\;,\\\\&F=\\frac{S_{1}^{2}}{\\lambda S_{2}^{2}}\\sim F\\big(n_{1}-1,n_{2}-1\\big)\\;,\\text{从而拒绝域}W=\\left\\{F<F_{1-n_{2}/2}\\big(n_{1}-1,n_{2}-1\\big)\\text{或}F>F_{n_{2}/2}\\big(n_{1}-1,n_{2}-1\\big)\\right\\}.\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch129.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.2.2 方差比检验",
+      "options": {
+        "A": "$\\frac { S _ { 1 } ^ { 2 } } { \\lambda S _ { 2 } ^ { 2 } }$",
+        "B": "$\\frac { S _ { 1 } ^ { 2 } } { S _ { 2 } ^ { 2 } }$",
+        "C": "$\\frac { \\lambda S _ { 1 } ^ { 2 } } { S _ { 2 } ^ { 2 } }$",
+        "D": "$\\frac { \\lambda S _ { 2 } ^ { 2 } } { S _ { 1 } ^ { 2 } }$"
+      }
+    },
+    {
+      "id": "ch08-q0130",
+      "knowledge_points": [
+        "8.3",
+        "8.1",
+        "6.3"
+      ],
+      "type": "single_choice",
+      "difficulty": 3,
+      "prompt": "$$\n\\begin{array}{l} \\text {设总体} X \\sim N(\\mu_{1},\\sigma_{1}^{2}), \\text {总体} Y \\sim N(\\mu_{2},\\sigma_{2}^{2}), \\text {其中}\\mu_{1},\\mu_{2} \\text {未知.}\\text {从总体} X \\text {抽取容量为} 11 \\text {的样本，从总体} Y \\text {抽取容量为} 13 \\text {的样本，两样本独立.对于假设检验} H_{0}: \\sigma_{1} = 2 \\sigma_{2} \\leftrightarrow H_{1}: \\sigma_{1} > 2 \\sigma_{2}, \\text {设显著水平为} 0.05, \\text {则检验的拒绝域为} (.,) \\end{array}\n$$",
+      "answer": "A",
+      "analysis": "$$\n\\begin{aligned}&\\text{双正态总体方差比的检验统计量为}\\\\&F=\\frac{\\sigma_{2}^{2}\\,S_{1}^{2}}{\\sigma_{1}^{2}\\,S_{2}^{2}}\\sim F(n_{1}-1,\\,n_{2}-1),\\\\&\\text{对于右侧检验}\\,H_{0}:\\sigma_{1}^{2}\\leq k^{2}\\sigma_{2}^{2},\\,\\,H_{1}:\\sigma_{1}^{2}>k^{2}\\sigma_{2}^{2},\\,\\,\\text{可得拒绝域为}\\\\&F>F_{\\alpha}(n_{1}-1,\\,n_{2}-1).\\\\&\\text{把具体是数据代入本题的，的拒绝域为}\\\\&\\frac{1}{4}\\frac{s_{1}^{2}}{s_{2}^{2}}>F_{0.05}(10,12).\\end{aligned}\n$$",
+      "stats": {
+        "attempts": 0,
+        "correct": 0,
+        "last_attempt_at": null
+      },
+      "deleted": false,
+      "created_at": "2026-12-17T21:06:50",
+      "updated_at": "2026-12-17T21:06:50",
+      "source_file": "ch129.json",
+      "source": "Mufumoca/math",
+      "topic": "8.2.2.2 方差比检验",
+      "options": {
+        "A": "$\\frac{s_{1}^{2}}{s_{2}^{2}} > 4 F_{_{0.05}}(10, 12)$",
+        "B": "$\\frac{s_{1}^{2}}{s_{2}^{2}} > \\frac{1}{4} F_{_{0.95}}(10, 12)$",
+        "C": "$\\begin{array}{l} { l } { { \\displaystyle { \\frac { s _ { 1 } ^ { 2 } } { s _ { 2 } ^ { 2 } } } > 2 F _ { _ { 0 . 05 } } ( 10 , 12 ) } } \\end{array}$",
+        "D": "$\\frac{s_{1}^{2}}{s_{2}^{2}} > \\frac{1}{2} F_{_{0.05}}(10, 12)$"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+*
+!*.py
+!*.md
+!prosta/
+!prosta/*.py
+!problems/
+!problems/*.json
+!problems/shards/
+!problems/shards/*.json
+!static
+!templates
+!.gitignore
+!requirements.txt
