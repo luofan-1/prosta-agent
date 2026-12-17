@@ -1,6 +1,7 @@
 *
 !*.py
 !*.md
+!README.pdf
 !prosta/
 !prosta/*.py
 !problems/

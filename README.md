@@ -346,7 +346,13 @@ prosta/
 
 ## A.5 运行与配置
 
-项目使用 conda 的 `ai` 环境：
+通过 `.env` 文件添加环境变量
+```.env
+PROSTA_API_KEY="模型的 openai api key"
+PROSTA_BASE_URL="模型的 base url"
+PROSTA_MODEL="使用的模型, 如 deepseek-flash"
+PROSTA_SEARCH_API_KEY="博查 api key"
+```
 
 ```bash
 python -m pip install -r requirements.txt
