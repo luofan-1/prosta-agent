@@ -7,7 +7,9 @@
 !problems/*.json
 !problems/shards/
 !problems/shards/*.json
-!static
-!templates
+!static/
+!static/**
+!templates/
+!templates/**
 !.gitignore
 !requirements.txt

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>概率论与数理统计 · 教学助手</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='6') }}" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" d="M554.666667 179.2 554.666667 128C554.666667 102.4 537.6 85.333333 512 85.333333L512 179.2C418.133333 196.266667 384 243.2 384 298.666667 384 332.8 396.8 362.666667 418.133333 384L170.666667 849.066667 170.666667 938.666667 264.533333 853.333333 494.933333 426.666667C499.2 426.666667 507.733333 426.666667 512 426.666667 584.533333 426.666667 640 371.2 640 298.666667 640 243.2 605.866667 196.266667 554.666667 179.2M550.4 320C541.866667 332.8 529.066667 341.333333 512 341.333333 486.4 341.333333 469.333333 324.266667 469.333333 298.666667 469.333333 290.133333 473.6 285.866667 473.6 277.333333 482.133333 264.533333 494.933333 256 512 256 537.6 256 554.666667 273.066667 554.666667 298.666667 554.666667 307.2 550.4 311.466667 550.4 320M853.333333 849.066667 853.333333 938.666667 853.333333 938.666667 759.466667 853.333333 571.733333 503.466667C601.6 494.933333 627.2 482.133333 648.533333 465.066667L853.333333 849.066667Z"/>
+          </svg>
+        </div>
+        <span class="brand-name">概率教学助手</span>
+      </div>
+      <button type="button" class="new-chat" id="newChatBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M12 5v14M5 12h14" />
+        </svg>
+        <span>新建对话</span>
+      </button>
+      <button type="button" class="new-chat import-btn" id="importProblemBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 16V4M7 9l5-5 5 5M5 20h14" />
+        </svg>
+        <span>导入题目</span>
+      </button>
+      <input type="file" id="problemFileInput" accept="image/*,.pdf,application/pdf" multiple hidden />
+      <button type="button" class="new-chat import-btn" id="previewProblemsBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2V5zM8 7h8M8 11h8" />
+        </svg>
+        <span>题库预览</span>
+      </button>
+      <div class="sidebar-body">
+        <p class="sidebar-label">对话</p>
+        <div class="conversation-list" id="conversationList"></div>
+      </div>
+      <div class="sidebar-foot">
+        <button type="button" class="ghost-btn" id="resetStateBtn">重置学习进度</button>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="打开侧边栏">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <div class="topbar-title">概率论与数理统计 <span>教学助手</span></div>
+      </header>
+
+      <section class="chat-scroll" id="chatScroll">
+        <div class="chat-inner">
+          <div class="welcome" id="welcome">
+            <div class="welcome-mark">
+              <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="currentColor" d="M554.666667 179.2 554.666667 128C554.666667 102.4 537.6 85.333333 512 85.333333L512 179.2C418.133333 196.266667 384 243.2 384 298.666667 384 332.8 396.8 362.666667 418.133333 384L170.666667 849.066667 170.666667 938.666667 264.533333 853.333333 494.933333 426.666667C499.2 426.666667 507.733333 426.666667 512 426.666667 584.533333 426.666667 640 371.2 640 298.666667 640 243.2 605.866667 196.266667 554.666667 179.2M550.4 320C541.866667 332.8 529.066667 341.333333 512 341.333333 486.4 341.333333 469.333333 324.266667 469.333333 298.666667 469.333333 290.133333 473.6 285.866667 473.6 277.333333 482.133333 264.533333 494.933333 256 512 256 537.6 256 554.666667 273.066667 554.666667 298.666667 554.666667 307.2 550.4 311.466667 550.4 320M853.333333 849.066667 853.333333 938.666667 853.333333 938.666667 759.466667 853.333333 571.733333 503.466667C601.6 494.933333 627.2 482.133333 648.533333 465.066667L853.333333 849.066667Z"/>
+              </svg>
+            </div>
+            <h1>有什么我可以帮你的？</h1>
+            <p class="welcome-sub">答疑 · 练习 · 掌握度分析，随时问一道概率论与数理统计的题</p>
+            <div class="suggestions">
+              <button type="button" class="suggestion" data-prompt="帮我梳理一下第1章「随机事件与概率」的核心概念">
+                <span class="suggestion-text">
+                  <strong>梳理知识点</strong>
+                  <small>第1章 随机事件与概率</small>
+                </span>
+              </button>
+              <button type="button" class="suggestion" data-prompt="帮我出几道条件概率与贝叶斯公式的练习题，先给我第一道">
+                <span class="suggestion-text">
+                  <strong>来一组练习题</strong>
+                  <small>按我的掌握度挑题</small>
+                </span>
+              </button>
+              <button type="button" class="suggestion" data-prompt="根据我目前的章节熟悉度，分析一下我的学习情况并给出建议">
+                <span class="suggestion-text">
+                  <strong>学习情况分析</strong>
+                  <small>看看薄弱章节在哪</small>
+                </span>
+              </button>
+              <button type="button" class="suggestion" data-prompt="帮我理解一下全概率公式和贝叶斯公式的区别">
+                <span class="suggestion-text">
+                  <strong>概念答疑</strong>
+                  <small>全概率公式 vs 贝叶斯公式</small>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="messages" id="messages"></div>
+        </div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="composer-inner">
+          <div class="attachments" id="attachments" hidden></div>
+          <form class="composer" id="chatForm">
+            <button type="button" class="icon-btn attach-btn" id="attachBtn" title="上传图片或 PDF" aria-label="上传图片或 PDF">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.44 11.05l-8.49 8.49a5 5 0 0 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.48a2 2 0 0 1-2.83-2.83l7.78-7.78" />
+              </svg>
+            </button>
+            <input type="file" id="fileInput" accept="image/*,.pdf,application/pdf" multiple hidden />
+            <textarea id="messageInput" rows="1" placeholder="输入你的问题，Enter 发送，Shift + Enter 换行"></textarea>
+            <button type="submit" class="send-btn" id="sendBtn" aria-label="发送" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19V5M5 12l7-7 7 7" />
+              </svg>
+            </button>
+          </form>
+          <p class="composer-tip">内容由 AI 生成，请仔细甄别</p>
+        </div>
+      </footer>
+      <aside class="outline" id="outline" aria-label="对话跳转"></aside>
+    </main>
+  </div>
+
+  <div class="import-overlay" id="importModal" hidden>
+    <div class="import-dialog" role="dialog" aria-modal="true" aria-label="导入题目">
+      <div class="import-header">
+        <span class="import-title">导入题目</span>
+        <button type="button" class="icon-btn" id="importCloseBtn" aria-label="关闭">×</button>
+      </div>
+      <div class="import-status">
+        <span class="spinner import-spinner"></span>
+        <span id="importStatusText">准备中…</span>
+      </div>
+      <div class="import-stream msg-body" id="importStream"></div>
+      <div class="import-footer" id="importFooter" hidden></div>
+    </div>
+  </div>
+
+  <div class="import-overlay" id="problemModal" hidden>
+    <div class="import-dialog problem-dialog" role="dialog" aria-modal="true" aria-label="题库预览">
+      <div class="import-header">
+        <span class="import-title" id="problemTitle">题库预览</span>
+        <button type="button" class="icon-btn" id="problemCloseBtn" aria-label="关闭">×</button>
+      </div>
+      <div class="problem-toolbar">
+        <select id="problemChapterSelect" class="problem-select"></select>
+        <details class="problem-kp-filter" id="problemKpFilter">
+          <summary id="problemKpSummary">知识点：全部</summary>
+          <div class="problem-kp-options" id="problemKpOptions"></div>
+        </details>
+        <select id="problemTypeSelect" class="problem-select">
+          <option value="">全部题型</option>
+          <option value="single_choice">单选题</option>
+          <option value="multiple_choice">多选题</option>
+          <option value="true_false">判断题</option>
+          <option value="fill_blank">填空题</option>
+          <option value="short_answer">解答题</option>
+        </select>
+        <select id="problemDifficultySelect" class="problem-select">
+          <option value="">全部难度</option>
+          <option value="1">难度 1</option>
+          <option value="2">难度 2</option>
+          <option value="3">难度 3</option>
+          <option value="4">难度 4</option>
+          <option value="5">难度 5</option>
+        </select>
+        <input type="search" id="problemSearchInput" class="problem-search" placeholder="搜索题干 / 答案 / 解析…" />
+        <button type="button" class="ghost-btn problem-add-btn" id="problemAddBtn">添加题目</button>
+      </div>
+      <div class="problem-meta" id="problemMeta"></div>
+      <div class="problem-list msg-body" id="problemList"></div>
+    </div>
+  </div>
+
+  <div class="import-overlay" id="problemAddModal" hidden>
+    <div class="import-dialog problem-add-dialog" role="dialog" aria-modal="true" aria-label="添加题目">
+      <div class="import-header">
+        <span class="import-title">添加题目</span>
+        <button type="button" class="icon-btn" id="problemAddCloseBtn" aria-label="关闭">×</button>
+      </div>
+      <form class="problem-add-form" id="problemAddForm">
+        <div class="problem-add-field">
+          <div class="problem-field-label">知识点（可多选，至少一个）</div>
+          <div class="problem-kp-options" id="problemAddKps"></div>
+        </div>
+        <div class="problem-add-row">
+          <label class="problem-add-field">
+            <span class="problem-field-label">题型</span>
+            <select id="problemAddType" class="problem-select">
+              <option value="single_choice">单选题</option>
+              <option value="multiple_choice">多选题</option>
+              <option value="true_false">判断题</option>
+              <option value="fill_blank">填空题</option>
+              <option value="short_answer">解答题</option>
+            </select>
+          </label>
+          <label class="problem-add-field">
+            <span class="problem-field-label">难度</span>
+            <select id="problemAddDifficulty" class="problem-select">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3" selected>3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+          </label>
+        </div>
+        <label class="problem-add-field">
+          <span class="problem-field-label">题干</span>
+          <textarea id="problemAddPrompt" rows="4" required></textarea>
+        </label>
+        <label class="problem-add-field">
+          <span class="problem-field-label">选项（每行一个，如：A. 内容；选择题必填）</span>
+          <textarea id="problemAddOptions" rows="4"></textarea>
+        </label>
+        <label class="problem-add-field">
+          <span class="problem-field-label">答案（单选填 A；多选填 A,C；判断填 true/false；其余填文本）</span>
+          <input type="text" id="problemAddAnswer" required />
+        </label>
+        <label class="problem-add-field">
+          <span class="problem-field-label">解析（可选）</span>
+          <textarea id="problemAddAnalysis" rows="3"></textarea>
+        </label>
+        <div class="problem-add-footer">
+          <span class="form-error" id="problemAddError"></span>
+          <button type="submit" class="primary-btn" id="problemAddSubmit">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script src="{{ url_for('static', filename='js/app.js', v='6') }}"></script>
+</body>
+</html>
